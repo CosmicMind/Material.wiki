@@ -107,7 +107,7 @@ func application(application: UIApplication, didFinishLaunchingWithOptions launc
 
 Beautify your app with color. All colors are supported.
 
-(Color Palette)[http://www.google.com/design/spec/style/color.html]
+[Color Palette](http://www.google.com/design/spec/style/color.html)
 
 ```swift
 var button: RaisedButton = RaisedButton()
