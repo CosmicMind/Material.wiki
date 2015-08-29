@@ -105,12 +105,17 @@ func application(application: UIApplication, didFinishLaunchingWithOptions launc
 
 ### Material Themes
 
-Make your app explosive with Material Themes
+Beautify your app with color. All colors are supported.
 
+(Color Palette)[http://www.google.com/design/spec/style/color.html]
 
-<div style="background-color:rgba(0, 0, 0, 0.0470588); text-align:center; vertical-align: middle; padding:40px 0; margin-top:30px">
-<a href="/blog">VIEW THE BLOG</a>
-</div>
+```swift
+var button: RaisedButton = RaisedButton()
+button.setTitle("Raised", forState: .Normal)
+button.setTitleColor(MaterialTheme.blue.darken3, forState: .Normal)
+button.backgroundColor = MaterialTheme.yellow.darken3
+button.pulseColor = MaterialTheme.blueGrey.color
+```
 
 ### License
 
