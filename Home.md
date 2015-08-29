@@ -105,7 +105,7 @@ func application(application: UIApplication, didFinishLaunchingWithOptions launc
 
 ### Material Themes
 
-Beautify your app with color. All colors are supported.
+Beautify your app with color. All Material Design color palettes are supported.
 
 [Color Palette](http://www.google.com/design/spec/style/color.html)
 
