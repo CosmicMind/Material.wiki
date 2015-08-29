@@ -107,7 +107,7 @@ func application(application: UIApplication, didFinishLaunchingWithOptions launc
 
 Beautify your app with color. All Material Design color palettes are supported.
 
-[Color Palette](http://www.google.com/design/spec/style/color.html)
+[Color Palettes](http://www.google.com/design/spec/style/color.html)
 
 ```swift
 var button: RaisedButton = RaisedButton()
@@ -128,3 +128,4 @@ button.pulseColor = MaterialTheme.blueGrey.color
 
 * [Daniel Dahan](https://github.com/danieldahan)
 * [Adam Dahan](https://github.com/adamdahan)
+* [Michael Reyder](https://github.com/mishaGK)
