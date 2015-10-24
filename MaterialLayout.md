@@ -16,7 +16,7 @@ public static func height(parent: UIView, child: UIView, height: CGFloat = 0)
 public static func size(parent: UIView, child: UIView, width: CGFloat = 0, height: CGFloat = 0)
 ```
 
-### alignToParentHorizontallyWithInsets
+### alignToParentHorizontally
 
 ```swift
 public static func alignToParentHorizontally(parent: UIView, child: UIView, left: CGFloat = 0, right: CGFloat = 0)
