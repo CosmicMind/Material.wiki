@@ -1,202 +1,306 @@
 # MaterialKit
 
-### Build Beautiful Software
-
-* [CocoaPods (MK)](https://cocoapods.org/?q=MK)
-
 ### CocoaPods Support
-MaterialKit is now on CocoaPods under the name [MK](https://cocoapods.org/?q=MK).
 
-### Floating Action Button
+MaterialKit is on CocoaPods under the name [MK](https://cocoapods.org/?q=MK).
 
-Make a call to action with a Floating Action Button.
+### Basic MaterialView
 
+To get started, let's introduce MaterialView, a lightweight UIView Object that has flexibility in mind. Common controls have been added to make things easier. For example, let's make a circle view that has a shadow, border, and image.
 
-![MaterialKitPreview](http://www.materialkit.io/fabbuttonpreview.gif)
-
+![MKPreview](http://www.materialkit.io/github/vid1.gif)
 
 ```swift
-var button: FabButton = FabButton()
-button.setTitle("+", forState: .Normal)
-button.titleLabel!.font = UIFont(name: "Arial", size: 32)
-view.addSubview(button)
+let v: MaterialView = MaterialView(frame: CGRectMake(107, 107, 200, 200))
+v.shape = .Circle
+v.shadowDepth = .Depth3
+v.borderWidth = .Border4
+v.borderColor = MaterialColor.blue.accent4
+v.image = UIImage(named: "img2")
 
-Layout.size(view, child: button, width: 60, height: 60)
+// Add to UIViewController.
+view.addSubview(v)
 ```
 
-### Raised Button
+### Animated MaterialPulseView
 
-Use a Raised Button to capture attention.
+Let's expand on the basic MaterialView and use an animated MaterialPulseView. In this example, we will make the shape a square with some rounded corners.
 
-
-![MaterialKitPreview](http://www.materialkit.io/raisedbuttonpreview.gif)
-
+![MKPreview](http://www.materialkit.io/github/vid2.gif)
 
 ```swift
-var button: RaisedButton = RaisedButton()
-button.setTitle("Raised", forState: .Normal)
-view.addSubview(button)
+let v: MaterialPulseView = MaterialPulseView(frame: CGRectMake(107, 107, 200, 200))
+v.shape = .Square
+v.shadowDepth = .Depth3
+v.cornerRadius = .Radius3
+v.image = UIImage(named: "img2")
 
-Layout.size(view, child: button, width: 200, height: 60)
+// Add to UIViewController.
+view.addSubview(v)
 ```
 
-### Flat Button
+### Simple FlatButton
 
-Keep it simple and elegant with a Flat Button.
+A FlatButton is the best place to start when introducing MaterialKit buttons. It is simple, clean, and very effective. Below is an example of a FlatButton in action.
 
-
-![MaterialKitPreview](http://www.materialkit.io/flatbuttonpreview.gif)
-
+![MKPreview](http://www.materialkit.io/github/vid3.gif)
 
 ```swift
-var button: RaisedButton = RaisedButton()
-button.setTitle("Flat", forState: .Normal)
-view.addSubview(button)
+let v: FlatButton = FlatButton(frame: CGRectMake(107, 107, 200, 200))
+v.setTitle("Flat", forState: .Normal)
+v.titleLabel!.font = RobotoFont.mediumWithSize(32)
 
-Layout.size(view, child: button, width: 200, height: 60)
+// Add to UIViewController.
+view.addSubview(v)
 ```
 
-### Basic Card
+### Noticeable RaisedButton
 
-Easily make cards with fully customizable components.
+A RaisedButton is sure to get attention. Take a look at the following code sample.
 
-
-![MaterialKitPreview](http://www.materialkit.io/basiccardpreview.gif)
-
+![MKPreview](http://www.materialkit.io/github/vid4.gif)
 
 ```swift
-var card: BasicCard = BasicCard()
+let v: RaisedButton = RaisedButton(frame: CGRectMake(107, 107, 200, 200))
+v.setTitle("Raised", forState: .Normal)
+v.titleLabel!.font = RobotoFont.mediumWithSize(32)
 
-// add a title
-card.titleLabel = UILabel()
-card.titleLabel!.text = "Card Title"
-
-// add a body of text
-card.detailTextLabel = UILabel()
-card.detailTextLabel!.text = "I am a very simple card. I am good at containing small bits of information. I am convenient because I require little markup to use effectively."
-
-// add a divider for buttons
-card.divider = UIView()
-
-// add a couple buttons
-var cancelButton: FlatButton = FlatButton()
-cancelButton.pulseColor = MaterialTheme.blueGrey.darken3
-cancelButton.setTitle("Cancel", forState: .Normal)
-cancelButton.setTitleColor(MaterialTheme.yellow.darken3, forState: .Normal)
-
-var okButton: FlatButton = FlatButton()
-okButton.pulseColor = MaterialTheme.blueGrey.darken3
-okButton.setTitle("Okay", forState: .Normal)
-okButton.setTitleColor(MaterialTheme.yellow.darken3, forState: .Normal)
-
-card.buttons = [cancelButton, okButton]
-
-view.addSubview(card)
-
-view.addConstraints(Layout.constraint("H:|-(pad)-[child]-(pad)-|", options: nil, metrics: ["pad": 20], views: ["child": card]))
-view.addConstraints(Layout.constraint("V:|-(pad)-[child]", options: nil, metrics: ["pad": 100], views: ["child": card]))
+// Add to UIViewController.
+view.addSubview(v)
 ```
 
-### Image Card
+### Actionable FabButton
 
-Add photos with an Image Card.
+A FabButton is essential to Material Design's overall look. I leave this example as simple as possible to showcase its beauty.
 
-
-![MaterialKitPreview](http://www.materialkit.io/imagecardpreview.gif)
-
+![MKPreview](http://www.materialkit.io/github/vid5.gif)
 
 ```swift
-var card: ImageCard = ImageCard()
-card.imageView = UIImageView(image: UIImage(named: "photo.jpg"))
-view.addSubview(card)
+let v: FabButton = FabButton(frame: CGRectMake(175, 175, 64, 64))
+v.setImage(UIImage(named: "ic_create_white"), forState: .Normal)
+v.setImage(UIImage(named: "ic_create_white"), forState: .Highlighted)
 
-Layout.size(view, child: card, width: 300, height: 175)
+// Add to UIViewController.
+view.addSubview(v)
 ```
 
-### Full Image Card
+### Sleek NavigationBarView
 
-Allow the Image Card to really shine by adding a title, some details, and buttons.
+A NavigationBarView is a very common UI element and the more presentable it is, the better. The following example shows how to setup a NavigationBarView on the fly.
 
-
-![MaterialKitPreview](http://www.materialkit.io/imagecardfullpreview.gif)
-
+![MKPreview](http://www.materialkit.io/github/vid6.gif)
 
 ```swift
-var card: ImageCard = ImageCard()
-card.imageView = UIImageView(image: UIImage(named: "photo.jpg"))
+let v: NavigationBarView = NavigationBarView(titleLabel: MaterialLabel())!
+v.backgroundColor = MaterialColor.blue.accent3
+v.statusBarStyle = .LightContent
 
-// add a title
-card.titleLabel = UILabel()
-card.titleLabel!.text = "Card Title"
+v.titleLabel!.text = "Title"
+v.titleLabel!.textAlignment = .Center
+v.titleLabel!.textColor = MaterialColor.white
+v.titleLabel!.font = RobotoFont.regularWithSize(20)
+v.titleLabelInsetsRef = (top: 12, left: 0, bottom: 0, right: 0)
 
-// add a body of text
-card.detailTextLabel = UILabel()
-card.detailTextLabel!.text = "I am a very simple card. I am good at containing small bits of information. I am convenient because I require little markup to use effectively."
+v.detailLabel = MaterialLabel()
+v.detailLabel!.text = "Detail Text"
+v.detailLabel!.textAlignment = .Center
+v.detailLabel!.textColor = MaterialColor.white
+v.detailLabel!.font = RobotoFont.regularWithSize(12)
 
-// add a divider for buttons
-card.divider = UIView()
+// left buttons
+let b1: FlatButton = FlatButton()
+b1.pulseScale = false
+b1.pulseFill = true
+b1.pulseColor = MaterialColor.white
+b1.setImage(UIImage(named: "ic_menu_white"), forState: .Normal)
+b1.setImage(UIImage(named: "ic_menu_white"), forState: .Highlighted)
 
-// add a couple buttons
-var cancelButton: FlatButton = FlatButton()
-cancelButton.pulseColor = MaterialTheme.blueGrey.darken3
-cancelButton.setTitle("Cancel", forState: .Normal)
-cancelButton.setTitleColor(MaterialTheme.yellow.darken3, forState: .Normal)
+v.leftButtons = [b1]
 
-var okButton: FlatButton = FlatButton()
-okButton.pulseColor = MaterialTheme.blueGrey.darken3
-okButton.setTitle("Okay", forState: .Normal)
-okButton.setTitleColor(MaterialTheme.yellow.darken3, forState: .Normal)
+// right buttons
+let b2: FlatButton = FlatButton()
+b2.pulseScale = false
+b2.pulseFill = true
+b2.pulseColor = MaterialColor.white
+b2.setImage(UIImage(named: "ic_check_circle_white"), forState: .Normal)
+b2.setImage(UIImage(named: "ic_check_circle_white"), forState: .Highlighted)
 
-card.buttons = [cancelButton, okButton]
+let b3: FlatButton = FlatButton()
+b3.pulseScale = false
+b3.pulseFill = true
+b3.pulseColor = MaterialColor.white
+b3.setImage(UIImage(named:  "ic_stars_white"), forState: .Normal)
+b3.setImage(UIImage(named:  "ic_stars_white"), forState: .Highlighted)
 
-view.addSubview(card)
+v.rightButtons = [b2, b3]
 
-view.addConstraints(Layout.constraint("H:|-(pad)-[child]-(pad)-|", options: nil, metrics: ["pad": 20], views: ["child": card]))
-view.addConstraints(Layout.constraint("V:|-(pad)-[child]", options: nil, metrics: ["pad": 100], views: ["child": card]))
+// Add to UIViewController.
+view.addSubview(v)
 ```
 
-### Side Navigation
+### Flexible BasicCardView
 
-Add a sleek Side Navigation to give your users a wonderful experience.
+A BasicCardView is super flexible with all its options - including a title, detail, left buttons, and right buttons. Below is an example of a simple setup.
 
-
-![MaterialKitPreview](http://www.materialkit.io/sidenavpreview.gif)
-
+![MKPreview](http://www.materialkit.io/github/vid7.gif)
 
 ```swift
-func application(application: UIApplication, didFinishLaunchingWithOptions launchOptions: [NSObject: AnyObject]?) -> Bool {
-	sideNav = SideNavController(mainViewController: MainViewController(), leftViewController: LeftViewController(), rightViewController: RightViewController())
-	sideNav!.delegate = self
-	window = UIWindow(frame: UIScreen.mainScreen().bounds)
-	window!.rootViewController = sideNav
-	window!.makeKeyAndVisible()
-	return true
-}
+let v: BasicCardView = BasicCardView(titleLabel: UILabel(), detailLabel: UILabel())!
+v.backgroundColor = MaterialColor.blueGrey.darken1
+v.dividerColor = MaterialColor.blueGrey.base
+
+v.titleLabel!.textColor = MaterialColor.white
+v.titleLabel!.font = RobotoFont.regularWithSize(24)
+v.titleLabel!.text = "Card Title"
+
+v.detailLabel!.textColor = MaterialColor.white
+v.detailLabel!.lineBreakMode = .ByWordWrapping
+v.detailLabel!.numberOfLines = 0
+v.detailLabel!.text = "I am a very simple card. I am good at containing small bits of information. I am convenient because I require little code to use effectively."
+
+let b1: FlatButton = FlatButton()
+b1.setTitle("Btn 1", forState: .Normal)
+b1.setTitleColor(MaterialColor.amber.darken1, forState: .Normal)
+b1.setTitleColor(MaterialColor.amber.lighten1, forState: .Highlighted)
+b1.pulseColor = MaterialColor.white
+
+let b2: FlatButton = FlatButton()
+b2.setTitle("Btn 2", forState: .Normal)
+b2.setTitleColor(MaterialColor.amber.darken1, forState: .Normal)
+b2.setTitleColor(MaterialColor.amber.lighten1, forState: .Highlighted)
+b2.pulseColor = MaterialColor.white
+
+v.leftButtons = [b1, b2]
+
+let b3: FlatButton = FlatButton()
+b3.setTitle("Btn 3", forState: .Normal)
+b3.setTitleColor(MaterialColor.amber.darken1, forState: .Normal)
+b3.setTitleColor(MaterialColor.amber.lighten1, forState: .Highlighted)
+b3.pulseColor = MaterialColor.white
+
+let b4: FlatButton = FlatButton()
+b4.setTitle("Btn 4", forState: .Normal)
+b4.setTitleColor(MaterialColor.amber.darken1, forState: .Normal)
+b4.setTitleColor(MaterialColor.amber.lighten1, forState: .Highlighted)
+b4.pulseColor = MaterialColor.white
+
+v.rightButtons = [b3, b4]
+
+// Add to UIViewController.
+view.addSubview(v)
+v.translatesAutoresizingMaskIntoConstraints = false
+MaterialLayout.alignToParentHorizontallyWithInsets(view, child: v, left: 20, right: 20)
+MaterialLayout.alignFromTop(view, child: v, top: 100)
 ```
 
-### Material Themes
+A BasicCardView can easily add an image as its background, below is the code that shows how to do this.
 
-Beautify your app with color. All Material Design color palettes are supported.
-
-[Color Palettes](http://www.google.com/design/spec/style/color.html)
+![MKPreview](http://www.materialkit.io/github/vid8.gif)
 
 ```swift
-var button: RaisedButton = RaisedButton()
-button.setTitle("Raised", forState: .Normal)
-button.setTitleColor(MaterialTheme.blue.darken3, forState: .Normal)
-button.backgroundColor = MaterialTheme.yellow.darken3
-button.pulseColor = MaterialTheme.blueGrey.color
+let v: BasicCardView = BasicCardView(image: UIImage(named: "img2"), titleLabel: MaterialLabel(), detailLabel: MaterialLabel())!
+v.spotlight = true
+v.divider = false
+
+v.titleLabel!.textColor = MaterialColor.white
+v.titleLabel!.font = RobotoFont.regularWithSize(24)
+v.titleLabel!.text = "Card Title"
+
+v.detailLabel!.textColor = MaterialColor.white
+v.detailLabel!.lineBreakMode = .ByWordWrapping
+v.detailLabel!.numberOfLines = 0
+v.detailLabel!.text = "I am a very simple card. I am good at containing small bits of information. I am convenient because I require little code to use effectively."
+
+let b1: FlatButton = FlatButton()
+b1.setImage(UIImage(named:  "ic_star_white"), forState: .Normal)
+b1.setImage(UIImage(named:  "ic_star_white"), forState: .Highlighted)
+b1.pulseColor = MaterialColor.white
+
+v.rightButtons = [b1]
+
+// Add to UIViewController
+view.addSubview(v)
+v.translatesAutoresizingMaskIntoConstraints = false
+MaterialLayout.alignToParentHorizontallyWithInsets(view, child: v, left: 20, right: 20)
+MaterialLayout.alignFromTop(view, child: v, top: 100)
+```
+
+### Wonderful ImageCardView
+
+An ImageCardView is a great way to enclose many components into a single and presentable layout. Below is an example of setting one up.
+
+![MKPreview](http://www.materialkit.io/github/vid9.gif)
+
+```swift
+let v: ImageCardView = ImageCardView(image: UIImage(named: "img2"))!
+v.pulseColor = MaterialColor.blueGrey.lighten4
+v.pulseFill = true
+
+v.titleLabel = MaterialLabel()
+v.titleLabel!.textColor = MaterialColor.white
+v.titleLabel!.font = RobotoFont.regularWithSize(24)
+v.titleLabel!.text = "Card Title"
+
+v.detailLabel = MaterialLabel()
+v.detailLabel!.lineBreakMode = .ByWordWrapping
+v.detailLabel!.numberOfLines = 0
+v.detailLabel!.text = "I am a very simple card. I am good at containing small bits of information. I am convenient because I require little code to use effectively."
+
+let b1: FlatButton = FlatButton()
+b1.setTitle("Btn 1", forState: .Normal)
+
+let b2: FlatButton = FlatButton()
+b2.setTitle("Btn 2", forState: .Normal)
+
+v.leftButtons = [b1, b2]
+
+let b3: FlatButton = FlatButton()
+b3.setImage(UIImage(named:  "ic_star_blue_grey"), forState: .Normal)
+b3.setImage(UIImage(named:  "ic_star_blue_grey"), forState: .Highlighted)
+b3.pulseColor = MaterialColor.blueGrey.darken4
+
+v.rightButtons = [b3]
+
+// Add to UIViewController.
+view.addSubview(v)
+v.translatesAutoresizingMaskIntoConstraints = false
+MaterialLayout.alignToParentHorizontallyWithInsets(view, child: v, left: 20, right: 20)
+MaterialLayout.alignFromTop(view, child: v, top: 100)
+```
+
+### Easy MaterialAnimation
+
+Animations are a wonderful way to add life to your application. MaterialAnimation is a lightweight API for constructing complex animations. Below is an example of an animation.
+
+![MKPreview](http://www.materialkit.io/github/vid10.gif)
+
+```swift
+let v: MaterialPulseView = MaterialPulseView(frame: CGRectMake(107, 107, 200, 200))
+v.spotlight = true
+v.shape = .Circle
+v.shadowDepth = .Depth3
+v.borderWidth = .Border5
+v.borderColor = MaterialColor.blue.accent4
+v.backgroundColor = MaterialColor.amber.base
+
+// Add to UIViewController.
+view.addSubview(v)
+
+// Play animation group.
+v.animation(MaterialAnimation.animationGroup([
+	MaterialAnimation.rotation(3),
+	MaterialAnimation.position(CGPointMake(207, 400)),
+	MaterialAnimation.cornerRadius(30),
+	MaterialAnimation.backgroundColor(MaterialColor.red.darken1)
+], duration: 1))
 ```
 
 ### License
 
-
 [AGPLv3](http://choosealicense.com/licenses/agpl-3.0/)
-
 
 ### Contributors
 
-
 * [Daniel Dahan](https://github.com/danieldahan)
 * [Adam Dahan](https://github.com/adamdahan)
-* [Michael Reyder](https://github.com/mishaGK)
+* [Michael Reyder](https://github.com/michaelReyder)
