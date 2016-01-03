@@ -46,3 +46,30 @@ The MaterialKit framework is a fast growing project and will encounter changes t
 * **leftButtonsInsetsRef** is now **leftButtonsInset**.
 * **rightButtonsInsets** is now **rightButtonsInsetPreset**.
 * **rightButtonsInsetsRef** is now **rightButtonsInset**.
+
+#### MaterialButton
+
+* **shrink** is now **shrinkAnimation**.
+
+#### MaterialLabel
+
+* **wrapped** is no longer an Optional.
+* **contentsScale** is no longer an Optional.
+
+#### MaterialPulseView
+
+* **shrink** is now **shrinkAnimation**.
+* **updatedPulseLayer** is now **updatePulseLayer**.
+
+#### NavigationBarView
+
+* **contentInsets** is now **contentInsetPreset**.
+* **contentInsetsRef** is now **contentInset**.
+* **titleLabelInsets** is now **titleLabelInsetPreset**.
+* **titleLabelInsetsRef** is now **titleLabelInset**.
+* **detailLabelInsets** is now **detailLabelInsetPreset**.
+* **detailLabelInsetsRef** is now **detailLabelInset**.
+* **leftButtonsInsets** is now **leftButtonsInsetPreset**.
+* **leftButtonsInsetsRef** is now **leftButtonsInset**.
+* **rightButtonsInsets** is now **rightButtonsInsetPreset**.
+* **rightButtonsInsetsRef** is now **rightButtonsInset**.
