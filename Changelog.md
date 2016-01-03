@@ -75,3 +75,8 @@ The MaterialKit framework is a fast growing project and will encounter changes t
 #### SideNavigationViewController
 
 * When setting the **enabled** property, gestures are removed and added appropriately. 
+
+#### TextField
+
+* **titleLabelNormalColor** is now **titleLabelTextColor**.
+* **titleLabelHighlightedColor** is now **titleLabelActiveTextColor**.
