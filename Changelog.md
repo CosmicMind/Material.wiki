@@ -22,4 +22,12 @@ The MaterialKit framework is a fast growing project and will encounter changes t
 * **dividerInsets** is now **dividerInsetPreset**.
 * **dividerInsetRef** is now **dividerInset**.
 * **contentInsets** is now **contentInsetPreset**.
-* **contentInsets** is now **contentInset**.
+* **contentInsetsRef** is now **contentInset**.
+* **titleLabelInsets** is now **titleLabelInsetPreset**.
+* **titleLabelInsetsRef** is now **titleLabelInset**.
+* **detailLabelInsets** is now **detailLabelInsetPreset**.
+* **detailLabelInsetsRef** is now **detailLabelInset**.
+* **leftButtonsInsets** is now **leftButtonsInsetPreset**.
+* **leftButtonsInsetsRef** is now **leftButtonsInset**.
+* **rightButtonsInsets** is now **rightButtonsInsetPreset**.
+* **rightButtonsInsetsRef** is now **rightButtonsInset**.
