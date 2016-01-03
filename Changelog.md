@@ -1,5 +1,10 @@
 The MaterialKit framework is a fast growing project and will encounter changes throughout its development. It is recommended that the changelog be reviewed prior to updating versions.
 
+### 1.27.1
+
+* Updated README to include Changelog link.
+* Removed examples from the README. 
+
 ### 1.27.0
 
 #### MaterialTheme
