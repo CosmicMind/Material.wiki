@@ -3,7 +3,6 @@ The MaterialKit framework is a fast growing project and will encounter changes t
 ### 1.27.1
 
 * Updated README to include Changelog link.
-* Removed examples from the README. 
 
 ### 1.27.0
 
