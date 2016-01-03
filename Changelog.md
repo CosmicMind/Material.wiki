@@ -8,7 +8,18 @@ The MaterialKit framework is a fast growing project and will encounter changes t
 
 * Has been removed completely. 
 
+#### MaterialEdgeInsets
+
+* **MaterialEdgeInsets** is now **MaterialEdgeInsetPreset**.
+
 #### CaptureView
 
-* __contentInsets__ is now __contentInsetPreset__.
-* __contentInsetsRef__ is now __contentInset__.
+* **contentInsets** is now **contentInsetPreset**.
+* **contentInsetsRef** is now **contentInset**.
+
+#### CardView
+
+* **dividerInsets** is now **dividerInsetPreset**.
+* **dividerInsetRef** is now **dividerInset**.
+* **contentInsets** is now **contentInsetPreset**.
+* **contentInsets** is now **contentInset**.
