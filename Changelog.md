@@ -1,8 +1,8 @@
 ### MaterialKit Changelog
 
-The MaterialKit framework is a fast growing project and will encounter changes throughout its development. It is recommended that the changelog be reviewed prior to updating versions. In general we aim to make the least amount of breaking changes as possible. Thank you and happy coding. 
+The MaterialKit framework is a fast growing project and will encounter changes throughout its development. It is recommended that the changelog be reviewed prior to updating versions. In general we aim to make the least amount of breaking changes as possible. 
 
-### 1.27
+### 1.27.0
 
 #### MaterialTheme
 
