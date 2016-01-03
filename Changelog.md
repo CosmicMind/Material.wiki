@@ -11,4 +11,4 @@ The MaterialKit framework is a fast growing project and will encounter changes t
 #### CaptureView
 
 * __contentInsets__ is now __contentInsetPreset__.
-* __contentInsetsRef** is now __contentInset__.
+* __contentInsetsRef__ is now __contentInset__.
