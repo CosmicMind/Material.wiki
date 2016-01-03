@@ -73,3 +73,7 @@ The MaterialKit framework is a fast growing project and will encounter changes t
 * **leftButtonsInsetsRef** is now **leftButtonsInset**.
 * **rightButtonsInsets** is now **rightButtonsInsetPreset**.
 * **rightButtonsInsetsRef** is now **rightButtonsInset**.
+
+#### SideNavigationViewController
+
+* When setting the **enabled** property, gestures are removed and added appropriately. 
