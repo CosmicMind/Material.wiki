@@ -1,5 +1,18 @@
 The MaterialKit framework is a fast growing project and will encounter changes throughout its development. It is recommended that the changelog be reviewed prior to updating versions.
 
+### 1.27.2
+
+#### TextField
+
+* **titleLabelTextColor** is now **titleLabelColor**.
+* **titleLabelActiveTextColor** is now **titleLabelActiveColor**.
+* **detailLabelActiveTextColor** is now **detailLabelActiveColor**.
+
+#### TextView
+
+* **titleLabelTextColor** is now **titleLabelColor**.
+* **titleLabelActiveTextColor** is now **titleLabelActiveColor**.
+
 ### 1.27.1
 
 * Updated README to include Changelog link.
