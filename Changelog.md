@@ -1,10 +1,16 @@
 The MaterialKit framework is a fast growing project and will encounter changes throughout its development. It is recommended that the changelog be reviewed prior to updating versions.
 
-### 1.27.4
+## 1.27.5
+
+* Updated icon set in example projects. 
+* Updated Resources folder with latest graphics.
+* Updated README. 
+
+## 1.27.4
 
 * Removed the File Class.
 
-### 1.27.3
+## 1.27.3
 
 * Updated README to correct TextField example.
 
@@ -21,11 +27,11 @@ The MaterialKit framework is a fast growing project and will encounter changes t
 * **titleLabelTextColor** is now **titleLabelColor**.
 * **titleLabelActiveTextColor** is now **titleLabelActiveColor**.
 
-### 1.27.1
+## 1.27.1
 
 * Updated README to include Changelog link.
 
-### 1.27.0
+## 1.27.0
 
 #### MaterialTheme
 
