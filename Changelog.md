@@ -1,5 +1,9 @@
 The MaterialKit framework is a fast growing project and will encounter changes throughout its development. It is recommended that the changelog be reviewed prior to updating versions.
 
+## 1.27.11
+
+* Updated License Format.
+
 ## 1.27.10
 
 * Updated License Format.
