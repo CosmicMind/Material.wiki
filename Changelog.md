@@ -1,5 +1,9 @@
 The MaterialKit framework is a fast growing project and will encounter changes throughout its development. It is recommended that the changelog be reviewed prior to updating versions.
 
+## 1.27.7
+
+* Fixed an issue where the optional TextView.text property was being accessed and throwing an error when used in combination with Objective-C. 
+
 ## 1.27.6
 
 * Updated TextView internals to avoid optimization build issue with Carthage. 
