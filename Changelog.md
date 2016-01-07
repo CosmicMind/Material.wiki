@@ -1,5 +1,9 @@
 The MaterialKit framework is a fast growing project and will encounter changes throughout its development. It is recommended that the changelog be reviewed prior to updating versions.
 
+## 1.27.6
+
+* Updated TextView internals to avoid optimization build issue with Carthage. 
+
 ## 1.27.5
 
 * Updated icon set in example projects. 
