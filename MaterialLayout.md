@@ -1,0 +1,1 @@
+MaterialLayout is an API that simplifies the use of AutoLayout. It is intended to remove the concern of the AutoLayout syntax and to focus more on the desired look.  
