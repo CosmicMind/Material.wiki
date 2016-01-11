@@ -1,5 +1,11 @@
 The MaterialKit framework is a fast growing project and will encounter changes throughout its development. It is recommended that the changelog be reviewed prior to updating versions.
 
+## 1.27.12
+
+* Updates to the TextView and TextField were made to follow Google's spacing guidelines.
+* An issue with setting the TextView or TextField's text property has been fixed, where the title label was not being displayed when setting the text property.
+* Additional updates were made to many of the example projects. 
+
 ## 1.27.11
 
 * Updated License Format.
