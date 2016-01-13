@@ -121,7 +121,7 @@ MaterialKit is a growing project and will encounter changes throughout its devel
 <a name="sidenavigationviewcontroller"></a>
 ## SideNavigationViewController
 
-The SideNavigationViewController is an app wide navigation pattern. It generally provides overall app navigation with other useful items. Below is an example of the SideNavigationViewController, and in the Examples Programmatic directory, an example project is available using this component.
+The SideNavigationViewController is an app wide navigation pattern. It generally provides overall app navigation with other useful items.
 
 ![MaterialKitSideNavigationViewController](http://www.materialkit.io/MK/MaterialKitSideNavigationViewController.gif)
 
@@ -130,7 +130,7 @@ The SideNavigationViewController is an app wide navigation pattern. It generally
 <a name="navigationbarview"></a>
 ## NavigationBarView
 
-A NavigationBarView is a fully featured navigation bar that supports orientation changes, background images, title and detail labels, both left and right button sets, and status bar settings. Below is an example of the NavigationBarView and in the Examples directory, an example project is available using this component.
+A NavigationBarView is a fully featured navigation bar that supports orientation changes, background images, title and detail labels, both left and right button sets, and status bar settings.
 
 ![MaterialKitNavigationBarView](http://www.materialkit.io/MK/MaterialKitNavigationBarView.gif)
 
@@ -142,7 +142,7 @@ A NavigationBarView is a fully featured navigation bar that supports orientation
 A TextField is an excellent way to improve UX. TextFields offer details
 that describe the usage and input results of text. For example, when a
 user enters an incorrect email, it is possible to display an error message
-under the TextField. Checkout the Examples directory for a project using this component.
+under the TextField.
 
 ![MaterialKitTextField](http://www.materialkit.io/MK/MaterialKitTextField.gif)
 
@@ -151,18 +151,16 @@ under the TextField. Checkout the Examples directory for a project using this co
 <a name="textview"></a>
 ## TextView
 
-Easily match any regular expression pattern in a body of text. Below is an example of the default hashtag pattern matching.
+A TextView is an excellent way to improve UX. TextViews offer details that describe the usage of text. In addition, TextViews may easily match any regular expression pattern in a body of text. Below is an example of the default hashtag pattern matching.
 
 ![MaterialKitTextView](http://www.materialkit.io/MK/MaterialKitTextView.gif)
-
-Checkout the Examples Programmatic directory for a sample project using this wonderful component.
 
 [Learn More About TextView](https://github.com/CosmicMind/MaterialKit/wiki/TextView)
 
 <a name="materiallayer"></a>
 ## MaterialLayer
 
-MaterialLayer is a lightweight CAShapeLayer used throughout MaterialKit. It is designed to easily take shape, depth, and animations. Below is an example demonstrating the ease of adding shape and depth to MaterialLayer.
+MaterialLayer is a lightweight CAShapeLayer used throughout MaterialKit. It is designed to easily take shape, depth, and animations.
 
 ![MaterialKitMaterialLayer](http://www.materialkit.io/MK/MaterialKitMaterialLayer.gif)
 
@@ -171,7 +169,7 @@ MaterialLayer is a lightweight CAShapeLayer used throughout MaterialKit. It is d
 <a name="materialview"></a>
 ## MaterialView
 
-MaterialView is the base UIView class used throughout MaterialKit. Like MaterialLayer, it is designed to easily take shape, depth, and animations. The major difference is that MaterialView has all the added features of the UIView class. Below is an example of setting a MaterialView's cornerRadius, shape, and depth.
+MaterialView is the base UIView class used throughout MaterialKit. Like MaterialLayer, it is designed to easily take shape, depth, and animations. The major difference is that MaterialView has all the added features of the UIView class.
 
 ![MaterialKitMaterialView](http://www.materialkit.io/MK/MaterialKitMaterialView.gif)
 
@@ -180,7 +178,7 @@ MaterialView is the base UIView class used throughout MaterialKit. Like Material
 <a name="materialpulseview"></a>
 ## MaterialPulseView
 
-MaterialPulseView is at the heart of all pulse animations. Any view that subclasses MaterialPulseView instantly inherits the pulse animation with full customizability. Below is an example of using MaterialPulseView.
+MaterialPulseView is at the heart of all pulse animations. Any view that subclasses MaterialPulseView instantly inherits the pulse animation with full customizability.
 
 ![MaterialKitMaterialPulseView](http://www.materialkit.io/MK/MaterialKitMaterialPulseView.gif)
 
@@ -216,7 +214,7 @@ A FabButton is essential to Material Design's overall look. Below showcases its 
 <a name="cardview"></a>
 ## CardView
 
-Right out of the box to a fully customizable configuration, CardView always stands out. Take a look at a few examples in action and find more in the Examples directory.
+Right out of the box to a fully customizable configuration, CardView always stands out. Take a look at a few examples in action.
 
 ![MaterialKitCardView](http://www.materialkit.io/MK/MaterialKitCardView.gif)
 
@@ -237,7 +235,7 @@ CardViews are so flexible they create entirely new components by removing all bu
 <a name="imagecardview"></a>
 ## ImageCardView
 
-Bold and attractive, ImageCardView is the next step from a CardView. In the Examples folder you will find examples using the ImageCardView. Below are some animations to give you an idea of the possibilities the ImageCardView has to offer.
+Bold and attractive, ImageCardView is the next step from a CardView. Below are some animations to give you an idea of the possibilities the ImageCardView has to offer.
 
 ![MaterialKitImageCardView](http://www.materialkit.io/MK/MaterialKitImageCardView.gif)
 
@@ -256,12 +254,10 @@ Add a new dimension of interactivity with CaptureView. CaptureView is a fully fu
 
 [Learn More About CaptureView](https://github.com/CosmicMind/MaterialKit/wiki/CaptureView)
 
-Checkout the Examples Programmatic directory for a sample project using this wonderful component.
-
 <a name="materialcolor"></a>
 ## MaterialColor
 
-MaterialColor is a complete Material Design color library. It uses base color values that expand to a range of lighter and darker shades, with the addition of accents. Below is an example of setting a FabButton's background color.
+MaterialColor is a complete Material Design color library. It uses base color values that expand to a range of lighter and darker shades, with the addition of accents.
 
 ![MaterialKitMaterialColorPalette](http://www.materialkit.io/MK/MaterialKitMaterialColorPalette.png)
 
