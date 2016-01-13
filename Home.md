@@ -10,12 +10,12 @@ MaterialKit is a graphics and animation framework based on Google's Material Des
 - [x] Base Material Layers & Material Views To Create New UI Components
 - [x] Side Navigation View Controller
 - [x] Navigation Bar View
-- [x] Complete Material Color Library
 - [x] Material Buttons
 - [x] Material Card Views
 - [x] Camera / Video Extension With Extensive Functionality
 - [x] Layout Library To Simplify AutoLayout
 - [x] Animation Extension To Create Intricate Animations
+- [x] Complete Material Color Library
 - [x] Example Projects
 
 ## Requirements
