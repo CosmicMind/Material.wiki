@@ -1,4 +1,4 @@
-The MaterialKit framework is a fast growing project and will encounter changes throughout its development. It is recommended that the changelog be reviewed prior to updating versions.
+MaterialKit is a growing project and will encounter changes throughout its development. It is recommended that the Changelog be reviewed prior to updating versions.
 
 ## 1.27.13
 
@@ -8,7 +8,7 @@ The MaterialKit framework is a fast growing project and will encounter changes t
 
 * Updates to the TextView and TextField were made to follow Google's spacing guidelines.
 * An issue with setting the TextView or TextField's text property has been fixed, where the title label was not being displayed when setting the text property.
-* Additional updates were made to many of the example projects. 
+* Additional updates were made to many of the example projects.
 
 ## 1.27.11
 
@@ -42,21 +42,21 @@ THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS" AND 
 
 ## 1.27.8
 
-* Added @objc to TextView and TextViewDelegate to eliminate conflicts when using swift within an Objective-C project. 
+* Added @objc to TextView and TextViewDelegate to eliminate conflicts when using swift within an Objective-C project.
 
 ## 1.27.7
 
-* Fixed an issue where the optional TextView.text property was being accessed and throwing an error when used in combination with Objective-C. 
+* Fixed an issue where the optional TextView.text property was being accessed and throwing an error when used in combination with Objective-C.
 
 ## 1.27.6
 
-* Updated TextView internals to avoid optimization build issue with Carthage. 
+* Updated TextView internals to avoid optimization build issue with Carthage.
 
 ## 1.27.5
 
-* Updated icon set in example projects. 
+* Updated icon set in example projects.
 * Updated Resources folder with latest graphics.
-* Updated README. 
+* Updated README.
 
 ## 1.27.4
 
@@ -87,7 +87,7 @@ THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS" AND 
 
 #### MaterialTheme
 
-* Has been removed completely. 
+* Has been removed completely.
 
 #### MaterialEdgeInsets
 
@@ -157,7 +157,7 @@ THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS" AND 
 
 #### SideNavigationViewController
 
-* When setting the **enabled** property, gestures are removed and added appropriately. 
+* When setting the **enabled** property, gestures are removed and added appropriately.
 
 #### TextField
 
