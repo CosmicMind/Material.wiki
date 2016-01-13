@@ -90,6 +90,7 @@ MaterialKit is a growing project and will encounter changes throughout its devel
 ## A Tour  
 
 * [SideNavigationViewController](#sidenavigationviewcontroller)
+* [NavigationBarView](#navigationbarview)
 * [TextField](#textfield)
 * [TextView](#textview)
 * [MaterialLayer](#materiallayer)
@@ -98,7 +99,6 @@ MaterialKit is a growing project and will encounter changes throughout its devel
 * [FlatButton](#flatbutton)
 * [RaisedButton](#raisedbutton)
 * [FabButton](#fabbutton)
-* [NavigationBarView](#navigationbarview)
 * [CardView](#cardview)
 * [ImageCardView](#imagecardview)
 * [CaptureView](#captureview)
@@ -121,9 +121,16 @@ MaterialKit is a growing project and will encounter changes throughout its devel
 <a name="sidenavigationviewcontroller"></a>
 ## SideNavigationViewController
 
-The SideNavigationViewController is an app wide navigation pattern. It generally provides overall app navigation with other useful items. Below is an example of the SideNavigationViewController and in the Examples Programmatic directory, an example project is available using this component.
+The SideNavigationViewController is an app wide navigation pattern. It generally provides overall app navigation with other useful items. Below is an example of the SideNavigationViewController, and in the Examples Programmatic directory, an example project is available using this component.
 
 ![MaterialKitSideNavigationViewController](http://www.materialkit.io/MK/MaterialKitSideNavigationViewController.gif)
+
+<a name="navigationbarview"></a>
+## NavigationBarView
+
+A NavigationBarView is a fully featured navigation bar that supports orientation changes, background images, title and detail labels, both left and right button sets, and status bar settings. Below is an example of the NavigationBarView and in the Examples directory, an example project is available using this component.
+
+![MaterialKitNavigationBarView](http://www.materialkit.io/MK/MaterialKitNavigationBarView.gif)
 
 <a name="textfield"></a>
 ## TextField
@@ -260,85 +267,6 @@ button.setImage(img, forState: .Highlighted)
 
 // Add button to UIViewController.
 view.addSubview(button)
-```
-
-<a name="navigationbarview"></a>
-## NavigationBarView
-
-A NavigationBarView is a fully featured NavigationBar that supports orientation changes,
-background images, title and detail labels, both left and right button sets, and
-status bar settings. Below is an example of its usage.
-
-![MaterialKitNavigationBarView](http://www.materialkit.io/MK/MaterialKitNavigationBarView.gif)
-
-```swift
-let navigationBarView: NavigationBarView = NavigationBarView()
-navigationBarView.backgroundColor = MaterialColor.indigo.darken1
-
-/*
-To lighten the status bar - add the
-"View controller-based status bar appearance = NO"
-to your info.plist file and set the following property.
-*/
-navigationBarView.statusBarStyle = .LightContent
-
-// Title label.
-let titleLabel: UILabel = UILabel()
-titleLabel.text = "MaterialKit"
-titleLabel.textAlignment = .Left
-titleLabel.textColor = MaterialColor.white
-titleLabel.font = RobotoFont.regularWithSize(20)
-navigationBarView.titleLabel = titleLabel
-navigationBarView.titleLabelInset.left = 64
-
-// Detail label.
-let detailLabel: UILabel = UILabel()
-detailLabel.text = "Build Beautiful Software"
-detailLabel.textAlignment = .Left
-detailLabel.textColor = MaterialColor.white
-detailLabel.font = RobotoFont.regularWithSize(12)
-navigationBarView.detailLabel = detailLabel
-navigationBarView.detailLabelInset.left = 64
-
-// Menu button.
-let img1: UIImage? = UIImage(named: "ic_menu_white")
-let btn1: FlatButton = FlatButton()
-btn1.pulseColor = MaterialColor.white
-btn1.pulseFill = true
-btn1.pulseScale = false
-btn1.setImage(img1, forState: .Normal)
-btn1.setImage(img1, forState: .Highlighted)
-
-// Star button.
-let img2: UIImage? = UIImage(named: "ic_star_white")
-let btn2: FlatButton = FlatButton()
-btn2.pulseColor = MaterialColor.white
-btn2.pulseFill = true
-btn2.pulseScale = false
-btn2.setImage(img2, forState: .Normal)
-btn2.setImage(img2, forState: .Highlighted)
-
-// Search button.
-let img3: UIImage? = UIImage(named: "ic_search_white")
-let btn3: FlatButton = FlatButton()
-btn3.pulseColor = MaterialColor.white
-btn3.pulseFill = true
-btn3.pulseScale = false
-btn3.setImage(img3, forState: .Normal)
-btn3.setImage(img3, forState: .Highlighted)
-
-// Add buttons to left side.
-navigationBarView.leftButtons = [btn1]
-
-// Add buttons to right side.
-navigationBarView.rightButtons = [btn2, btn3]
-
-// To support orientation changes, use MaterialLayout.
-view.addSubview(navigationBarView)
-navigationBarView.translatesAutoresizingMaskIntoConstraints = false
-MaterialLayout.alignFromTop(view, child: navigationBarView)
-MaterialLayout.alignToParentHorizontally(view, child: navigationBarView)
-MaterialLayout.height(view, child: navigationBarView, height: 70)
 ```
 
 <a name="cardview"></a>
