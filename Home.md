@@ -2,12 +2,26 @@
 
 # Welcome to MaterialKit
 
-MaterialKit is a graphics and animation framework based on Google's Material Design. A major goal in the design of MaterialKit is to allow the creativity of others to easily be expressed. The following README is written to get you started, and is by no means a complete tutorial on all that is possible. Additional examples may be found in the Examples directory that go beyond the README documentation.
+MaterialKit is a graphics and animation framework based on Google's Material Design. A major goal in the design of MaterialKit is to allow the creativity of others to easily be expressed.
 
-## How To Get Started
+## Features
 
-- [Download MaterialKit](https://github.com/CosmicMind/MaterialKit/archive/master.zip).
-- Explore the examples in the Examples directory.
+- [x] Fully Configurable UI Components
+- [x] Base Material Layers & Material Views To Create New UI Components
+- [x] Side Navigation View Controller
+- [x] Navigation Bar View
+- [x] Complete Material Color Library
+- [x] Material Buttons
+- [x] Material Card Views
+- [x] Camera / Video Extension With Extensive Functionality
+- [x] Layout Library To Simplify AutoLayout
+- [x] Animation Extension To Create Intricate Animations
+- [x] Example Projects
+
+## Requirements
+
+* iOS 8.0+
+* Xcode 7.2+
 
 ## Communication
 
@@ -17,7 +31,11 @@ MaterialKit is a graphics and animation framework based on Google's Material Des
 - If you **have a feature request**, open an issue.
 - If you **want to contribute**, submit a pull request.
 
-### CocoaPods
+## Installation
+> **Embedded frameworks require a minimum deployment target of iOS 8 or OS X Mavericks (10.9).**
+> - [Download MaterialKit](https://github.com/CosmicMind/MaterialKit/archive/master.zip)
+
+## CocoaPods
 
 [CocoaPods](http://cocoapods.org) is a dependency manager for Cocoa projects. You can install it with the following command:
 
@@ -43,7 +61,7 @@ Then, run the following command:
 $ pod install
 ```
 
-### Carthage Support
+## Carthage
 
 Carthage is a decentralized dependency manager that builds your dependencies and provides you with binary frameworks.
 
@@ -59,13 +77,17 @@ To integrate MaterialKit into your Xcode project using Carthage, specify it in y
 github "CosmicMind/MaterialKit"
 ```
 
-Run carthage to build the framework and drag the built MaterialKit.framework into your Xcode project.
+Run `carthage update` to build the framework and drag the built `MaterialKit.framework` into your Xcode project.
 
-### Changelog
+## Changelog
 
-The MaterialKit framework is a fast growing project and will encounter changes throughout its development. It is recommended that the [Changelog](https://github.com/CosmicMind/MaterialKit/wiki/Changelog) be reviewed prior to updating versions.
+MaterialKit is a growing project and will encounter changes throughout its development. It is recommended that the [Changelog](https://github.com/CosmicMind/MaterialKit/wiki/Changelog) be reviewed prior to updating versions.
 
-### A Quick Tour  
+## Examples
+
+* Visit the Examples directory to see example projects using MaterialKit.
+
+## A Tour  
 
 * [SideNavigationViewController](#sidenavigationviewcontroller)
 * [TextField](#textfield)
@@ -82,7 +104,7 @@ The MaterialKit framework is a fast growing project and will encounter changes t
 * [CaptureView](#captureview)
 * [MaterialColor](#materialcolor)
 
-### Upcoming
+## Upcoming
 
 * SearchBarView
 * SearchBarViewController
@@ -97,14 +119,14 @@ The MaterialKit framework is a fast growing project and will encounter changes t
 * More Examples
 
 <a name="sidenavigationviewcontroller"></a>
-### SideNavigationViewController
+## SideNavigationViewController
 
 The SideNavigationViewController is an app wide navigation pattern. It generally provides overall app navigation with other useful items. Below is an example of the SideNavigationViewController and in the Examples Programmatic directory, an example project is available using this component.
 
 ![MaterialKitSideNavigationViewController](http://www.materialkit.io/MK/MaterialKitSideNavigationViewController.gif)
 
 <a name="textfield"></a>
-### TextField
+## TextField
 
 A TextField is an excellent way to improve UX. TextFields offer details
 that describe the usage and input results of text. For example, when a
@@ -130,7 +152,7 @@ view.addSubview(textField)
 ```
 
 <a name="textview"></a>
-### TextView
+## TextView
 
 Easily match any regular expression pattern in a body of text. Below is an example of the default hashtag pattern matching.
 
@@ -139,7 +161,7 @@ Easily match any regular expression pattern in a body of text. Below is an examp
 Checkout the Examples Programmatic directory for a sample project using this wonderful component.
 
 <a name="materiallayer"></a>
-### MaterialLayer
+## MaterialLayer
 
 MaterialLayer is a lightweight CAShapeLayer used throughout MaterialKit. It is designed to easily take shape, depth, and animations. Below is an example demonstrating the ease of adding shape and depth to MaterialLayer.
 
@@ -156,7 +178,7 @@ view.layer.addSublayer(materialLayer)
 ```
 
 <a name="materialview"></a>
-### MaterialView
+## MaterialView
 
 MaterialView is the base UIView class used throughout MaterialKit. Like MaterialLayer, it is designed to easily take shape, depth, and animations. The major difference is that MaterialView has all the added features of the UIView class. Below is an example of setting a MaterialView's cornerRadius, shape, and depth.
 
@@ -174,7 +196,7 @@ view.addSubview(materialView)
 ```
 
 <a name="materialpulseview"></a>
-### MaterialPulseView
+## MaterialPulseView
 
 MaterialPulseView is at the heart of all pulse animations. Any view that subclasses MaterialPulseView instantly inherits the pulse animation with full customizability. Below is an example of using MaterialPulseView.
 
@@ -192,7 +214,7 @@ view.addSubview(pulseView)
 ```
 
 <a name="flatbutton"></a>
-### FlatButton
+## FlatButton
 
 A FlatButton is simple, clean, and very effective. Below is an example of a FlatButton in action.
 
@@ -208,7 +230,7 @@ view.addSubview(button)
 ```
 
 <a name="raisedbutton"></a>
-### RaisedButton
+## RaisedButton
 
 A RaisedButton is sure to get attention. Take a look at the following animation example.
 
@@ -224,7 +246,7 @@ view.addSubview(button)
 ```
 
 <a name="fabbutton"></a>
-### FabButton
+## FabButton
 
 A FabButton is essential to Material Design's overall look. Below showcases its beauty.
 
@@ -241,7 +263,7 @@ view.addSubview(button)
 ```
 
 <a name="navigationbarview"></a>
-### NavigationBarView
+## NavigationBarView
 
 A NavigationBarView is a fully featured NavigationBar that supports orientation changes,
 background images, title and detail labels, both left and right button sets, and
@@ -320,7 +342,7 @@ MaterialLayout.height(view, child: navigationBarView, height: 70)
 ```
 
 <a name="cardview"></a>
-### CardView
+## CardView
 
 Right out of the box to a fully customizable configuration, CardView always stands out. Take a look at a few examples in action and find more in the Examples directory.
 
@@ -512,7 +534,7 @@ MaterialLayout.alignToParentHorizontally(view, child: cardView, left: 20, right:
 ```
 
 <a name="imagecardview"></a>
-### ImageCardView
+## ImageCardView
 
 Bold and attractive, ImageCardView is the next step from a CardView. In the Examples folder you will find examples using the ImageCardView. Below are some animations to give you an idea of the possibilities the ImageCardView has to offer.
 
@@ -622,7 +644,7 @@ MaterialLayout.alignToParentHorizontally(view, child: imageCardView, left: 20, r
 ```
 
 <a name="captureview"></a>
-### CaptureView
+## CaptureView
 
 Add a new dimension of interactivity with CaptureView. CaptureView is a fully functional camera that is completely customizable.
 
@@ -631,7 +653,7 @@ Add a new dimension of interactivity with CaptureView. CaptureView is a fully fu
 Checkout the Examples Programmatic directory for a sample project using this wonderful component.
 
 <a name="materialcolor"></a>
-### MaterialColor
+## MaterialColor
 
 MaterialColor is a complete Material Design color library. It uses base color values that expand to a range of lighter and darker shades, with the addition of accents. Below is an example of setting a FabButton's background color.
 
@@ -642,7 +664,7 @@ let button: FabButton = FabButton()
 button.backgroundColor = MaterialColor.blue.darken1
 ```
 
-### License
+## License
 
 Copyright (C) 2015 - 2016, Daniel Dahan and CosmicMind, Inc. <http://cosmicmind.io>. All rights reserved.
 
