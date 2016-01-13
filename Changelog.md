@@ -1,5 +1,10 @@
 MaterialKit is a growing project and will encounter changes throughout its development. It is recommended that the Changelog be reviewed prior to updating versions.
 
+## 1.27.14
+
+* The SideNavigationViewController example project has been updated. 
+* Updated README. 
+
 ## 1.27.13
 
 * An updated SideNavigationViewController example has been added to the Examples Programmatic directory. It includes a fresh new look and a reusable template for your applications.
