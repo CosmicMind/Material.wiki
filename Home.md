@@ -32,7 +32,7 @@ MaterialKit is a graphics and animation framework based on Google's Material Des
 - If you **want to contribute**, submit a pull request.
 
 ## Installation
-> **Embedded frameworks require a minimum deployment target of iOS 8**
+> **Embedded frameworks require a minimum deployment target of iOS 8.**
 > - [Download MaterialKit](https://github.com/CosmicMind/MaterialKit/archive/master.zip)
 
 ## CocoaPods
