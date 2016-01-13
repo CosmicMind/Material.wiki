@@ -146,21 +146,7 @@ under the TextField. Checkout the Examples directory for a project using this co
 
 ![MaterialKitTextField](http://www.materialkit.io/MK/MaterialKitTextField.gif)
 
-```swift
-let textField: TextField = TextField(frame: CGRectMake(57, 100, 300, 24))
-textField.placeholder = "First Name"
-textField.font = RobotoFont.regularWithSize(20)
-textField.textColor = MaterialColor.black
-
-textField.titleLabel = UILabel()
-textField.titleLabel!.font = RobotoFont.mediumWithSize(12)
-textField.titleLabelColor = MaterialColor.grey.lighten1
-textField.titleLabelActiveColor = MaterialColor.blue.accent3
-textField.clearButtonMode = .WhileEditing
-
-// Add textField to UIViewController.
-view.addSubview(textField)
-```
+[Learn More About TextField](https://github.com/CosmicMind/MaterialKit/wiki/TextField)
 
 <a name="textview"></a>
 ## TextView
@@ -171,6 +157,8 @@ Easily match any regular expression pattern in a body of text. Below is an examp
 
 Checkout the Examples Programmatic directory for a sample project using this wonderful component.
 
+[Learn More About TextView](https://github.com/CosmicMind/MaterialKit/wiki/TextView)
+
 <a name="materiallayer"></a>
 ## MaterialLayer
 
@@ -178,15 +166,7 @@ MaterialLayer is a lightweight CAShapeLayer used throughout MaterialKit. It is d
 
 ![MaterialKitMaterialLayer](http://www.materialkit.io/MK/MaterialKitMaterialLayer.gif)
 
-```swift
-let materialLayer: MaterialLayer = MaterialLayer(frame: CGRectMake(132, 132, 150, 150))
-materialLayer.image = UIImage(named: "CosmicMindAppIcon")
-materialLayer.shape = .Circle
-materialLayer.shadowDepth = .Depth2
-
-// Add materialLayer to UIViewController.
-view.layer.addSublayer(materialLayer)
-```
+[Learn More About MaterialLayer](https://github.com/CosmicMind/MaterialKit/wiki/MaterialLayer)
 
 <a name="materialview"></a>
 ## MaterialView
@@ -195,16 +175,7 @@ MaterialView is the base UIView class used throughout MaterialKit. Like Material
 
 ![MaterialKitMaterialView](http://www.materialkit.io/MK/MaterialKitMaterialView.gif)
 
-```swift
-let materialView: MaterialView = MaterialView(frame: CGRectMake(132, 132, 150, 150))
-materialView.image = UIImage(named: "FocusAppIcon")
-materialView.shape = .Square
-materialView.shadowDepth = .Depth2
-materialView.cornerRadius = .Radius3
-
-// Add materialView to UIViewController.
-view.addSubview(materialView)
-```
+[Learn More About MaterialView](https://github.com/CosmicMind/MaterialKit/wiki/MaterialView)
 
 <a name="materialpulseview"></a>
 ## MaterialPulseView
@@ -213,16 +184,7 @@ MaterialPulseView is at the heart of all pulse animations. Any view that subclas
 
 ![MaterialKitMaterialPulseView](http://www.materialkit.io/MK/MaterialKitMaterialPulseView.gif)
 
-```swift
-let pulseView: MaterialPulseView = MaterialPulseView(frame: CGRectMake(132, 132, 150, 150))
-pulseView.image = UIImage(named: "GraphKitAppIcon")
-pulseView.shape = .Square
-pulseView.depth = .Depth2
-pulseView.cornerRadius = .Radius4
-
-// Add pulseView to UIViewController.
-view.addSubview(pulseView)
-```
+[Learn More About MaterialPulseView](https://github.com/CosmicMind/MaterialKit/wiki/MaterialPulseView)
 
 <a name="flatbutton"></a>
 ## FlatButton
@@ -231,14 +193,7 @@ A FlatButton is simple, clean, and very effective. Below is an example of a Flat
 
 ![MaterialKitFlatButton](http://www.materialkit.io/MK/MaterialKitFlatButton.gif)
 
-```swift
-let button: FlatButton = FlatButton(frame: CGRectMake(107, 107, 200, 65))
-button.setTitle("Flat", forState: .Normal)
-button.titleLabel!.font = RobotoFont.mediumWithSize(32)
-
-// Add button to UIViewController.
-view.addSubview(button)
-```
+[Learn More About FlatButton](https://github.com/CosmicMind/MaterialKit/wiki/FlatButton)
 
 <a name="raisedbutton"></a>
 ## RaisedButton
