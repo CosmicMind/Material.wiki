@@ -89,6 +89,7 @@ MaterialKit is a growing project and will encounter changes throughout its devel
 
 ## A Tour  
 
+* [MaterialColor](#materialcolor)
 * [SideNavigationViewController](#sidenavigationviewcontroller)
 * [NavigationBarView](#navigationbarview)
 * [TextField](#textfield)
@@ -102,7 +103,6 @@ MaterialKit is a growing project and will encounter changes throughout its devel
 * [CardView](#cardview)
 * [ImageCardView](#imagecardview)
 * [CaptureView](#captureview)
-* [MaterialColor](#materialcolor)
 
 ## Upcoming
 
@@ -117,6 +117,15 @@ MaterialKit is a growing project and will encounter changes throughout its devel
 * DatePicker
 * TimePicker
 * More Examples
+
+<a name="materialcolor"></a>
+## MaterialColor
+
+MaterialColor is a complete Material Design color library. It uses base color values that expand to a range of lighter and darker shades, with the addition of accents.
+
+![MaterialKitMaterialColorPalette](http://www.materialkit.io/MK/MaterialKitMaterialColorPalette.png)
+
+[Learn More About MaterialColor](https://github.com/CosmicMind/MaterialKit/wiki/MaterialColor)
 
 <a name="sidenavigationviewcontroller"></a>
 ## SideNavigationViewController
@@ -253,15 +262,6 @@ Add a new dimension of interactivity with CaptureView. CaptureView is a fully fu
 ![MaterialKitCaptureView](http://www.materialkit.io/MK/MaterialKitCaptureView.jpg)
 
 [Learn More About CaptureView](https://github.com/CosmicMind/MaterialKit/wiki/CaptureView)
-
-<a name="materialcolor"></a>
-## MaterialColor
-
-MaterialColor is a complete Material Design color library. It uses base color values that expand to a range of lighter and darker shades, with the addition of accents.
-
-![MaterialKitMaterialColorPalette](http://www.materialkit.io/MK/MaterialKitMaterialColorPalette.png)
-
-[Learn More About MaterialColor](https://github.com/CosmicMind/MaterialKit/wiki/MaterialColor)
 
 ## License
 
