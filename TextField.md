@@ -3,7 +3,7 @@ that describe the usage and input results of text. For example, when a
 user enters an incorrect email, it is possible to display an error message
 under the TextField. Checkout the Examples directory for a project using this component.
 
-![MaterialKitTextField](http://www.materialkit.io/MK/MaterialKitTextField.gif)
+![MaterialTextField](http://www.cosmicmind.io/MK/MaterialTextField.gif)
 
 ```swift
 let textField: TextField = TextField(frame: CGRectMake(57, 100, 300, 24))

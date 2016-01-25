@@ -1,15 +1,5 @@
 Material is a growing project and will encounter changes throughout its development. It is recommended that the Changelog be reviewed prior to updating versions.
 
-## 1.28.1
-
-* Updated README.
-
-## 1.28.0
-
-* Updated framework name to Material to avoid conflicts with other frameworks.
-* Updated default TextField animation distance for titleLabel to 8.
-* Updated default TextView animation distance for titleLabel to 8.
-
 ## 1.27.14
 
 * The SideNavigationViewController example project has been updated. 
@@ -35,7 +25,7 @@ Material is a growing project and will encounter changes throughout its developm
 
 ## 1.27.9
 
-* MaterialKit is moving to a BSD license.
+* Material is moving to a BSD license.
 
 Copyright (C) 2015 - 2016, Daniel Dahan and CosmicMind, Inc. http://cosmicmind.io. All rights reserved.
 
@@ -49,7 +39,7 @@ Redistributions in binary form must reproduce the above copyright notice,
 this list of conditions and the following disclaimer in the documentation
 and/or other materials provided with the distribution.
 
-Neither the name of MaterialKit nor the names of its
+Neither the name of Material nor the names of its
 contributors may be used to endorse or promote products derived from
 this software without specific prior written permission.
 

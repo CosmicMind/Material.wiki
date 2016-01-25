@@ -1,6 +1,6 @@
 A FabButton is essential to Material Design's overall look. Below showcases its beauty.
 
-![MaterialKitFabButton](http://www.materialkit.io/MK/MaterialKitFabButton.gif)
+![MaterialFabButton](http://www.cosmicmind.io/MK/MaterialFabButton.gif)
 
 ```swift
 let img: UIImage? = UIImage(named: "ic_create_white")

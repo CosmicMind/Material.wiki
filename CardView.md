@@ -1,6 +1,6 @@
 Right out of the box to a fully customizable configuration, CardView always stands out. Take a look at a few examples in action and find more in the Examples directory.
 
-![MaterialKitCardView](http://www.materialkit.io/MK/MaterialKitCardView.gif)
+![MaterialCardView](http://www.cosmicmind.io/MK/MaterialCardView.gif)
 
 ```swift
 let cardView: CardView = CardView()

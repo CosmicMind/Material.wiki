@@ -1,6 +1,6 @@
 Bold and attractive, ImageCardView is the next step from a CardView. In the Examples folder you will find examples using the ImageCardView. Below are some animations to give you an idea of the possibilities the ImageCardView has to offer.
 
-![MaterialKitImageCardView](http://www.materialkit.io/MK/MaterialKitImageCardView.gif)
+![MaterialImageCardView](http://www.cosmicmind.io/MK/MaterialImageCardView.gif)
 
 ```swift
 let imageCardView: ImageCardView = ImageCardView()

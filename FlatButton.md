@@ -1,6 +1,6 @@
 A FlatButton is simple, clean, and very effective. Below is an example of a FlatButton in action.
 
-![MaterialKitFlatButton](http://www.materialkit.io/MK/MaterialKitFlatButton.gif)
+![MaterialFlatButton](http://www.cosmicmind.io/MK/MaterialFlatButton.gif)
 
 ```swift
 let button: FlatButton = FlatButton(frame: CGRectMake(107, 107, 200, 65))
