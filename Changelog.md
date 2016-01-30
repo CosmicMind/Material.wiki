@@ -1,5 +1,20 @@
 Material is a growing project and will encounter changes throughout its development. It is recommended that the Changelog be reviewed prior to updating versions.
 
+## 1.29.0
+
+* SideNavigationViewController now supports the Right position for View Controllers. 
+* SideNavigationViewController API updates should be reviewed from the Class file. 
+
+## 1.28.1
+
+* Updated README.
+
+## 1.28.0
+
+* Updated framework name to Material to avoid conflicts with other frameworks.
+* Updated default TextField animation distance for titleLabel to 8.
+* Updated default TextView animation distance for titleLabel to 8.
+
 ## 1.27.14
 
 * The SideNavigationViewController example project has been updated. 
