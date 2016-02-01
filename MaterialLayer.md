@@ -4,10 +4,20 @@ MaterialLayer is a lightweight CAShapeLayer used throughout Material. It is desi
 
 ```swift
 let materialLayer: MaterialLayer = MaterialLayer(frame: CGRectMake(132, 132, 150, 150))
-materialLayer.image = UIImage(named: "CosmicMindAppIcon")
 materialLayer.shape = .Circle
-materialLayer.shadowDepth = .Depth2
-
+materialLayer.depth = .Depth2
+		
+UIImage.contentsOfURL(NSURL(string: "http://www.cosmicmind.io/CosmicMind.png")!) { (image: UIImage?, error: NSError?) in
+	if let v: UIImage = image {
+		materialLayer.image = v
+	} else {
+		materialLayer.image = UIImage(named: "CosmicMindAppIcon")
+	}
+}
+		
 // Add materialLayer to UIViewController.
 view.layer.addSublayer(materialLayer)
+		
+// Add a rotate animation.
+materialLayer.animate(MaterialAnimation.rotate(3, duration: 3))
 ```
