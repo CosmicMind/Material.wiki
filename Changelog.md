@@ -1,5 +1,10 @@
 Material is a growing project and will encounter changes throughout its development. It is recommended that the Changelog be reviewed prior to updating versions.
 
+## 1.29.1
+
+* To remove deprecated warnings, and provide an overall better solution, UIImage now utilizes NSURLSession for asynchronous image loading. 
+* The MaterialLayer example project demonstrates this feature update. 
+
 ## 1.29.0
 
 * SideNavigationViewController now supports the Right position for View Controllers. 
