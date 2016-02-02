@@ -1,5 +1,14 @@
 Material is a growing project and will encounter changes throughout its development. It is recommended that the Changelog be reviewed prior to updating versions.
 
+## 1.29.2
+
+***This is a recommended update.***
+
+* Updated internal animations to handle UIView animations correctly. 
+* Updated SideNavigationViewController to allow quick swipe to close. 
+* Updated SideNavigationViewController to not block view touches when tap gesture is triggered. 
+* Updated workspace reference to Material project. 
+
 ## 1.29.1
 
 * To remove deprecated warnings, and provide an overall better solution, UIImage now utilizes NSURLSession for asynchronous image loading. 
