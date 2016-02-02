@@ -1,5 +1,12 @@
 Material is a growing project and will encounter changes throughout its development. It is recommended that the Changelog be reviewed prior to updating versions.
 
+## 1.29.3
+
+*** This update is recommended. ***
+
+* Major update to SideNavigationViewController internals and animation. 
+* Added an additional duration parameter to setLeftViewWidth with animation and setRightViewWidth with animation. 
+
 ## 1.29.2
 
 ***This is a recommended update.***
