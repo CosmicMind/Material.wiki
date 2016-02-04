@@ -1,5 +1,10 @@
 Material is a growing project and will encounter changes throughout its development. It is recommended that the Changelog be reviewed prior to updating versions.
 
+## 1.29.4
+
+* Some minor updates to the internal references used for animations. 
+* Removed Task example to its own repository. 
+
 ## 1.29.3
 
 ***This update is recommended.***
