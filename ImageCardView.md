@@ -26,7 +26,6 @@ imageCardView.detailLabel = detailLabel
 // Yes button.
 let btn1: FlatButton = FlatButton()
 btn1.pulseColor = MaterialColor.cyan.lighten1
-btn1.pulseFill = true
 btn1.pulseScale = false
 btn1.setTitle("YES", forState: .Normal)
 btn1.setTitleColor(MaterialColor.cyan.darken1, forState: .Normal)
@@ -34,7 +33,6 @@ btn1.setTitleColor(MaterialColor.cyan.darken1, forState: .Normal)
 // No button.
 let btn2: FlatButton = FlatButton()
 btn2.pulseColor = MaterialColor.cyan.lighten1
-btn2.pulseFill = true
 btn2.pulseScale = false
 btn2.setTitle("NO", forState: .Normal)
 btn2.setTitleColor(MaterialColor.cyan.darken1, forState: .Normal)
