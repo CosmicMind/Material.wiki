@@ -13,4 +13,9 @@ pulseView.cornerRadius = .Radius3
 		
 // Add pulseView to UIViewController.
 view.addSubview(pulseView)
+
+// Trigger the pulse animation.
+MaterialAnimation.delay(2) {
+	pulseView.pulse()
+}
 ```
