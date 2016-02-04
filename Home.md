@@ -86,6 +86,15 @@ MaterialColor is a complete Material Design color library. It uses base color va
 
 [Learn More About MaterialColor](https://github.com/CosmicMind/Material/wiki/MaterialColor)
 
+<a name="materiallayer"></a>
+## MaterialLayer
+
+MaterialLayer is a lightweight CAShapeLayer used throughout Material. It is designed to easily take shape, depth, and animations.
+
+![MaterialMaterialLayer](http://www.cosmicmind.io/MK/MaterialMaterialLayer.gif)
+
+[Learn More About MaterialLayer](https://github.com/CosmicMind/Material/wiki/MaterialLayer)
+
 <a name="sidenavigationviewcontroller"></a>
 ## SideNavigationViewController
 
@@ -124,15 +133,6 @@ A TextView is an excellent way to improve UX. TextViews offer details that descr
 ![MaterialTextView](http://www.cosmicmind.io/MK/MaterialTextView.gif)
 
 [Learn More About TextView](https://github.com/CosmicMind/Material/wiki/TextView)
-
-<a name="materiallayer"></a>
-## MaterialLayer
-
-MaterialLayer is a lightweight CAShapeLayer used throughout Material. It is designed to easily take shape, depth, and animations.
-
-![MaterialMaterialLayer](http://www.cosmicmind.io/MK/MaterialMaterialLayer.gif)
-
-[Learn More About MaterialLayer](https://github.com/CosmicMind/Material/wiki/MaterialLayer)
 
 <a name="materialview"></a>
 ## MaterialView
