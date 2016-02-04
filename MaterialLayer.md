@@ -9,11 +9,11 @@ let materialLayer: MaterialLayer = MaterialLayer(frame: CGRectMake(point, point,
 materialLayer.shape = .Circle
 materialLayer.depth = .Depth2
 		
-UIImage.contentsOfURL(NSURL(string: "http://www.cosmicmind.io/CM/CosmicMindInverted.png")!) { (image: UIImage?, error: NSError?) in
+UIImage.contentsOfURL(NSURL(string: "http://www.cosmicmind.io/CM/iTunesArtwork.png")!) { (image: UIImage?, error: NSError?) in
 	if let v: UIImage = image {
 		materialLayer.image = v
 	} else {
-		materialLayer.image = UIImage(named: "CosmicMindInverted")
+		materialLayer.image = UIImage(named: "iTunesArtWork")
 	}
 }
 		
@@ -21,5 +21,7 @@ UIImage.contentsOfURL(NSURL(string: "http://www.cosmicmind.io/CM/CosmicMindInver
 view.layer.addSublayer(materialLayer)
 
 // Add a rotate animation.
-materialLayer.animate(MaterialAnimation.rotate(3, duration: 3))
+MaterialAnimation.delay(3) {
+	materialLayer.animate(MaterialAnimation.rotate(3, duration: 3))
+}
 ```
