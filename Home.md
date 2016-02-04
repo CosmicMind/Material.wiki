@@ -95,6 +95,23 @@ MaterialLayer is a lightweight CAShapeLayer used throughout Material. It is desi
 
 [Learn More About MaterialLayer](https://github.com/CosmicMind/Material/wiki/MaterialLayer)
 
+<a name="materialview"></a>
+## MaterialView
+
+MaterialView is the base UIView class used throughout Material. Like MaterialLayer, it is designed to easily take shape, depth, and animations. The major difference is that MaterialView has all the added features of the UIView class.
+
+![MaterialMaterialView](http://www.cosmicmind.io/MK/MaterialMaterialView.gif)
+
+[Learn More About MaterialView](https://github.com/CosmicMind/Material/wiki/MaterialView)
+
+<a name="materialpulseview"></a>
+## MaterialPulseView
+
+MaterialPulseView is at the heart of all pulse animations. Any view that subclasses MaterialPulseView instantly inherits the pulse animation with full customizability.
+
+![MaterialMaterialPulseView](http://www.cosmicmind.io/MK/MaterialMaterialPulseView.gif)
+
+[Learn More About MaterialPulseView](https://github.com/CosmicMind/Material/wiki/MaterialPulseView)
 <a name="sidenavigationviewcontroller"></a>
 ## SideNavigationViewController
 
@@ -133,24 +150,6 @@ A TextView is an excellent way to improve UX. TextViews offer details that descr
 ![MaterialTextView](http://www.cosmicmind.io/MK/MaterialTextView.gif)
 
 [Learn More About TextView](https://github.com/CosmicMind/Material/wiki/TextView)
-
-<a name="materialview"></a>
-## MaterialView
-
-MaterialView is the base UIView class used throughout Material. Like MaterialLayer, it is designed to easily take shape, depth, and animations. The major difference is that MaterialView has all the added features of the UIView class.
-
-![MaterialMaterialView](http://www.cosmicmind.io/MK/MaterialMaterialView.gif)
-
-[Learn More About MaterialView](https://github.com/CosmicMind/Material/wiki/MaterialView)
-
-<a name="materialpulseview"></a>
-## MaterialPulseView
-
-MaterialPulseView is at the heart of all pulse animations. Any view that subclasses MaterialPulseView instantly inherits the pulse animation with full customizability.
-
-![MaterialMaterialPulseView](http://www.cosmicmind.io/MK/MaterialMaterialPulseView.gif)
-
-[Learn More About MaterialPulseView](https://github.com/CosmicMind/Material/wiki/MaterialPulseView)
 
 <a name="flatbutton"></a>
 ## FlatButton
