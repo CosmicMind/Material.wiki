@@ -3,12 +3,14 @@ MaterialPulseView is at the heart of all pulse animations. Any view that subclas
 ![MaterialMaterialPulseView](http://www.cosmicmind.io/MK/MaterialMaterialPulseView.gif)
 
 ```swift
-let pulseView: MaterialPulseView = MaterialPulseView(frame: CGRectMake(132, 132, 150, 150))
-pulseView.image = UIImage(named: "GraphKitAppIcon")
+let point: CGFloat = (UIScreen.mainScreen().bounds.width - 150) / 2
+		
+let pulseView: MaterialPulseView = MaterialPulseView(frame: CGRectMake(point, point, 150, 150))
+pulseView.image = UIImage(named: "Graph")
 pulseView.shape = .Square
 pulseView.depth = .Depth2
-pulseView.cornerRadius = .Radius4
-
+pulseView.cornerRadius = .Radius2
+		
 // Add pulseView to UIViewController.
 view.addSubview(pulseView)
 ```
