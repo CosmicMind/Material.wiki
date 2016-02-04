@@ -1,5 +1,13 @@
 Material is a growing project and will encounter changes throughout its development. It is recommended that the Changelog be reviewed prior to updating versions.
 
+## 1.30.0
+
+* Updated pulse animation to be a wave.
+* Added `pulse` method to programmatically trigger the pulse animation. 
+* Updated examples to reflect pulse changes. 
+* Updated README to reflect pulse changes. 
+* Removed `pulseFill` and `spotlight` from pulse animatable views as they are no longer needed. 
+
 ## 1.29.4
 
 * Some minor updates to the internal references used for animations. 
