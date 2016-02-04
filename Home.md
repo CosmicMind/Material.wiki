@@ -194,7 +194,7 @@ Easily remove the pulse animation and add a background image for an entirely new
 
 Adjust the alignment of the UI elements to create different configurations of the CardView.
 
-![MaterialCardViewDataDriven](http://www.cosmicmind.io/MK/MaterialCardViewDataDriven.gif)
+![MaterialCardViewDataDriven](http://www.cosmicmind.io/MK/MaterialCardViewFavoritePulse.gif)
 
 CardViews are so flexible they create entirely new components by removing all but certain elements. For example, bellow is a button bar by only setting the button values of the CardView.
 
