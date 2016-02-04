@@ -161,15 +161,6 @@ A FabButton is essential to Material Design's overall look. Below showcases its 
 
 [Learn More About FabButton](https://github.com/CosmicMind/Material/wiki/FabButton)
 
-<a name="sidenavigationviewcontroller"></a>
-## SideNavigationViewController
-
-The SideNavigationViewController is an app wide navigation pattern. It generally provides overall app navigation with other useful items. Use the Left position for global app navigation, and the Right position for view navigation.
-
-![MaterialSideNavigationViewController](http://www.cosmicmind.io/MK/MaterialSideNavigationViewController.gif)
-
-[Learn More About SideNavigationViewController](https://github.com/CosmicMind/Material/wiki/SideNavigationViewController)
-
 <a name="navigationbarview"></a>
 ## NavigationBarView
 
@@ -178,6 +169,15 @@ A NavigationBarView is a fully featured navigation bar that supports orientation
 ![MaterialNavigationBarView](http://www.cosmicmind.io/MK/MaterialNavigationBarView.gif)
 
 [Learn More About NavigationBarView](https://github.com/CosmicMind/Material/wiki/NavigationBarView)
+
+<a name="sidenavigationviewcontroller"></a>
+## SideNavigationViewController
+
+The SideNavigationViewController is an app wide navigation pattern. It generally provides overall app navigation with other useful items. Use the Left position for global app navigation, and the Right position for view navigation.
+
+![MaterialSideNavigationViewController](http://www.cosmicmind.io/MK/MaterialSideNavigationViewController.gif)
+
+[Learn More About SideNavigationViewController](https://github.com/CosmicMind/Material/wiki/SideNavigationViewController)
 
 <a name="cardview"></a>
 ## CardView
