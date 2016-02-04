@@ -112,23 +112,6 @@ MaterialPulseView is at the heart of all pulse animations. Any view that subclas
 ![MaterialMaterialPulseView](http://www.cosmicmind.io/MK/MaterialMaterialPulseView.gif)
 
 [Learn More About MaterialPulseView](https://github.com/CosmicMind/Material/wiki/MaterialPulseView)
-<a name="sidenavigationviewcontroller"></a>
-## SideNavigationViewController
-
-The SideNavigationViewController is an app wide navigation pattern. It generally provides overall app navigation with other useful items. Use the Left position for global app navigation, and the Right position for view navigation.
-
-![MaterialSideNavigationViewController](http://www.cosmicmind.io/MK/MaterialSideNavigationViewController.gif)
-
-[Learn More About SideNavigationViewController](https://github.com/CosmicMind/Material/wiki/SideNavigationViewController)
-
-<a name="navigationbarview"></a>
-## NavigationBarView
-
-A NavigationBarView is a fully featured navigation bar that supports orientation changes, background images, title and detail labels, both left and right button sets, and status bar settings.
-
-![MaterialNavigationBarView](http://www.cosmicmind.io/MK/MaterialNavigationBarView.gif)
-
-[Learn More About NavigationBarView](https://github.com/CosmicMind/Material/wiki/NavigationBarView)
 
 <a name="textfield"></a>
 ## TextField
@@ -150,6 +133,24 @@ A TextView is an excellent way to improve UX. TextViews offer details that descr
 ![MaterialTextView](http://www.cosmicmind.io/MK/MaterialTextView.gif)
 
 [Learn More About TextView](https://github.com/CosmicMind/Material/wiki/TextView)
+
+<a name="sidenavigationviewcontroller"></a>
+## SideNavigationViewController
+
+The SideNavigationViewController is an app wide navigation pattern. It generally provides overall app navigation with other useful items. Use the Left position for global app navigation, and the Right position for view navigation.
+
+![MaterialSideNavigationViewController](http://www.cosmicmind.io/MK/MaterialSideNavigationViewController.gif)
+
+[Learn More About SideNavigationViewController](https://github.com/CosmicMind/Material/wiki/SideNavigationViewController)
+
+<a name="navigationbarview"></a>
+## NavigationBarView
+
+A NavigationBarView is a fully featured navigation bar that supports orientation changes, background images, title and detail labels, both left and right button sets, and status bar settings.
+
+![MaterialNavigationBarView](http://www.cosmicmind.io/MK/MaterialNavigationBarView.gif)
+
+[Learn More About NavigationBarView](https://github.com/CosmicMind/Material/wiki/NavigationBarView)
 
 <a name="flatbutton"></a>
 ## FlatButton
