@@ -3,9 +3,9 @@ MaterialView is the base UIView class used throughout Material. Like MaterialLay
 ![MaterialMaterialView](http://www.cosmicmind.io/MK/MaterialMaterialView.gif)
 
 ```swift
-let point: CGFloat = (UIScreen.mainScreen().bounds.width - 150) / 2
+let point: CGFloat = (UIScreen.mainScreen().bounds.width - 125) / 2
 		
-let materialView: MaterialView = MaterialView(frame: CGRectMake(point, point, 150, 150))
+let materialView: MaterialView = MaterialView(frame: CGRectMake(point, point, 125, 125))
 materialView.image = UIImage(named: "CosmicMind")
 materialView.shape = .Circle
 materialView.depth = .Depth2
