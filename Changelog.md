@@ -1,5 +1,9 @@
 Material is a growing project and will encounter changes throughout its development. It is recommended that the Changelog be reviewed prior to updating versions.
 
+## 1.30.1
+
+* Updated MaterialView example.
+
 ## 1.30.0
 
 * Updated pulse animation to be a wave.
