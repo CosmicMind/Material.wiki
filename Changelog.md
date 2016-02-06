@@ -1,5 +1,9 @@
 Material is a growing project and will encounter changes throughout its development. It is recommended that the Changelog be reviewed prior to updating versions.
 
+## 1.30.2
+
+* Fixed an issue where toggling the SideNavigationViewController enabled property caused the 'left' and 'right' view to stop responding to pan gestures.
+
 ## 1.30.1
 
 * Updated MaterialView example.
