@@ -1,5 +1,10 @@
 Material is a growing project and will encounter changes throughout its development. It is recommended that the Changelog be reviewed prior to updating versions.
 
+## 1.31.1
+
+* Added a new component, Menu!
+* A Menu manages a group of UIButtons that may be animated open in the Up, Down, Left, and Right directions. The animations are fully customizable.
+
 ## 1.30.2
 
 * Fixed an issue where toggling the SideNavigationViewController enabled property caused the 'left' and 'right' view to stop responding to pan gestures.
