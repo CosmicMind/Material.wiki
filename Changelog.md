@@ -2,6 +2,10 @@ Material is a growing project and will encounter changes throughout its developm
 
 ## 1.31.1
 
+* Added two more examples using Menu. 
+
+## 1.31.0
+
 * Added a new component, Menu!
 * A Menu manages a group of UIButtons that may be animated open in the Up, Down, Left, and Right directions. The animations are fully customizable.
 
