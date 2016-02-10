@@ -164,7 +164,7 @@ A FabButton is essential to Material Design's overall look. Below showcases its 
 <a name="menu"></a>
 ## Menu
 
-A Menu manages a group of UIButtons that may be animated open in the Up, Down, Left, and Right directions. The animations are fully customizable.
+A Menu manages a group of UIButtons that may be animated open in the Up, Down, Left, and Right directions. The animations are fully customizable. The Examples/Programmatic directory has a sample project using the Menu. 
 
 Below is an example using FabButtons.
 
