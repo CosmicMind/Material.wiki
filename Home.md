@@ -199,7 +199,7 @@ Below is an example of a large CardView using Grid.
 
 ![MaterialGridLargeCardView](http://www.cosmicmind.io/MK/MaterialGridLargeCardView.gif)
 
-[Learn More About Menu](https://github.com/CosmicMind/Material/wiki/Grid)
+[Learn More About Grid](https://github.com/CosmicMind/Material/wiki/Grid)
 
 <a name="navigationbarview"></a>
 ## NavigationBarView
