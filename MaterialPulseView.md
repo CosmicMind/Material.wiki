@@ -8,7 +8,7 @@ let point: CGFloat = (UIScreen.mainScreen().bounds.width - 150) / 2
 let pulseView: MaterialPulseView = MaterialPulseView(frame: CGRectMake(point, point, 150, 150))
 pulseView.image = UIImage(named: "Graph")
 pulseView.shape = .Square
-pulseView.depth = .Depth2
+pulseView.depth = .Depth1
 pulseView.cornerRadius = .Radius3
 		
 // Add pulseView to UIViewController.
