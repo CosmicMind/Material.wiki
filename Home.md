@@ -185,7 +185,7 @@ Below is an example using FlatButtons with images.
 <a name="grid"></a>
 ## Grid
 
-Grid is an extension of UIView that enables any collection of subviews to be managed in a flexible grid system, independent of other views that would need to be freely moving. Below are examples of using Grid. In the Examples/Programmatic directory, there is an example using this wonderful feature.
+Grid is an extension of UIView that enables any collection of subviews to be managed in a flexible grid system, independent of other views that would need to be freely moving. Below are examples of using Grid. In the Examples/Programmatic directory, there are examples using this wonderful feature.
 
 Below is an example of a small CardView using Grid.
 
@@ -231,10 +231,6 @@ Right out of the box to a fully customizable configuration, CardView always stan
 Easily remove the pulse animation and add a background image for an entirely new feel.
 
 ![MaterialCardViewFavorite](http://www.cosmicmind.io/MK/MaterialCardViewFavorite.gif)
-
-Adjust the alignment of the UI elements to create different configurations of the CardView.
-
-![MaterialCardViewDataDriven](http://www.cosmicmind.io/MK/MaterialCardViewFavoritePulse.gif)
 
 CardViews are so flexible they create entirely new components by removing all but certain elements. For example, bellow is a button bar by only setting the button values of the CardView.
 
