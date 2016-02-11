@@ -1,5 +1,10 @@
 Material is a growing project and will encounter changes throughout its development. It is recommended that the Changelog be reviewed prior to updating versions.
 
+## 1.31.2
+
+* Introducing Material Grid. A flexible grid system to handle complex layouts.
+* Default depth is now .Depth1.
+
 ## 1.31.1
 
 * Added two more examples using Menu. 
