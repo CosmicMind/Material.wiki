@@ -54,4 +54,4 @@ view.grid.axis.direction = .Vertical
 
 ### Inheritance
 
-Every UIView instance starts off with a grid of size 12 rows x 12 columns. A subview that is managed by grid 
+Every UIView instance starts off with a grid of size 12 rows x 12 columns. A subview that is managed by a parent grid inherits its size based on how many rows or columns it occupies.
