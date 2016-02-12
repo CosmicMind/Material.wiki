@@ -13,7 +13,7 @@ A Grid has a Vertical and Horizontal axis that is used to layout views using row
 ```swift
 let view: UIView = UIView()
 
-print(view.grid.axis.direction) // Output: Horizontal
 print(view.grid.rows) // Output: 12
 print(view.grid.columns) // Output: 12
+print(view.grid.axis.direction) // Output: Horizontal
 ```
