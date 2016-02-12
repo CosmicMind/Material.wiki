@@ -20,6 +20,8 @@ print(view.grid.axis.direction) // Output: Horizontal
 
 ### Layout
 
+![MaterialGridSplitView](http://www.cosmicmind.io/MK/wiki/SplitView.png)
+
 To layout a view within a gird, use either the rows or columns property that matches the axis direction set by the parent view.
 
 ```swift
