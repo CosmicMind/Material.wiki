@@ -1,5 +1,10 @@
 Material is a growing project and will encounter changes throughout its development. It is recommended that the Changelog be reviewed prior to updating versions.
 
+## 1.31.6
+
+* Grid now supports management of rows and columns in a single mapping. 
+* Updated Grid examples.
+
 ## 1.31.5
 
 * Updated README.
