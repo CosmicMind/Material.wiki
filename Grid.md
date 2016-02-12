@@ -20,7 +20,7 @@ print(view.grid.axis.direction) // Output: Horizontal
 
 ### Layout
 
-![MaterialGridSplitView](http://www.cosmicmind.io/MK/wiki/SplitView.png)
+![MaterialGridSplitViewHorizontal](http://www.cosmicmind.io/MK/wiki/MaterialGridSplitViewHorizontal.png)
 
 To layout a view within a gird, use either the rows or columns property that matches the axis direction set by the parent view.
 
@@ -41,6 +41,16 @@ view.addSubview(labelA)
 view.addSubview(labelB)
 view.grid.views = [labelA, labelB]
 ```  
+
+By default, a view's grid has an axis direction of Horizontal. To align vertically, set the view.grid.axis.direction property to Vertical and switch from using a subview's grid.columns property to a grid.rows property.
+
+![MaterialGridSplitViewHorizontal](http://www.cosmicmind.io/MK/wiki/MaterialGridSplitViewVertical.png)
+
+```swift
+labelA.grid.rows = 6
+labelB.grid.rows = 6
+view.grid.axis.direction = .Vertical
+``` 
 
 ### Inheritance
 
