@@ -28,21 +28,20 @@ To layout a view within a gird, use either the rows or columns property that mat
 let labelA: UILabel = UILabel()
 labelA.text = "A"
 labelA.textAlignment = .Center
+labelA.backgroundColor = MaterialColor.yellow.lighten3
 labelA.grid.columns = 6
-		
+
 let labelB: UILabel = UILabel()
 labelB.text = "B"
 labelB.textAlignment = .Center
+labelB.backgroundColor = MaterialColor.green.lighten3
 labelB.grid.columns = 6
-		
+
 view.addSubview(labelA)
 view.addSubview(labelB)
 view.grid.views = [labelA, labelB]
 ```  
 
-### Horizontal Layout
-
-To add a
 ### Inheritance
 
 Every UIView instance starts off with a grid of size 12 rows x 12 columns. A subview that is managed by grid 
