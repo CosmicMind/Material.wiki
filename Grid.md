@@ -8,4 +8,11 @@ Grid is an extension of UIView that enables any collection of subviews to be man
 
 ### Axis, Rows, and Columns
 
-A Grid has a Vertical and Horizontal axis that is used to layout views using rows and columns, respectively. 
+A Grid has a Vertical and Horizontal axis that is used to layout views using rows and columns, respectively. By default, there are 12 rows and 12 columns that make up a grid. Below is an example of accessing a view's grid system.
+
+```swift
+let view: UIView = UIView()
+
+print(view.grid.rows) // Output: 12
+print(view.grid.columns) // Output: 12
+```
