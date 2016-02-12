@@ -17,3 +17,7 @@ print(view.grid.rows) // Output: 12
 print(view.grid.columns) // Output: 12
 print(view.grid.axis.direction) // Output: Horizontal
 ```
+
+### Inheritance
+
+Every UIView instance starts off with a grid of size 12 x 12, rows x columns respectively. 
