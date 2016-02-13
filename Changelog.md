@@ -1,5 +1,9 @@
 Material is a growing project and will encounter changes throughout its development. It is recommended that the Changelog be reviewed prior to updating versions.
 
+## 1.32.0
+
+* CardView and ImageCardView no longer support the detailLabel property. Now, a detailView property has been added to allow any UIView, including UILabel to be added in the detail area. 
+
 ## 1.31.6
 
 * Grid now supports management of rows and columns in a single mapping. 
