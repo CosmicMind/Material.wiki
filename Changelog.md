@@ -4,6 +4,7 @@ Material is a growing project and will encounter changes throughout its developm
 
 * MenuView wraps a Menu with a MaterialPulseView to ease the use of laying out menus, as well as, provide a more robust approach to Menus. 
 * Menus now hold an array of UIViews, allowing any UIView to be animated with Menu.
+* The borderWidth property for Material views no longer uses an enum MaterialBorder type. It now supports the CGFloat type.
 
 ## 1.32.0
 
