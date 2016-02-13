@@ -16,7 +16,7 @@ cardView.titleLabel = titleLabel
 let detailLabel: UILabel = UILabel()
 detailLabel.text = "It’s been a while, have you read any new books lately?"
 detailLabel.numberOfLines = 0
-cardView.detailLabel = detailLabel
+cardView.detailView = detailLabel
 
 // Yes button.
 let btn1: FlatButton = FlatButton()
