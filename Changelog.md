@@ -1,5 +1,10 @@
 Material is a growing project and will encounter changes throughout its development. It is recommended that the Changelog be reviewed prior to updating versions.
 
+## 1.32.2
+
+* Fixed an issue with MenuView, where outside views were not detected when touched.
+* Updated API to reference views.
+
 ## 1.32.1
 
 * MenuView wraps a Menu with a MaterialPulseView to ease the use of laying out menus, as well as, provide a more robust approach to Menus. 
