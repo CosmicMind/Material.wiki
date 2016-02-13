@@ -63,7 +63,7 @@ Material is a growing project and will encounter changes throughout its developm
 * [Grid](#grid) (New)
 * [NavigationBarView](#navigationbarview)
 * [SideNavigationViewController](#sidenavigationviewcontroller)
-* [CardView](#cardview)
+* [CardView](#cardview) (New)
 * [ImageCardView](#imagecardview)
 * [CaptureView](#captureview)
 
