@@ -1,5 +1,10 @@
 Material is a growing project and will encounter changes throughout its development. It is recommended that the Changelog be reviewed prior to updating versions.
 
+## 1.33.0
+
+* MaterialEdgeInsetPreset is now MaterialEdgeInset.
+* MaterialRadius preset values are now supported through the cornerRadiusPreset property. The cornerRadius property now supports CGFloat values directly.
+
 ## 1.32.2
 
 * Fixed an issue with MenuView, where outside views were not detected when touched.
