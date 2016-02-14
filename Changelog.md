@@ -2,6 +2,7 @@ Material is a growing project and will encounter changes throughout its developm
 
 ## 1.33.0 (In Development)
 
+* Added MaterialSwitch UIControl component with example projects in the Examples/Programmatic directory.
 * MaterialEdgeInsetPreset is now MaterialEdgeInset.
 * MaterialRadius preset values are now supported through the cornerRadiusPreset property. The cornerRadius property now supports CGFloat values directly.
 * Updated TableCardView example. 
