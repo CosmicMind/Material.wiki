@@ -6,6 +6,8 @@ Material is a growing project and will encounter changes throughout its developm
 * MaterialEdgeInsetPreset is now MaterialEdgeInset.
 * MaterialRadius preset values are now supported through the cornerRadiusPreset property. The cornerRadius property now supports CGFloat values directly.
 * Updated TableCardView example. 
+* Added SearchBarView.
+* Updated NavigationBarView API.
 
 ## 1.32.2
 
