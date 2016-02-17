@@ -56,6 +56,8 @@ Material is a growing project and will encounter changes throughout its developm
 
 * Visit the Examples directory to see example projects using Material.
 
+![MaterialMockup](http://www.cosmicmind.io/MK/MaterialMockup.png)
+
 ## A Tour  
 
 * [MaterialColor](#materialcolor)
