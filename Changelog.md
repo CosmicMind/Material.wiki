@@ -10,7 +10,6 @@ Material is a growing project and will encounter changes throughout its developm
 * Updated NavigationBarView API.
 * Added NavigationViewController.
 * Updated TextField and TextView issue, where letters such as "y g p" would not display correctly. 
-* Updated TextField and TextView default animation distances to "4" from "8" to reflect the display fix.
 * MaterialButton has updated contentInsetPreset to contentEdgeInsetsPreset.
 
 ## 1.32.2
