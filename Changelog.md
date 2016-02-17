@@ -1,5 +1,9 @@
 Material is a growing project and will encounter changes throughout its development. It is recommended that the Changelog be reviewed prior to updating versions.
 
+## 1.33.1
+
+* A rotation issue is fixed when in landscape mode and toggling the SideNavigationViewController, where the statusBar would drop down and go over the NavigationBarView text.
+
 ## 1.33.0
 
 * Added MaterialSwitch UIControl component with example projects in the Examples/Programmatic directory.
