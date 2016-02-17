@@ -4,7 +4,7 @@
 
 Express your creativity with Material, an animation and graphics framework for Google's Material Design and Apple's Flat UI in Swift.
 
-![MaterialMockup](http://www.cosmicmind.io/MK/MaterialApp.png)
+![MaterialApp](http://www.cosmicmind.io/MK/MaterialApp.gif)
 
 ## Notice
 
@@ -57,8 +57,6 @@ Material is a growing project and will encounter changes throughout its developm
 ## Examples
 
 * Visit the Examples directory to see example projects using Material.
-
-![MaterialApp](http://www.cosmicmind.io/MK/MaterialApp.gif)
 
 ## A Tour  
 
