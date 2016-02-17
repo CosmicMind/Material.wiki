@@ -74,7 +74,7 @@ Material is a growing project and will encounter changes throughout its developm
 * [Grid](#grid) (New)
 * [MaterialTableViewCell](#materialtableviewcell) (New)
 * [NavigationBarView](#navigationbarview) (New)
-* [NavigationViewController](#navigationviewcontroller) (New)
+* NavigationViewController (New)
 * [SearchBarView](#searchbarview) (New)
 * [SideNavigationViewController](#sidenavigationviewcontroller)
 * [CardView](#cardview) (New)
