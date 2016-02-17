@@ -272,7 +272,7 @@ Easily remove the pulse animation and add a background image for an entirely new
 
 ![MaterialCardViewFavorite](http://www.cosmicmind.io/MK/MaterialCardViewFavorite.gif)
 
-Add any view as the detail to a CardView. For example, a UITableView.
+Add any UIView as the detail to a CardView. For example, a UITableView.
 
 ![MaterialTableCardView](http://www.cosmicmind.io/MK/MaterialTableCardView.gif)
 
