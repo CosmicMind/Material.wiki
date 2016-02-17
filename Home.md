@@ -21,14 +21,17 @@ Our standards look to follow Apple's measurement guides, while providing both Ap
 - [x] Layout Library To Simplify AutoLayout
 - [x] Base Material Layers & Material Views To Create New UI Components
 - [x] Side Navigation View Controller
-- [x] Navigation Bar View
+- [x] Navigation Bar View & Controller
+- [x] Search Bar View
 - [x] Material Buttons
+- [x] Material Switch
 - [x] Material Card Views
 - [x] Menu Toolset To Create Animated Menus
 - [x] Camera / Video Extension With Extensive Functionality
 - [x] Animation Extension To Create Intricate Animations
 - [x] Complete Material Color Library
 - [x] Example Projects
+- [x] And More...
 
 ## Requirements
 
