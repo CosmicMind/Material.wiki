@@ -28,7 +28,7 @@ menuButton.setImage(image, forState: .Normal)
 menuButton.setImage(image, forState: .Highlighted)
 		
 // Switch control.
-let switchControl: MaterialSwitch = MaterialSwitch(state: .On, style: .LightContent)
+let switchControl: MaterialSwitch = MaterialSwitch(state: .Off, style: .LightContent)
 		
 // Search button.
 image = UIImage(named: "ic_search_white")
