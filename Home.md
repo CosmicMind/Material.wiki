@@ -231,7 +231,7 @@ UITableView is a popular and widely used view in iOS. Now the pulse animation an
 <a name="navigationbarview"></a>
 ## NavigationBarView
 
-A NavigationBarView is a fully featured navigation bar that supports orientation changes, background images, title and detail labels, both left and right button sets, and status bar settings.
+A NavigationBarView is a fully featured navigation bar that supports orientation changes, background images, title and detail labels, both left and right UIControl sets, and status bar settings.
 
 ![MaterialNavigationBarView](http://www.cosmicmind.io/MK/MaterialNavigationBarView.gif)
 
