@@ -11,6 +11,7 @@ Material is a growing project and will encounter changes throughout its developm
 * Added NavigationViewController.
 * Updated TextField and TextView issue, where letters such as "y g p" would not display correctly. 
 * MaterialButton has updated contentInsetPreset to contentEdgeInsetsPreset.
+* Added MaterialTableViewCell with pulse animation.
 
 ## 1.32.2
 
