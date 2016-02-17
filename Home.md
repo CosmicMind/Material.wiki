@@ -91,6 +91,7 @@ Material is a growing project and will encounter changes throughout its developm
 * TabViewController
 * Scrolling Techniques
 * Snackbar
+* Advanced Camera / Audio Toolset & Views
 * More Examples
 
 <a name="materialcolor"></a>
