@@ -20,6 +20,7 @@ menuButton.setImage(image, forState: .Highlighted)
 	
 // Switch control.
 let switchControl: MaterialSwitch = MaterialSwitch(state: .Off, style: .LightContent, size: .Small)
+switchControl.buttonOnColor = MaterialColor.lightBlue.base
 		
 /*
 To lighten the status bar - add the
@@ -29,7 +30,7 @@ to your info.plist file and set the following property.
 searchBarView.statusBarStyle = .LightContent
 		
 searchBarView.delegate = self
-searchBarView.backgroundColor = MaterialColor.blue.base
+searchBarView.backgroundColor = MaterialColor.indigo.base
 searchBarView.placeholder = "Search"
 searchBarView.tintColor = MaterialColor.white
 searchBarView.textColor = MaterialColor.white
