@@ -7,6 +7,8 @@ Material is a growing project and will encounter changes throughout its developm
 * NavigationViewController is now NavigationBarViewController.
 * Added StatusBarViewController.
 * Added SearchBarViewController.
+* MaterialSwitch now supports setting the "on", "selected", "highlighted", and "switchState" properties to toggle the state of the control. 
+* MaterialSwitch now supports setOn(on: Bool, animated: Bool) method to switch the state of the control. 
 
 ## 1.33.2 
 
