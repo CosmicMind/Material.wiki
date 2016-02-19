@@ -9,6 +9,8 @@ Material is a growing project and will encounter changes throughout its developm
 * Added SearchBarViewController.
 * MaterialSwitch now supports setting the "on", "selected", "highlighted", and "switchState" properties to toggle the state of the control. 
 * MaterialSwitch now supports setOn(on: Bool, animated: Bool) method to switch the state of the control. 
+* MaterialSwitch now supports 'on', 'highlighted', 'selected', 'state', and 'switchState' public mutators.
+* MaterialSwitchDelegate updated 'materialSwitchStateChanged' delegation method to only pass a reference to the control, rather than control and state value. 
 
 ## 1.33.2 
 
