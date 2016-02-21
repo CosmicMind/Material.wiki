@@ -55,28 +55,28 @@ Material is a growing project and will encounter changes throughout its developm
 
 ## A Tour  
 
-### Colors
+#### Colors
 
 * [MaterialColor](#materialcolor)
 
-### Base Layers & Views
+#### Base Layers & Views
 
 * [MaterialLayer](#materiallayer)
 * [MaterialView](#materialview)
 * [MaterialPulseView](#materialpulseview)
 
-### Text
+#### Text
 
 * [TextField](#textfield)
 * [TextView](#textview)
 
-### Buttons
+#### Buttons
 
 * [FlatButton](#flatbutton)
 * [RaisedButton](#raisedbutton)
 * [FabButton](#fabbutton)
 
-### Control
+#### Control
 
 * [MaterialSwitch](#materialswitch) (New)
 
@@ -85,29 +85,29 @@ Material is a growing project and will encounter changes throughout its developm
 * [Grid](#grid) (New)
 * MaterialLayout
 
-### Collections
+#### Collections
 
 * [MaterialTableViewCell](#materialtableviewcell) (New)
 
-### Cards
+#### Cards
 
 * [CardView](#cardview) (New)
 * [ImageCardView](#imagecardview)
 
-### Component Control
+#### Component Control
 
 * [Menu](#menu) (New)
 
-### Navigation
+#### Navigation
 
 * [NavigationBarView](#navigationbarview) (New)
 * [NavigationBarViewController](#navigationbarviewcontroller) (New)
 * [SearchBarView](#searchbarview) (New)
 * [SideNavigationViewController](#sidenavigationviewcontroller)
 * [MenuView](#searchbarview) (New)
-* [MenuViewController](#sidenavigationviewcontroller)
+* [MenuViewController](#sidenavigationviewcontroller) (New)
 
-### Photo / Video Camera
+#### Photo / Video Camera
 
 * [CaptureView](#captureview)
 
