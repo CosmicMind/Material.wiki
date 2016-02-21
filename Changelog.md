@@ -14,6 +14,7 @@ Material is a growing project and will encounter changes throughout its developm
 * Added MenuViewController.
 * SideNavigationBarViewController is now SideNavigationViewController.
 * UIViewController Optional property sideNavigationBarViewController is now sideNavigationViewController.
+* Added TextField placeholderTextColor property to set the placeholder text color. 
 
 ## 1.33.2 
 
