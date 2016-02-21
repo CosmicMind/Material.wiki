@@ -80,7 +80,7 @@ Material is a growing project and will encounter changes throughout its developm
 
 * [MaterialSwitch](#materialswitch) (New)
 
-### Layout
+#### Layout
 
 * [Grid](#grid) (New)
 * MaterialLayout
