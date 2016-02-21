@@ -325,14 +325,14 @@ Remove elements, such as details to create a fresh look for your images.
 
 ## Navigation
 
-<a href="menuviewcontroller"></a>
+<a href="#menuviewcontroller"></a>
 #### MenuViewController
 
 A MenuViewController manages UIViewControllers using a MenuView component. 
 
 ![MaterialMenuViewController](http://www.cosmicmind.io/MK/MaterialMenuViewController.gif)
 
-<a href="searchbarviewcontroller"></a>
+<a href="#searchbarviewcontroller"></a>
 #### SearchViewController
 
 A SearchViewController manages UIViewControllers using a SearchBarView component. 
