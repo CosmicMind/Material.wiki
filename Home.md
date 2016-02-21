@@ -332,6 +332,14 @@ A MenuViewController manages UIViewControllers using a MenuView component.
 
 ![MaterialMenuViewController](http://www.cosmicmind.io/MK/MaterialMenuViewController.gif)
 
+<a href="#navigationbarviewcontroller"></a>
+#### NavigationViewController
+
+A NavigationViewController manages UIViewControllers using a NavigationBarView component. 
+
+![MaterialNavigationBarViewController](http://www.cosmicmind.io/MK/MaterialNavigationBarViewController.gif)
+
+
 <a href="#searchbarviewcontroller"></a>
 #### SearchViewController
 
