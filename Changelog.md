@@ -13,6 +13,7 @@ Material is a growing project and will encounter changes throughout its developm
 * MaterialSwitchDelegate updated 'materialSwitchStateChanged' delegation method to only pass a reference to the control, rather than control and state value. 
 * Added MenuViewController.
 * SideNavigationBarViewController is now SideNavigationViewController.
+* UIViewController Optional property sideNavigationBarViewController is now sideNavigationViewController.
 
 ## 1.33.2 
 
