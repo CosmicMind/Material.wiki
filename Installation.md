@@ -1,16 +1,18 @@
 ## Example Projects
 
-1. Compile the Material.framework project, by choosing the scheme in the Xcode navigation bar. The device needs to be on Generic Device, or an actual iOS device, not simulator.
+1. Open the Material workspace in the Examples directory.
 
-2. Click on the project you want to run in the examples directory.
+2. Compile the Material.framework project by choosing the scheme in the Xcode navigation bar. The device needs to be on Generic Device, or an actual iOS device, not simulator.
 
-3. Open the 'General' page in the project inspector.
+3. Click on the project you want to run in the examples directory.
 
-4. Go to Embedded Binaries, and add the Material.framework binary.
+4. Open the 'General' page in the project inspector.
 
-5. Choose the project scheme in the top navigation bar that you want to run.
+5. Go to Embedded Binaries, and add the Material.framework binary.
 
-6. Press run.
+6. Choose the project scheme in the top navigation bar that you want to run.
+
+7. Press run.
 
 ## CocoaPods
 
