@@ -104,8 +104,8 @@ Material is a growing project and will encounter changes throughout its developm
 * [NavigationBarViewController](#navigationbarviewcontroller) (New)
 * [SearchBarView](#searchbarview) (New)
 * [SideNavigationViewController](#sidenavigationviewcontroller)
-* [MenuView](#searchbarview) (New)
-* [MenuViewController](#sidenavigationviewcontroller) (New)
+* [MenuView](#menuviewview) (New)
+* [MenuViewController](#menuviewcontroller) (New)
 
 #### Photo / Video Camera
 
@@ -321,6 +321,17 @@ Remove elements, such as details to create a fresh look for your images.
 ![MaterialImageCardViewBackgroundImage](http://www.cosmicmind.io/MK/MaterialImageCardViewBackgroundImage.gif)
 
 [Learn More About ImageCardView](https://github.com/CosmicMind/Material/wiki/ImageCardView)
+
+## Navigation
+
+<a href="menuviewcontroller"></a>
+#### MenuViewController
+
+A MenuViewController manages UIViewControllers using a MenuView component. 
+
+![MaterialMenuViewController](http://www.cosmicmind.io/MK/MaterialMenuViewController.gif)
+
+
 
 <a name="captureview"></a>
 ## CaptureView
