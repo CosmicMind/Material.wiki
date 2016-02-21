@@ -16,6 +16,7 @@ Material is a growing project and will encounter changes throughout its developm
 * UIViewController Optional property sideNavigationBarViewController is now sideNavigationViewController.
 * Added TextField placeholderTextColor property to set the placeholder text color. 
 * TextField detailLabel property hides automatically when typing.
+* TextField now supports a custom clear UIButton by setting the clearButton property.
 
 ## 1.33.2 
 
