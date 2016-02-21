@@ -332,7 +332,7 @@ A MenuViewController manages UIViewControllers using a MenuView component.
 
 ![MaterialMenuViewController](http://www.cosmicmind.io/MK/MaterialMenuViewController.gif)
 
-<a href="searchviewcontroller"></a>
+<a href="searchbarviewcontroller"></a>
 #### SearchViewController
 
 A SearchViewController manages UIViewControllers using a SearchBarView component. 
