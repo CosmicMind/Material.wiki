@@ -11,6 +11,8 @@ Material is a growing project and will encounter changes throughout its developm
 * MaterialSwitch now supports setOn(on: Bool, animated: Bool) method to switch the state of the control. 
 * MaterialSwitch now supports 'on', 'highlighted', 'selected', 'state', and 'switchState' public mutators.
 * MaterialSwitchDelegate updated 'materialSwitchStateChanged' delegation method to only pass a reference to the control, rather than control and state value. 
+* Added MenuViewController.
+* SideNavigationBarViewController is now SideNavigationViewController.
 
 ## 1.33.2 
 
