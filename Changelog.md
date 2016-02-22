@@ -1,4 +1,4 @@
-## 1.34.0 (In Development)
+## 1.34.0
 
 * Added App example project in Examples/Programmatic.
 * Added ControlView.
