@@ -1,3 +1,7 @@
+## 1.34.1
+
+* CaptureView example has been updated to use the latest NavigationBarView API.
+
 ## 1.34.0
 
 * Added App example project in Examples/Programmatic.
