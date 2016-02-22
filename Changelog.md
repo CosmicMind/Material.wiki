@@ -18,7 +18,6 @@ Material is a growing project and will encounter changes throughout its developm
 * Added TextField placeholderTextColor property to set the placeholder text color. 
 * TextField detailLabel property hides automatically when typing.
 * TextField now supports a custom clear UIButton by setting the clearButton property.
-* Removed SideNavigationViewcontroller example project. Refer to the App example project for an updated demo.
 
 ## 1.33.2 
 
