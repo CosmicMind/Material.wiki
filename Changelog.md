@@ -108,7 +108,6 @@
 
 * Major update to SideNavigationViewController internals and animation. 
 * Added an additional duration parameter to setLeftViewWidth with animation and setRightViewWidth with animation. 
-* [CaptureView](#captureview)
 
 ## 1.29.2
 
