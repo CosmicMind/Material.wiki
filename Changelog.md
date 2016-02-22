@@ -12,9 +12,7 @@ Express your creativity with Material, an animation and graphics framework for G
 - [x] Grid System For Complex UIs
 - [x] Layout Library To Simplify AutoLayout
 - [x] Base Material Layers & Material Views To Create New UI Components
-- [x] Side Navigation View Controller
-- [x] Navigation Bar View & Controller
-- [x] Search Bar View
+- [x] Navigation Controls
 - [x] Material Buttons
 - [x] Material Switch
 - [x] Material Card Views
