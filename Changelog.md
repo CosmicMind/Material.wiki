@@ -45,13 +45,14 @@ Express your creativity with Material, an animation and graphics framework for G
 
 Visit the [Installation](https://github.com/CosmicMind/Material/wiki/Installation) page to learn how to install Material using [CocoaPods](http://cocoapods.org) and [Carthage](https://github.com/Carthage/Carthage).
 
-## Changelog
+#### Changelog
 
 Material is a growing project and will encounter changes throughout its development. It is recommended that the [Changelog](https://github.com/CosmicMind/Material/wiki/Changelog) be reviewed prior to updating versions.
 
 ## Examples
 
 * Visit the Examples directory to see example projects using Material.
+* The [Installation](https://github.com/CosmicMind/Material/wiki/Installation) page has documentation on how to run the example projects.
 
 ## A Tour  
 
@@ -112,7 +113,7 @@ Material is a growing project and will encounter changes throughout its developm
 
 * [CaptureView](#captureview)
 
-## Upcoming
+#### Upcoming
 
 * TabView
 * TabViewController
@@ -122,7 +123,7 @@ Material is a growing project and will encounter changes throughout its developm
 * More Examples
 
 <a name="materialcolor"></a>
-## MaterialColor
+#### MaterialColor
 
 MaterialColor is a complete Material Design color library. It uses base color values that expand to a range of lighter and darker shades, with the addition of accents.
 
@@ -131,7 +132,7 @@ MaterialColor is a complete Material Design color library. It uses base color va
 [Learn More About MaterialColor](https://github.com/CosmicMind/Material/wiki/MaterialColor)
 
 <a name="materiallayer"></a>
-## MaterialLayer
+#### MaterialLayer
 
 MaterialLayer is a lightweight CAShapeLayer used throughout Material. It is designed to easily take shape, depth, and animations.
 
@@ -140,7 +141,7 @@ MaterialLayer is a lightweight CAShapeLayer used throughout Material. It is desi
 [Learn More About MaterialLayer](https://github.com/CosmicMind/Material/wiki/MaterialLayer)
 
 <a name="materialview"></a>
-## MaterialView
+#### MaterialView
 
 MaterialView is the base UIView class used throughout Material. Like MaterialLayer, it is designed to easily take shape, depth, and animations. The major difference is that MaterialView has all the added features of the UIView class.
 
@@ -149,7 +150,7 @@ MaterialView is the base UIView class used throughout Material. Like MaterialLay
 [Learn More About MaterialView](https://github.com/CosmicMind/Material/wiki/MaterialView)
 
 <a name="materialpulseview"></a>
-## MaterialPulseView
+#### MaterialPulseView
 
 MaterialPulseView is at the heart of all pulse animations. Any view that subclasses MaterialPulseView instantly inherits the pulse animation with full customizability.
 
@@ -158,7 +159,7 @@ MaterialPulseView is at the heart of all pulse animations. Any view that subclas
 [Learn More About MaterialPulseView](https://github.com/CosmicMind/Material/wiki/MaterialPulseView)
 
 <a name="textfield"></a>
-## TextField
+#### TextField
 
 A TextField is an excellent way to improve UX. TextFields offer details
 that describe the usage and input results of text. For example, when a
@@ -170,7 +171,7 @@ under the TextField.
 [Learn More About TextField](https://github.com/CosmicMind/Material/wiki/TextField)
 
 <a name="textview"></a>
-## TextView
+#### TextView
 
 A TextView is an excellent way to improve UX. TextViews offer details that describe the usage of text. In addition, TextViews may easily match any regular expression pattern in a body of text. Below is an example of the default hashtag pattern matching.
 
@@ -179,7 +180,7 @@ A TextView is an excellent way to improve UX. TextViews offer details that descr
 [Learn More About TextView](https://github.com/CosmicMind/Material/wiki/TextView)
 
 <a name="flatbutton"></a>
-## FlatButton
+#### FlatButton
 
 A FlatButton is simple, clean, and very effective. Below is an example of a FlatButton in action.
 
@@ -188,7 +189,7 @@ A FlatButton is simple, clean, and very effective. Below is an example of a Flat
 [Learn More About FlatButton](https://github.com/CosmicMind/Material/wiki/FlatButton)
 
 <a name="raisedbutton"></a>
-## RaisedButton
+#### RaisedButton
 
 A RaisedButton is sure to get attention. Take a look at the following animation example.
 
@@ -197,7 +198,7 @@ A RaisedButton is sure to get attention. Take a look at the following animation 
 [Learn More About RaisedButton](https://github.com/CosmicMind/Material/wiki/RaisedButton)
 
 <a name="fabbutton"></a>
-## FabButton
+#### FabButton
 
 A FabButton is essential to Material Design's overall look. Below showcases its beauty.
 
@@ -206,7 +207,7 @@ A FabButton is essential to Material Design's overall look. Below showcases its 
 [Learn More About FabButton](https://github.com/CosmicMind/Material/wiki/FabButton)
 
 <a name="materialswitch"></a>
-## MaterialSwitch
+#### MaterialSwitch
 
 MaterialSwitch is a fully customizable UIControl. It has auto centre alignment when using AutoLayout, and makes for a great addition to the UIControl family of components.
 
@@ -215,7 +216,7 @@ MaterialSwitch is a fully customizable UIControl. It has auto centre alignment w
 [Learn More About MaterialSwitch](https://github.com/CosmicMind/Material/wiki/MaterialSwitch)
 
 <a name="menu"></a>
-## Menu
+#### Menu
 
 A Menu manages a group of UIViews that may be animated open in the Up, Down, Left, and Right directions. The animations are fully customizable.
 
@@ -230,7 +231,7 @@ Below is an example using FlatButtons with images.
 [Learn More About Menu](https://github.com/CosmicMind/Material/wiki/Menu)
 
 <a name="grid"></a>
-## Grid
+#### Grid
 
 Grid is an extension of UIView that enables any collection of subviews to be managed in a flexible grid system, independent of other views that would need to be freely moving. Below are examples of using Grid. In the Examples/Programmatic directory, there are examples using this wonderful feature.
 
@@ -249,7 +250,7 @@ Below is an example of a large CardView using Grid.
 [Learn More About Grid](https://github.com/CosmicMind/Material/wiki/Grid)
 
 <a name="materialtableviewcell"></a>
-## MaterialTableViewCell
+#### MaterialTableViewCell
 
 UITableViewCell is a popular and widely used view in iOS. Now the pulse animation and core Material features have been made available for the UITableViewCell.
 
@@ -258,7 +259,7 @@ UITableViewCell is a popular and widely used view in iOS. Now the pulse animatio
 [Learn More About MaterialTableViewCell](https://github.com/CosmicMind/Material/wiki/MaterialTableViewCell)
 
 <a name="cardview"></a>
-## CardView
+#### CardView
 
 Right out of the box to a fully customizable configuration, CardView always stands out. Take a look at a few examples in action.
 
@@ -279,7 +280,7 @@ CardViews are so flexible they create entirely new components by removing all bu
 [Learn More About CardView](https://github.com/CosmicMind/Material/wiki/CardView)
 
 <a name="imagecardview"></a>
-## ImageCardView
+#### ImageCardView
 
 Bold and attractive, ImageCardView is the next step from a CardView. Below are some animations to give you an idea of the possibilities the ImageCardView has to offer.
 
@@ -291,12 +292,12 @@ Remove elements, such as details to create a fresh look for your images.
 
 [Learn More About ImageCardView](https://github.com/CosmicMind/Material/wiki/ImageCardView)
 
-## Navigation
+#### Navigation
 
 Navigation controls create smooth transitions between UIViewControllers. They may be used individually or stacked. Transitions are customizable and dimensions are flexible with auto management for both Portrait and Landscape modes.
 
 <a name="menu"></a>
-## MenuView
+#### MenuView
 
 A MenuView is a UIView wrapper around a Menu control. It allows a stack of UIViews to be coordinated by a single view. This is good for Menus that are within flexible view hierarchies.
 
@@ -312,7 +313,7 @@ A MenuViewController manages UIViewControllers using a MenuView component.
 ![MaterialMenuViewController](http://www.cosmicmind.io/MK/MaterialMenuViewController.gif)
 
 <a name="navigationbarview"></a>
-## NavigationBarView
+#### NavigationBarView
 
 A NavigationBarView is a fully featured navigation bar that supports orientation changes, background images, title and detail labels, both left and right UIControl sets, and status bar settings.
 
@@ -328,7 +329,7 @@ A NavigationBarViewController manages UIViewControllers using a NavigationBarVie
 ![MaterialNavigationBarViewController](http://www.cosmicmind.io/MK/MaterialNavigationBarViewController.gif)
 
 <a name="searchbarview"></a>
-## SearchBarView
+#### SearchBarView
 
 A SearchBarView is a fully featured search bar that supports orientation changes, background images, title and detail labels, both left and right UIControl sets, and status bar settings.
 
@@ -351,7 +352,7 @@ A SideNavigationViewController manages UIViewControllers that are available as h
 ![MaterialSideNavigationViewController](http://www.cosmicmind.io/MK/MaterialSideNavigationViewController.gif)
 
 <a name="captureview"></a>
-## CaptureView
+#### CaptureView
 
 Add a new dimension of interactivity with CaptureView. CaptureView is a fully functional camera that is completely customizable.
 
