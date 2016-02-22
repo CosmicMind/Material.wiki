@@ -2,6 +2,7 @@ Material is a growing project and will encounter changes throughout its developm
 
 ## 1.34.0 (In Development)
 
+* Added App example project in Examples/Programmatic.
 * Added ControlView.
 * Added StatusBarView.
 * NavigationViewController is now NavigationBarViewController.
