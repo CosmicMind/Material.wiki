@@ -80,6 +80,10 @@ Material is a growing project and will encounter changes throughout its developm
 
 * [MaterialSwitch](#materialswitch) (New)
 
+#### Collection Management
+
+* [Menu](#menu) (New)
+
 #### Layout
 
 * [Grid](#grid) (New)
@@ -93,10 +97,6 @@ Material is a growing project and will encounter changes throughout its developm
 
 * [CardView](#cardview) (New)
 * [ImageCardView](#imagecardview)
-
-#### Component Control
-
-* [Menu](#menu) (New)
 
 #### Navigation
 
