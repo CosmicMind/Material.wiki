@@ -3,6 +3,10 @@ Material is a growing project and will encounter changes throughout its developm
 ## 1.34.1
 
 * CaptureView example has been updated to use the latest NavigationBarView API.
+* NavigationBarView default sizing:
+    - Only titleLabel, font size is 20.
+    - With titleLabel and detailLabel, font size is 17 for titleLabel, and 12 for detailLabel.
+* Example projects updated.
 
 ## 1.34.0
 
