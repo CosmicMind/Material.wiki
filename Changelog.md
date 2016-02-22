@@ -1,315 +1,379 @@
-Material is a growing project and will encounter changes throughout its development. It is recommended that the Changelog be reviewed prior to updating versions.
+![Material](http://www.cosmicmind.io/MK/Material.png)
 
-## 1.34.0 (In Development)
+# Welcome to Material
 
-* Added App example project in Examples/Programmatic.
-* Added ControlView.
-* Added StatusBarView.
-* NavigationViewController is now NavigationBarViewController.
-* Added StatusBarViewController.
-* Added SearchBarViewController.
-* MaterialSwitch now supports setting the "on", "selected", "highlighted", and "switchState" properties to toggle the state of the control. 
-* MaterialSwitch now supports setOn(on: Bool, animated: Bool) method to switch the state of the control. 
-* MaterialSwitch now supports 'on', 'highlighted', 'selected', 'state', and 'switchState' public mutators.
-* MaterialSwitchDelegate updated 'materialSwitchStateChanged' delegation method to only pass a reference to the control, rather than control and state value. 
-* Added MenuViewController.
-* SideNavigationBarViewController is now SideNavigationViewController.
-* UIViewController Optional property sideNavigationBarViewController is now sideNavigationViewController.
-* Added TextField placeholderTextColor property to set the placeholder text color. 
-* TextField detailLabel property hides automatically when typing.
-* TextField now supports a custom clear UIButton by setting the clearButton property.
+Express your creativity with Material, an animation and graphics framework for Google's Material Design and Apple's Flat UI in Swift.
 
-## 1.33.2 
+![MaterialApp](http://www.cosmicmind.io/MK/MaterialApp.gif)
 
-* Updated SerchBarView Example.
+## Features
 
-## 1.33.1
+- [x] Fully Configurable UI Components
+- [x] Grid System For Complex UIs
+- [x] Layout Library To Simplify AutoLayout
+- [x] Base Material Layers & Material Views To Create New UI Components
+- [x] Side Navigation View Controller
+- [x] Navigation Bar View & Controller
+- [x] Search Bar View
+- [x] Material Buttons
+- [x] Material Switch
+- [x] Material Card Views
+- [x] Menu Toolset To Create Animated Menus
+- [x] Camera / Video Extension With Extensive Functionality
+- [x] Animation Extension To Create Intricate Animations
+- [x] Complete Material Color Library
+- [x] Example Projects
+- [x] And More...
 
-* A rotation issue is fixed when in landscape mode and toggling the SideNavigationViewController, where the statusBar would drop down and go over the NavigationBarView text.
+## Requirements
 
-## 1.33.0
+* iOS 8.0+
+* Xcode 7.2+
 
-* Added MaterialSwitch UIControl component with example projects in the Examples/Programmatic directory.
-* MaterialEdgeInsetPreset is now MaterialEdgeInset.
-* MaterialRadius preset values are now supported through the cornerRadiusPreset property. The cornerRadius property now supports CGFloat values directly.
-* Updated TableCardView example. 
-* Added SearchBarView.
-* Updated NavigationBarView API.
-* Added NavigationViewController.
-* Updated TextField and TextView issue, where letters such as "y g p" would not display correctly. 
-* MaterialButton has updated contentInsetPreset to contentEdgeInsetsPreset.
-* Added MaterialTableViewCell with pulse animation.
-* Updated SideNavigationViewController example project.
+## Communication
 
-## 1.32.2
+- If you **need help**, use [Stack Overflow](http://stackoverflow.com/questions/tagged/cosmicmind). (Tag 'cosmicmind')
+- If you'd like to **ask a general question**, use [Stack Overflow](http://stackoverflow.com/questions/tagged/cosmicmind).
+- If you **found a bug**, _and can provide steps to reliably reproduce it_, open an issue.
+- If you **have a feature request**, open an issue.
+- If you **want to contribute**, submit a pull request.
 
-* Fixed an issue with MenuView, where outside views were not detected when touched.
-* Updated API to reference views.
+## Installation
 
-## 1.32.1
+> **Embedded frameworks require a minimum deployment target of iOS 8.**
+> - [Download Material](https://github.com/CosmicMind/Material/archive/master.zip)
 
-* MenuView wraps a Menu with a MaterialPulseView to ease the use of laying out menus, as well as, provide a more robust approach to Menus. 
-* Menus now hold an array of UIViews, allowing any UIView to be animated with Menu.
-* The borderWidth property for Material views no longer uses an enum MaterialBorder type. It now supports the CGFloat type.
+Visit the [Installation](https://github.com/CosmicMind/Material/wiki/Installation) page to learn how to install Material using [CocoaPods](http://cocoapods.org) and [Carthage](https://github.com/Carthage/Carthage).
 
-## 1.32.0
+## Changelog
 
-* CardView and ImageCardView no longer support the detailLabel property. Now, a detailView property has been added to allow any UIView, including UILabel to be added in the detail area. 
+Material is a growing project and will encounter changes throughout its development. It is recommended that the [Changelog](https://github.com/CosmicMind/Material/wiki/Changelog) be reviewed prior to updating versions.
 
-## 1.31.6
+## Examples
 
-* Grid now supports management of rows and columns in a single mapping. 
-* Updated Grid examples.
+* Visit the Examples directory to see example projects using Material.
 
-## 1.31.5
+## A Tour  
 
-* Updated README.
+#### Colors
 
-## 1.31.4
+* [MaterialColor](#materialcolor)
 
-* Updated Grid Example.
-* Updated README.
+#### Base Layers & Views
 
-## 1.31.3
+* [MaterialLayer](#materiallayer)
+* [MaterialView](#materialview)
+* [MaterialPulseView](#materialpulseview)
 
-* Updated Material usage description. 
+#### Text
 
-## 1.31.2
+* [TextField](#textfield)
+* [TextView](#textview)
 
-* Introducing Material Grid. A flexible grid system to handle complex layouts.
-* Default depth is now .Depth1.
+#### Buttons
 
-## 1.31.1
+* [FlatButton](#flatbutton)
+* [RaisedButton](#raisedbutton)
+* [FabButton](#fabbutton)
 
-* Added two more examples using Menu. 
+#### Control
 
-## 1.31.0
+* [MaterialSwitch](#materialswitch) (New)
 
-* Added a new component, Menu!
-* A Menu manages a group of UIButtons that may be animated open in the Up, Down, Left, and Right directions. The animations are fully customizable.
+#### Layout
 
-## 1.30.2
+* [Grid](#grid) (New)
+* MaterialLayout
 
-* Fixed an issue where toggling the SideNavigationViewController enabled property caused the 'left' and 'right' view to stop responding to pan gestures.
+#### Collections
 
-## 1.30.1
+* [MaterialTableViewCell](#materialtableviewcell) (New)
 
-* Updated MaterialView example.
+#### Cards
 
-## 1.30.0
+* [CardView](#cardview) (New)
+* [ImageCardView](#imagecardview)
 
-* Updated pulse animation to be a wave.
-* Added `pulse` method to programmatically trigger the pulse animation. 
-* Updated examples to reflect pulse changes. 
-* Updated README to reflect pulse changes. 
-* Removed `pulseFill` and `spotlight` from pulse animatable views as they are no longer needed. 
+#### Component Control
 
-## 1.29.4
+* [Menu](#menu) (New)
 
-* Some minor updates to the internal references used for animations. 
-* Removed Task example to its own repository. 
+#### Navigation
 
-## 1.29.3
+* [MenuView](#menuview) (New)
+* [MenuViewController](#menuviewcontroller) (New)
+* [NavigationBarView](#navigationbarview) (New)
+* [NavigationBarViewController](#navigationbarviewcontroller) (New)
+* [SearchBarView](#searchbarview) (New)
+* [SearchBarViewController](#searchbarviewcontroller) (New)
+* [SideNavigationViewController](#sidenavigationviewcontroller)
 
-***This update is recommended.***
+#### Photo / Video Camera
 
-* Major update to SideNavigationViewController internals and animation. 
-* Added an additional duration parameter to setLeftViewWidth with animation and setRightViewWidth with animation. 
+* [CaptureView](#captureview)
 
-## 1.29.2
+## Upcoming
 
-***This is a recommended update.***
+* TabView
+* TabViewController
+* Scrolling Techniques
+* Snackbar
+* Advanced Camera / Audio Toolset & Views
+* More Examples
 
-* Updated internal animations to handle UIView animations correctly. 
-* Updated SideNavigationViewController to allow quick swipe to close. 
-* Updated SideNavigationViewController to not block view touches when tap gesture is triggered. 
-* Updated workspace reference to Material project. 
+<a name="materialcolor"></a>
+## MaterialColor
 
-## 1.29.1
+MaterialColor is a complete Material Design color library. It uses base color values that expand to a range of lighter and darker shades, with the addition of accents.
 
-* To remove deprecated warnings, and provide an overall better solution, UIImage now utilizes NSURLSession for asynchronous image loading. 
-* The MaterialLayer example project demonstrates this feature update. 
+![MaterialMaterialColorPalette](http://www.cosmicmind.io/MK/MaterialMaterialColorPalette.png)
 
-## 1.29.0
+[Learn More About MaterialColor](https://github.com/CosmicMind/Material/wiki/MaterialColor)
 
-* SideNavigationViewController now supports the Right position for View Controllers. 
-* SideNavigationViewController API updates should be reviewed from the Class file. 
+<a name="materiallayer"></a>
+## MaterialLayer
 
-## 1.28.1
+MaterialLayer is a lightweight CAShapeLayer used throughout Material. It is designed to easily take shape, depth, and animations.
 
-* Updated README.
+![MaterialMaterialLayer](http://www.cosmicmind.io/MK/MaterialMaterialLayer.gif)
 
-## 1.28.0
+[Learn More About MaterialLayer](https://github.com/CosmicMind/Material/wiki/MaterialLayer)
 
-* Updated framework name to Material to avoid conflicts with other frameworks.
-* Updated default TextField animation distance for titleLabel to 8.
-* Updated default TextView animation distance for titleLabel to 8.
+<a name="materialview"></a>
+## MaterialView
 
-## 1.27.14
+MaterialView is the base UIView class used throughout Material. Like MaterialLayer, it is designed to easily take shape, depth, and animations. The major difference is that MaterialView has all the added features of the UIView class.
 
-* The SideNavigationViewController example project has been updated. 
-* Updated README. 
+![MaterialMaterialView](http://www.cosmicmind.io/MK/MaterialMaterialView.gif)
 
-## 1.27.13
+[Learn More About MaterialView](https://github.com/CosmicMind/Material/wiki/MaterialView)
 
-* An updated SideNavigationViewController example has been added to the Examples Programmatic directory. It includes a fresh new look and a reusable template for your applications.
+<a name="materialpulseview"></a>
+## MaterialPulseView
 
-## 1.27.12
+MaterialPulseView is at the heart of all pulse animations. Any view that subclasses MaterialPulseView instantly inherits the pulse animation with full customizability.
 
-* Updates to the TextView and TextField were made to follow Google's spacing guidelines.
-* An issue with setting the TextView or TextField's text property has been fixed, where the title label was not being displayed when setting the text property.
-* Additional updates were made to many of the example projects.
+![MaterialMaterialPulseView](http://www.cosmicmind.io/MK/MaterialMaterialPulseView.gif)
 
-## 1.27.11
+[Learn More About MaterialPulseView](https://github.com/CosmicMind/Material/wiki/MaterialPulseView)
 
-* Updated License Format.
+<a name="textfield"></a>
+## TextField
 
-## 1.27.10
+A TextField is an excellent way to improve UX. TextFields offer details
+that describe the usage and input results of text. For example, when a
+user enters an incorrect email, it is possible to display an error message
+under the TextField.
 
-* Updated License Format.
+![MaterialTextField](http://www.cosmicmind.io/MK/MaterialTextField.gif)
 
-## 1.27.9
+[Learn More About TextField](https://github.com/CosmicMind/Material/wiki/TextField)
 
-* Material is moving to a BSD license.
+<a name="textview"></a>
+## TextView
 
-Copyright (C) 2015 - 2016, Daniel Dahan and CosmicMind, Inc. http://cosmicmind.io. All rights reserved.
+A TextView is an excellent way to improve UX. TextViews offer details that describe the usage of text. In addition, TextViews may easily match any regular expression pattern in a body of text. Below is an example of the default hashtag pattern matching.
+
+![MaterialTextView](http://www.cosmicmind.io/MK/MaterialTextView.gif)
+
+[Learn More About TextView](https://github.com/CosmicMind/Material/wiki/TextView)
+
+<a name="flatbutton"></a>
+## FlatButton
+
+A FlatButton is simple, clean, and very effective. Below is an example of a FlatButton in action.
+
+![MaterialFlatButton](http://www.cosmicmind.io/MK/MaterialFlatButton.gif)
+
+[Learn More About FlatButton](https://github.com/CosmicMind/Material/wiki/FlatButton)
+
+<a name="raisedbutton"></a>
+## RaisedButton
+
+A RaisedButton is sure to get attention. Take a look at the following animation example.
+
+![MaterialRaisedButton](http://www.cosmicmind.io/MK/MaterialRaisedButton.gif)
+
+[Learn More About RaisedButton](https://github.com/CosmicMind/Material/wiki/RaisedButton)
+
+<a name="fabbutton"></a>
+## FabButton
+
+A FabButton is essential to Material Design's overall look. Below showcases its beauty.
+
+![MaterialFabButton](http://www.cosmicmind.io/MK/MaterialFabButton.gif)
+
+[Learn More About FabButton](https://github.com/CosmicMind/Material/wiki/FabButton)
+
+<a name="materialswitch"></a>
+## MaterialSwitch
+
+MaterialSwitch is a fully customizable UIControl. It has auto centre alignment when using AutoLayout, and makes for a great addition to the UIControl family of components.
+
+![MaterialMaterialSwitch](http://www.cosmicmind.io/MK/MaterialMaterialSwitch.gif)
+
+[Learn More About MaterialSwitch](https://github.com/CosmicMind/Material/wiki/MaterialSwitch)
+
+<a name="menu"></a>
+## Menu
+
+A Menu manages a group of UIViews that may be animated open in the Up, Down, Left, and Right directions. The animations are fully customizable.
+
+Below is an example using FlatButtons.
+
+![MaterialFlatMenu](http://www.cosmicmind.io/MK/MaterialFlatMenu.gif)
+
+Below is an example using FlatButtons with images.
+
+![MaterialFlashMenu](http://www.cosmicmind.io/MK/MaterialFlashMenu.gif)
+
+[Learn More About Menu](https://github.com/CosmicMind/Material/wiki/Menu)
+
+<a name="grid"></a>
+## Grid
+
+Grid is an extension of UIView that enables any collection of subviews to be managed in a flexible grid system, independent of other views that would need to be freely moving. Below are examples of using Grid. In the Examples/Programmatic directory, there are examples using this wonderful feature.
+
+Below is an example of a small CardView using Grid.
+
+![MaterialSmallCardView](http://www.cosmicmind.io/MK/MaterialGridSmallCardView.gif)
+
+Below is an example of a medium CardView using Grid.
+
+![MaterialGridMediumCardView](http://www.cosmicmind.io/MK/MaterialGridMediumCardView.gif)
+
+Below is an example of a large CardView using Grid.
+
+![MaterialGridLargeCardView](http://www.cosmicmind.io/MK/MaterialGridLargeCardView.gif)
+
+[Learn More About Grid](https://github.com/CosmicMind/Material/wiki/Grid)
+
+<a name="materialtableviewcell"></a>
+## MaterialTableViewCell
+
+UITableViewCell is a popular and widely used view in iOS. Now the pulse animation and core Material features have been made available for the UITableViewCell.
+
+![MaterialMaterialTableViewCell](http://www.cosmicmind.io/MK/MaterialMaterialTableViewCell.gif)
+
+[Learn More About MaterialTableViewCell](https://github.com/CosmicMind/Material/wiki/MaterialTableViewCell)
+
+<a name="cardview"></a>
+## CardView
+
+Right out of the box to a fully customizable configuration, CardView always stands out. Take a look at a few examples in action.
+
+![MaterialCardView](http://www.cosmicmind.io/MK/MaterialCardView.gif)
+
+Easily remove the pulse animation and add a background image for an entirely new feel.
+
+![MaterialCardViewFavorite](http://www.cosmicmind.io/MK/MaterialCardViewFavorite.gif)
+
+Add any UIView as the detail to a CardView. For example, a UITableView.
+
+![MaterialTableCardView](http://www.cosmicmind.io/MK/MaterialTableCardView.gif)
+
+CardViews are so flexible they create entirely new components by removing all but certain elements. For example, bellow is a button bar by only setting the button values of the CardView.
+
+![MaterialCardViewButtonBar](http://www.cosmicmind.io/MK/MaterialCardViewButtonBar.gif)
+
+[Learn More About CardView](https://github.com/CosmicMind/Material/wiki/CardView)
+
+<a name="imagecardview"></a>
+## ImageCardView
+
+Bold and attractive, ImageCardView is the next step from a CardView. Below are some animations to give you an idea of the possibilities the ImageCardView has to offer.
+
+![MaterialImageCardView](http://www.cosmicmind.io/MK/MaterialImageCardView.gif)
+
+Remove elements, such as details to create a fresh look for your images.
+
+![MaterialImageCardViewBackgroundImage](http://www.cosmicmind.io/MK/MaterialImageCardViewBackgroundImage.gif)
+
+[Learn More About ImageCardView](https://github.com/CosmicMind/Material/wiki/ImageCardView)
+
+## Navigation
+
+Navigation controls create smooth transitions between UIViewControllers. They may be used individually or stacked. Transitions are customizable and dimensions are flexible with auto management for both Portrait and Landscape modes.
+
+<a name="menu"></a>
+## MenuView
+
+A MenuView is a UIView wrapper around a Menu control. It allows a stack of UIViews to be coordinated by a single view. This is good for Menus that are within flexible view hierarchies.
+
+Below is an example using FabButtons.
+
+![MaterialFabMenu](http://www.cosmicmind.io/MK/MaterialFabMenu.gif)
+
+<a href="#menuviewcontroller"></a>
+#### MenuViewController
+
+A MenuViewController manages UIViewControllers using a MenuView component.
+
+![MaterialMenuViewController](http://www.cosmicmind.io/MK/MaterialMenuViewController.gif)
+
+<a name="navigationbarview"></a>
+## NavigationBarView
+
+A NavigationBarView is a fully featured navigation bar that supports orientation changes, background images, title and detail labels, both left and right UIControl sets, and status bar settings.
+
+![MaterialNavigationBarView](http://www.cosmicmind.io/MK/MaterialNavigationBarView.gif)
+
+[Learn More About NavigationBarView](https://github.com/CosmicMind/Material/wiki/NavigationBarView)
+
+<a href="#navigationbarviewcontroller"></a>
+#### NavigationBarViewController
+
+A NavigationBarViewController manages UIViewControllers using a NavigationBarView component.
+
+![MaterialNavigationBarViewController](http://www.cosmicmind.io/MK/MaterialNavigationBarViewController.gif)
+
+<a name="searchbarview"></a>
+## SearchBarView
+
+A SearchBarView is a fully featured search bar that supports orientation changes, background images, title and detail labels, both left and right UIControl sets, and status bar settings.
+
+![MaterialSearchBarView](http://www.cosmicmind.io/MK/MaterialSearchBarView.gif)
+
+[Learn More About SearchBarView](https://github.com/CosmicMind/Material/wiki/SearchBarView)
+
+<a href="#searchbarviewcontroller"></a>
+#### SearchBarViewController
+
+A SearchBarViewController manages UIViewControllers using a SearchBarView component.
+
+![MaterialSearchBarViewController](http://www.cosmicmind.io/MK/MaterialSearchBarViewController.gif)
+
+<a href="#sidenavigationviewcontroller"></a>
+#### SideNavigationViewController
+
+A SideNavigationViewController manages UIViewControllers that are available as hidden drawers on the left and right of the view port.
+
+![MaterialSideNavigationViewController](http://www.cosmicmind.io/MK/MaterialSideNavigationViewController.gif)
+
+<a name="captureview"></a>
+## CaptureView
+
+Add a new dimension of interactivity with CaptureView. CaptureView is a fully functional camera that is completely customizable.
+
+![MaterialCaptureView](http://www.cosmicmind.io/MK/MaterialCaptureView.jpg)
+
+[Learn More About CaptureView](https://github.com/CosmicMind/Material/wiki/CaptureView)
+
+## License
+
+Copyright (C) 2015 - 2016, Daniel Dahan and CosmicMind, Inc. <http://cosmicmind.io>. All rights reserved.
 
 Redistribution and use in source and binary forms, with or without modification, are permitted provided that the following conditions are met:
 
-Redistributions of source code must retain the above copyright notice, this
+*   Redistributions of source code must retain the above copyright notice, this     
+    list of conditions and the following disclaimer.
 
-list of conditions and the following disclaimer.
+*   Redistributions in binary form must reproduce the above copyright notice,
+    this list of conditions and the following disclaimer in the documentation
+    and/or other materials provided with the distribution.
 
-Redistributions in binary form must reproduce the above copyright notice,
-this list of conditions and the following disclaimer in the documentation
-and/or other materials provided with the distribution.
-
-Neither the name of Material nor the names of its
-contributors may be used to endorse or promote products derived from
-this software without specific prior written permission.
+*   Neither the name of Material nor the names of its
+    contributors may be used to endorse or promote products derived from
+    this software without specific prior written permission.
 
 THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT HOLDER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
-
-## 1.27.8
-
-* Added @objc to TextView and TextViewDelegate to eliminate conflicts when using swift within an Objective-C project.
-
-## 1.27.7
-
-* Fixed an issue where the optional TextView.text property was being accessed and throwing an error when used in combination with Objective-C.
-
-## 1.27.6
-
-* Updated TextView internals to avoid optimization build issue with Carthage.
-
-## 1.27.5
-
-* Updated icon set in example projects.
-* Updated Resources folder with latest graphics.
-* Updated README.
-
-## 1.27.4
-
-* Removed the File Class.
-
-## 1.27.3
-
-* Updated README to correct TextField example.
-
-### 1.27.2
-
-#### TextField
-
-* **titleLabelTextColor** is now **titleLabelColor**.
-* **titleLabelActiveTextColor** is now **titleLabelActiveColor**.
-* **detailLabelActiveTextColor** is now **detailLabelActiveColor**.
-
-#### TextView
-
-* **titleLabelTextColor** is now **titleLabelColor**.
-* **titleLabelActiveTextColor** is now **titleLabelActiveColor**.
-
-## 1.27.1
-
-* Updated README to include Changelog link.
-
-## 1.27.0
-
-#### MaterialTheme
-
-* Has been removed completely.
-
-#### MaterialEdgeInsets
-
-* **MaterialEdgeInsets** is now **MaterialEdgeInsetPreset**.
-
-#### CaptureView
-
-* **contentInsets** is now **contentInsetPreset**.
-* **contentInsetsRef** is now **contentInset**.
-
-#### CardView
-
-* **dividerInsets** is now **dividerInsetPreset**.
-* **dividerInsetRef** is now **dividerInset**.
-* **contentInsets** is now **contentInsetPreset**.
-* **contentInsetsRef** is now **contentInset**.
-* **titleLabelInsets** is now **titleLabelInsetPreset**.
-* **titleLabelInsetsRef** is now **titleLabelInset**.
-* **detailLabelInsets** is now **detailLabelInsetPreset**.
-* **detailLabelInsetsRef** is now **detailLabelInset**.
-* **leftButtonsInsets** is now **leftButtonsInsetPreset**.
-* **leftButtonsInsetsRef** is now **leftButtonsInset**.
-* **rightButtonsInsets** is now **rightButtonsInsetPreset**.
-* **rightButtonsInsetsRef** is now **rightButtonsInset**.
-
-#### ImageCardView
-
-* **dividerInsets** is now **dividerInsetPreset**.
-* **dividerInsetRef** is now **dividerInset**.
-* **contentInsets** is now **contentInsetPreset**.
-* **contentInsetsRef** is now **contentInset**.
-* **titleLabelInsets** is now **titleLabelInsetPreset**.
-* **titleLabelInsetsRef** is now **titleLabelInset**.
-* **detailLabelInsets** is now **detailLabelInsetPreset**.
-* **detailLabelInsetsRef** is now **detailLabelInset**.
-* **leftButtonsInsets** is now **leftButtonsInsetPreset**.
-* **leftButtonsInsetsRef** is now **leftButtonsInset**.
-* **rightButtonsInsets** is now **rightButtonsInsetPreset**.
-* **rightButtonsInsetsRef** is now **rightButtonsInset**.
-
-#### MaterialButton
-
-* **shrink** is now **shrinkAnimation**.
-
-#### MaterialLabel
-
-* **wrapped** is no longer an Optional.
-* **contentsScale** is no longer an Optional.
-
-#### MaterialPulseView
-
-* **shrink** is now **shrinkAnimation**.
-* **updatedPulseLayer** is now **updatePulseLayer**.
-
-#### NavigationBarView
-
-* **contentInsets** is now **contentInsetPreset**.
-* **contentInsetsRef** is now **contentInset**.
-* **titleLabelInsets** is now **titleLabelInsetPreset**.
-* **titleLabelInsetsRef** is now **titleLabelInset**.
-* **detailLabelInsets** is now **detailLabelInsetPreset**.
-* **detailLabelInsetsRef** is now **detailLabelInset**.
-* **leftButtonsInsets** is now **leftButtonsInsetPreset**.
-* **leftButtonsInsetsRef** is now **leftButtonsInset**.
-* **rightButtonsInsets** is now **rightButtonsInsetPreset**.
-* **rightButtonsInsetsRef** is now **rightButtonsInset**.
-
-#### SideNavigationViewController
-
-* When setting the **enabled** property, gestures are removed and added appropriately.
-
-#### TextField
-
-* **titleLabelNormalColor** is now **titleLabelTextColor**.
-* **titleLabelHighlightedColor** is now **titleLabelActiveTextColor**.
