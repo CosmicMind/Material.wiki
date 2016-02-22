@@ -8,15 +8,25 @@ under the TextField. Checkout the Examples directory for a project using this co
 ```swift
 let textField: TextField = TextField(frame: CGRectMake(57, 100, 300, 24))
 textField.placeholder = "First Name"
+textField.placeholderTextColor = MaterialColor.grey.base
 textField.font = RobotoFont.regularWithSize(20)
 textField.textColor = MaterialColor.black
-
+		
 textField.titleLabel = UILabel()
 textField.titleLabel!.font = RobotoFont.mediumWithSize(12)
-textField.titleLabelColor = MaterialColor.grey.lighten1
+textField.titleLabelColor = MaterialColor.grey.base
 textField.titleLabelActiveColor = MaterialColor.blue.accent3
-textField.clearButtonMode = .WhileEditing
-
-// Add textField to UIViewController.
+		
+let image = UIImage(named: "ic_close_white")?.imageWithRenderingMode(.AlwaysTemplate)
+		
+let clearButton: FlatButton = FlatButton()
+clearButton.pulseColor = MaterialColor.grey.base
+clearButton.pulseScale = false
+clearButton.tintColor = MaterialColor.grey.base
+clearButton.setImage(image, forState: .Normal)
+clearButton.setImage(image, forState: .Highlighted)
+		
+textField.clearButton = clearButton
+		
 view.addSubview(textField)
 ```
