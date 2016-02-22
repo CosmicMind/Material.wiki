@@ -71,6 +71,7 @@ Material is a growing project and will encounter changes throughout its developm
 
 #### Buttons
 
+* MaterialButton
 * [FlatButton](#flatbutton)
 * [RaisedButton](#raisedbutton)
 * [FabButton](#fabbutton)
