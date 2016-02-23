@@ -2,7 +2,7 @@ Material is a growing project and will encounter changes throughout its developm
 
 ## 1.34.4 (In Development)
 
-* Added delegation methods to NavigationBarViewController that monitor the state of the floatingViewController.
+* Added NavigationBarViewControllerDelegate that monitor the state of the floatingViewController for the NavigationBarViewController.
 
 ## 1.34.3
 
