@@ -1,5 +1,9 @@
 Material is a growing project and will encounter changes throughout its development. It is recommended that the Changelog be reviewed prior to updating versions.
 
+## 1.34.4 (In Development)
+
+* Added delegation methods to NavigationBarViewController that monitor the state of the floatingViewController.
+
 ## 1.34.3
 
 * Added headers to public build phase.
