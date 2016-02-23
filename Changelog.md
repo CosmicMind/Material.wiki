@@ -1,5 +1,9 @@
 Material is a growing project and will encounter changes throughout its development. It is recommended that the Changelog be reviewed prior to updating versions.
 
+## 1.34.2
+
+* License text update.
+
 ## 1.34.1
 
 * CaptureView example has been updated to use the latest NavigationBarView API.
