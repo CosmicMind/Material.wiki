@@ -1,6 +1,6 @@
 Material is a growing project and will encounter changes throughout its development. It is recommended that the Changelog be reviewed prior to updating versions.
 
-## 1.34.4 (In Development)
+## 1.34.4
 
 * Added **NavigationBarViewControllerDelegate** that monitors the state of the `floatingViewController` property.
 * Added **TextField** `detailLabelAutoHideEnabled`property that flags the animation to hide the detailLabel automatically when the text value has changed. Default is true.
