@@ -1,5 +1,9 @@
 Material is a growing project and will encounter changes throughout its development. It is recommended that the Changelog be reviewed prior to updating versions.
 
+## 1.34.5
+
+* Fixed breaking examples.
+
 ## 1.34.4
 
 * Added **NavigationBarViewControllerDelegate** that monitors the state of the `floatingViewController` property.
