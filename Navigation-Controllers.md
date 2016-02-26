@@ -14,7 +14,9 @@ The SideNavigationViewController offers 3 bodies to display content: mainViewCon
 
 The mainViewController must always exist, and has a facility for transitioning between view controllers using the `transitionFromMainViewController` method. Using this method is as easy as passing a UIViewController in its first parameter. 
 
-    sideNavigationViewController?.transitionFromMainViewController(InboxViewController())
+```swift
+sideNavigationViewController?.transitionFromMainViewController(InboxViewController())
+```
 
 There are further parameters that allow for animations, completions, etc... to be set when transitioning between view controllers. 
 
@@ -34,26 +36,33 @@ The mainViewController is like the SideNavigationViewController's mainViewContro
 
 The floatingViewController is a modalViewController and when set, it pops over MainViewController and NavigationBarView. Setting that value is like so:
 
-    navigationBarViewController?.floatingViewController = InboxViewController()
+```swift
+navigationBarViewController?.floatingViewController = InboxViewController()
+```
 
 To close and hide the floatingViewController set it to nil, like so.
 
-    navigationBarViewController?.floatingViewController = nil
+```swift
+navigationBarViewController?.floatingViewController = nil
+```
 
 **SearchBarViewController**
 
 The SearchBarViewController offers a single transitioning mainViewController, as well, has a SearchBarView at the top. Transitioning the mainViewController is like so:
 
-    sideNavigationBarViewController?.transitionFromMainViewController(InboxViewController())
+```swift
+sideNavigationBarViewController?.transitionFromMainViewController(InboxViewController())
+```
 
 **MenuViewController**
 
 The MenuViewController is another controller that has a mainViewController, which takes the entire screen. Floating above it, is a MenuView that is used to transition between mainViewControllers.
 
-    menuViewController?.transitionFromMainViewController(InboxViewController())
+```swift
+menuViewController?.transitionFromMainViewController(InboxViewController())
+```
 
 **Final Notes**
 
 These Navigation Controllers can be used in any combination and any amount of times creating a robust and intricate stack of controllers that act like one. 
 
-I hope this helps :)
