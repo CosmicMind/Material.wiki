@@ -1,6 +1,6 @@
 Material is a growing project and will encounter changes throughout its development. It is recommended that the Changelog be reviewed prior to updating versions.
 
-## 1.35.0 (In Development)
+## 1.34.6 (In Development)
 
 * Fixed issue with MaterialSwitch, issue-181.
 * Fixed issue with NavigationBarView Geometry, issue-179. 
