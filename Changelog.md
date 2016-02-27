@@ -5,7 +5,6 @@ Material is a growing project and will encounter changes throughout its developm
 * Fixed issue with MaterialSwitch, issue-181.
 * Fixed issue with NavigationBarView Geometry, issue-179. 
 * Added MaterialCollectionView, MaterialCollectionViewLayout, MaterialCollectionViewCell.
-* Added BasicCollectionView, BasicCollectionViewLayout, BasicCollectionViewCell.
 * Added enum MaterialSpacing type for spacing presets, spacingPreset.
 * Added TextField storyboard example.
 
