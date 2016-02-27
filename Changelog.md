@@ -7,6 +7,7 @@ Material is a growing project and will encounter changes throughout its developm
 * Added MaterialCollectionView, MaterialCollectionViewLayout, MaterialCollectionViewCell.
 * Added BasicCollectionView, BasicCollectionViewLayout, BasicCollectionViewCell.
 * Added enum MaterialSpacing type for spacing presets, spacingPreset.
+* Added TextField storyboard example.
 
 ## 1.34.5
 
