@@ -2,7 +2,7 @@ Material is a growing project and will encounter changes throughout its developm
 
 ## 1.34.7
 
-* Updated App project example, by showing how to switch NavigationBarViewController mainViewController from a SideNavigationViewController.
+* Updated App project example, by showing how to switch NavigationBarViewController's mainViewController from a SideNavigationViewController.
 * Added a FeedViewController to the example App project that shows how to use CardViews in a MaterialCollectionView.
 * Fixed a performance issue with shadows and animations, issue-186.
 
