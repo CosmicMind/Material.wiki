@@ -1,5 +1,12 @@
 Material is a growing project and will encounter changes throughout its development. It is recommended that the Changelog be reviewed prior to updating versions.
 
+## 1.34.9
+
+* Fixed shadowPath animation on rotation.
+* Proposed fixed for NavigationBarView geometry issue.
+* Updated CardView and ImageCardView to have a default rounded corner of .Radius1 as in the Material Design spec.
+* Updated the example App project.
+
 ## 1.34.8
 
 * Updated example App project.
