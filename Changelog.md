@@ -1,5 +1,9 @@
 Material is a growing project and will encounter changes throughout its development. It is recommended that the Changelog be reviewed prior to updating versions.
 
+## 1.34.8
+
+* Updated example App project.
+
 ## 1.34.7
 
 * Updated App project example, by showing how to switch NavigationBarViewController's mainViewController from a SideNavigationViewController.
