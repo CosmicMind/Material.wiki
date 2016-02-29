@@ -1,5 +1,9 @@
 Material is a growing project and will encounter changes throughout its development. It is recommended that the Changelog be reviewed prior to updating versions.
 
+## 1.35.0 (In Development)
+
+* Removed backDropLayer for SideNavigationViewController. Now, the mainViewController.view property is set to 50% alpha when opened and 100% alpha when closed. The color is adopted from the backgroundColor of the mainViewController.view property.
+
 ## 1.34.10
 
 * Added `shadowPathAutoSizeEnabled` property that enables auto sizing for the shadowPath property. Defaults to false.
