@@ -3,6 +3,7 @@ Material is a growing project and will encounter changes throughout its developm
 ## 1.35.0 (In Development)
 
 * Removed backDropLayer for SideNavigationViewController. Now, the mainViewController.view property is set to 50% alpha when opened and 100% alpha when closed. The color is adopted from the backgroundColor of the mainViewController.view property.
+* MenuViewController now animates its backdrop effect. 
 
 ## 1.34.10
 
