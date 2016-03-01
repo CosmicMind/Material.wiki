@@ -12,6 +12,10 @@ The SideNavigationViewController offers 3 bodies to display content: mainViewCon
 
 *MainViewController*
 
+![MenuViewControllerTransitionFlat](http://www.cosmicmind/MK/wiki/MenuViewControllerTransitionFlat.png)
+
+![MenuViewControllerTransition3D](http://www.cosmicmind/MK/wiki/MenuViewControllerTransition3D.png)
+
 The mainViewController must always exist, and has a facility for transitioning between view controllers using the `transitionFromMainViewController` method. Using this method is as easy as passing a UIViewController in its first parameter. 
 
 ```swift
