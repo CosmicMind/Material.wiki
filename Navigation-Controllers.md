@@ -12,10 +12,6 @@ The SideNavigationViewController offers 3 bodies to display content: mainViewCon
 
 *MainViewController*
 
-![MenuViewControllerTransitionFlat](http://www.cosmicmind.io/MK/wiki/MenuViewControllerTransitionFlat.png)
-
-![MenuViewControllerTransition3D](http://www.cosmicmind.io/MK/wiki/MenuViewControllerTransition3D.png)
-
 The mainViewController must always exist, and has a facility for transitioning between view controllers using the `transitionFromMainViewController` method. Using this method is as easy as passing a UIViewController in its first parameter. 
 
 ```swift
@@ -61,6 +57,10 @@ sideNavigationBarViewController?.transitionFromMainViewController(InboxViewContr
 **MenuViewController**
 
 The MenuViewController is another controller that has a mainViewController, which takes the entire screen. Floating above it, is a MenuView that is used to transition between mainViewControllers.
+
+![MenuViewControllerTransitionFlat](http://www.cosmicmind.io/MK/wiki/MenuViewControllerTransitionFlat.png)
+
+![MenuViewControllerTransition3D](http://www.cosmicmind.io/MK/wiki/MenuViewControllerTransition3D.png)
 
 ```swift
 menuViewController?.transitionFromMainViewController(InboxViewController())
