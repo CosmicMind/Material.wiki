@@ -1,9 +1,3 @@
-If you could share some code that would be great.
-
-How things work:
-
-**Navigation Controllers** 
-
 There are currently 4 different Navigation Controllers that each offer their own features. The controllers can be used individually, or together. 
 
 **SideNavigationViewController**
