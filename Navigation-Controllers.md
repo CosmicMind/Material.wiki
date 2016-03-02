@@ -10,6 +10,8 @@ There are currently 4 different Navigation Controllers that each offer their own
 
 The SideNavigationViewController offers 3 bodies to display content: mainViewController, leftViewController, and rightViewController.
 
+![MaterialSideNavigationViewController](http://www.cosmicmind.io/MK/wiki/MaterialSideNavigationViewController.png)
+
 *MainViewController*
 
 The mainViewController must always exist, and has a facility for transitioning between view controllers using the `transitionFromMainViewController` method. Using this method is as easy as passing a UIViewController in its first parameter. 
@@ -27,6 +29,8 @@ The leftViewController and rightViewController can be set only once. To make the
 **NavigationBarViewController**
 
 The NavigationBarViewController offers a NavigationBarView along side the ability to manage two UIViewControllers, the *mainViewController* and the *floatingViewController*.
+
+![MaterialNavigationBarViewController](http://www.cosmicmind.io/MK/wiki/MaterialNavigationBarViewController.png)
 
 *MainViewController*
 
@@ -49,6 +53,8 @@ navigationBarViewController?.floatingViewController = nil
 **SearchBarViewController**
 
 The SearchBarViewController offers a single transitioning mainViewController, as well, has a SearchBarView at the top. Transitioning the mainViewController is like so:
+
+![MaterialSearchBarViewController](http://www.cosmicmind.io/MK/wiki/MaterialSearchBarViewController.png)
 
 ```swift
 sideNavigationBarViewController?.transitionFromMainViewController(InboxViewController())
