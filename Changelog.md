@@ -1,5 +1,10 @@
 Material is a growing project and will encounter changes throughout its development. It is recommended that the Changelog be reviewed prior to updating versions.
 
+## 1.35.1 (In Development)
+
+* Fixed issue-196, where NavigationBarView was not sizing correctly on iPad.
+* Added MaterialDevice helper class that provides useful values for orientation and bounds size.
+
 ## 1.35.0
 
 * Removed backDropLayer for SideNavigationViewController. Now, the mainViewController.view property is set to 50% alpha when opened and 100% alpha when closed. The color is adopted from the backgroundColor of the mainViewController.view property.
