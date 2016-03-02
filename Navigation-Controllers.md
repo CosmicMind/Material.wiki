@@ -58,9 +58,7 @@ sideNavigationBarViewController?.transitionFromMainViewController(InboxViewContr
 
 The MenuViewController is another controller that has a mainViewController, which takes the entire screen. Floating above it, is a MenuView that is used to transition between mainViewControllers.
 
-![MenuViewControllerTransitionFlat](http://www.cosmicmind.io/MK/wiki/MenuViewControllerTransitionFlat.png)
-
-![MenuViewControllerTransition3D](http://www.cosmicmind.io/MK/wiki/MenuViewControllerTransition3D.png)
+![MaterialMenuViewController](http://www.cosmicmind.io/MK/wiki/MaterialMenuViewController.png)
 
 ```swift
 menuViewController?.transitionFromMainViewController(InboxViewController())
