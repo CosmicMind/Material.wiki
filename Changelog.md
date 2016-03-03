@@ -2,6 +2,7 @@ Material is a growing project and will encounter changes throughout its developm
 
 ## 1.35.1
 
+* Fixed issue-195, where MaterialSwitch was switching the switchState automatically through the highlighted property.
 * Fixed issue-196, where NavigationBarView was not sizing correctly on iPad.
 * Added MaterialDevice helper class that provides useful values for orientation and bounds size.
 
