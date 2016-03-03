@@ -1,5 +1,9 @@
 Material is a growing project and will encounter changes throughout its development. It is recommended that the Changelog be reviewed prior to updating versions.
 
+## 1.35.2 (In Development)
+
+* Fixed issue in NavigationBarView storyboards example, where height of NavigationBarView was not adjusting on Landscape view.
+
 ## 1.35.1
 
 * Fixed issue-195, where MaterialSwitch was switching the switchState automatically through the highlighted property.
