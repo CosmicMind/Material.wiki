@@ -3,8 +3,10 @@ Material is a growing project and will encounter changes throughout its developm
 ## 1.35.2 (In Development)
 
 * Fixed issue in NavigationBarView storyboards example, where height of NavigationBarView was not adjusting on Landscape view.
-* Updated NavigationBarView example project.
+* Updated programmatic NavigationBarView example project.
+* Updated storyboard NavigationBarView example project to correctly set the height of the NavigationBarView when rotating orientations on both iPad and iPhone. 
 * Updated SearchBarViewController example project.
+
 
 ## 1.35.1
 
