@@ -6,6 +6,7 @@ Material is a growing project and will encounter changes throughout its developm
 * Updated programmatic NavigationBarView example project.
 * Updated storyboard NavigationBarView example project to correctly set the height of the NavigationBarView when rotating orientations on both iPad and iPhone. 
 * Updated SearchBarViewController example project.
+* Removed NavigationBarViewDelegate and SearchBarViewDelegate.
 
 
 ## 1.35.1
