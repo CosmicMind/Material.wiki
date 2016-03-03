@@ -1,6 +1,6 @@
 Material is a growing project and will encounter changes throughout its development. It is recommended that the Changelog be reviewed prior to updating versions.
 
-## 1.35.1 (In Development)
+## 1.35.1
 
 * Fixed issue-196, where NavigationBarView was not sizing correctly on iPad.
 * Added MaterialDevice helper class that provides useful values for orientation and bounds size.
