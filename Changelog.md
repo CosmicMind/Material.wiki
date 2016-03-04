@@ -1,5 +1,9 @@
 Material is a growing project and will encounter changes throughout its development. It is recommended that the Changelog be reviewed prior to updating versions.
 
+## 1.35.3
+
+* MaterialAnimation.rotate now accepts an *angle* parameter or a *rotation* parameter. 
+
 ## 1.35.2
 
 * Updated storyboard NavigationBarView example project to correctly set the height of the NavigationBarView when rotating orientations on both iPad and iPhone. 
