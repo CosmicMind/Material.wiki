@@ -2,7 +2,9 @@ Material is a growing project and will encounter changes throughout its developm
 
 ## 1.35.3
 
-* MaterialAnimation.rotate now accepts an *angle* parameter or a *rotation* parameter. 
+* MaterialAnimation.rotate now accepts an `angle` parameter or a `rotation` parameter. 
+* Fixed issue-194, where the MaterialAnimation.translation animations were not capturing the final state value.
+* Fixed issue-201, by guaranteeing that the minimal iOS version is 8.
 
 ## 1.35.2
 
