@@ -3,6 +3,7 @@ Material is a growing project and will encounter changes throughout its developm
 ## 1.35.4 (In Development)
 
 * Added class NavigationController and NavigationBar.
+* Added contentsGravityPreset where appropriate, and now contentsGravity takes a String.
 
 ## 1.35.3
 
