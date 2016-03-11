@@ -3,7 +3,6 @@ Material is a growing project and will encounter changes throughout its developm
 ## 1.36.0 (In Development)
 
 * Added class NavigationController and NavigationBar.
-* Removed class NavigationBarView and NavigationBarViewController.
 * Added contentsGravityPreset where appropriate, and now contentsGravity takes a String.
 * Fixed issue-213, `shadowPathAutoSizeEnabled` now defaults to true, from false.
 
