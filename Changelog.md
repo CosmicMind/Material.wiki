@@ -2,6 +2,7 @@ Material is a growing project and will encounter changes throughout its developm
 
 ## 1.36.1
 
+* Added `pulseFocus` animation to pulse views.
 * Switched `pulseColorOpacity` to `pulseOpacity`.
 * Added @IBInspectable where appropriate.
 * Added @IBDesignable where appropriate.
