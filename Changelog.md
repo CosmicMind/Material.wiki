@@ -4,6 +4,7 @@ Material is a growing project and will encounter changes throughout its developm
 
 * Switched `pulseColorOpacity` to `pulseOpacity`.
 * Added @IBInspectable where appropriate.
+* Added @IBDesignable where appropriate.
 
 ## 1.36.0
 
