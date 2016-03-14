@@ -4,8 +4,9 @@ Material is a growing project and will encounter changes throughout its developm
 
 * Added `pulseFocus` Boolean flag that keeps the pulse displayed as the button is highlighted, (issue-217).
 * Switched `pulseColorOpacity` to `pulseOpacity`.
-* Added @IBInspectable where appropriate.
-* Added @IBDesignable where appropriate.
+* Added @IBInspectable where appropriate, (issue-151).
+* Added @IBDesignable where appropriate, (issue-151).
+* Fixed an issue where the tests were being broken, (issue-224).
 
 ## 1.36.0
 
