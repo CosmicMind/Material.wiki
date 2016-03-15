@@ -9,6 +9,7 @@ Material is a growing project and will encounter changes throughout its developm
 * Fixed an issue where the tests were being broken, (issue-224).
 * `NavigationBarView` is now called `Toolbar`.
 * `SearchBarView` is now called `SearchBar`.
+* `SideNavigationViewController` is now `SideNavigationController`.
 
 ## 1.36.0
 
