@@ -30,7 +30,6 @@ searchBar.placeholder = "Search"
 searchBar.tintColor = MaterialColor.white
 searchBar.textColor = MaterialColor.white
 searchBar.placeholderTextColor = MaterialColor.white
-searchBarView.textField.font = RobotoFont.regularWithSize(17)
 		
 searchBar.clearButton = clearButton
 searchBar.leftControls = [menuButton]
