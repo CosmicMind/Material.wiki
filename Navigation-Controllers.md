@@ -1,17 +1,17 @@
 There are currently 4 different Navigation Controllers that each offer their own features. The controllers can be used individually, or together. 
 
-**SideNavigationViewController**
+**SideNavigationController**
 
-The SideNavigationViewController offers 3 bodies to display content: mainViewController, leftViewController, and rightViewController.
+The SideNavigationController offers 3 bodies to display content: mainViewController, leftViewController, and rightViewController.
 
-![MaterialSideNavigationViewController](http://www.cosmicmind.io/MK/wiki/MaterialSideNavigationViewController.png)
+![MaterialSideNavigationController](http://www.cosmicmind.io/MK/wiki/MaterialSideNavigationController.png)
 
 *MainViewController*
 
 The mainViewController must always exist, and has a facility for transitioning between view controllers using the `transitionFromMainViewController` method. Using this method is as easy as passing a UIViewController in its first parameter. 
 
 ```swift
-sideNavigationViewController?.transitionFromMainViewController(InboxViewController())
+sideNavigationController?.transitionFromMainViewController(InboxViewController())
 ```
 
 There are further parameters that allow for animations, completions, etc... to be set when transitioning between view controllers. 
@@ -20,38 +20,38 @@ There are further parameters that allow for animations, completions, etc... to b
 
 The leftViewController and rightViewController can be set only once. To make them dynamic, you would need to use another *Navigation Controller* as its view controller.
 
-**NavigationBarViewController**
+**ToolbarController**
 
-The NavigationBarViewController offers a NavigationBarView along side the ability to manage two UIViewControllers, the *mainViewController* and the *floatingViewController*.
+The ToolbarController offers a Toolbar along side the ability to manage two UIViewControllers, the *mainViewController* and the *floatingViewController*.
 
-![MaterialNavigationBarViewController](http://www.cosmicmind.io/MK/wiki/MaterialNavigationBarViewController.png)
+![MaterialToolbarController](http://www.cosmicmind.io/MK/wiki/MaterialToolbarController.png)
 
 *MainViewController*
 
-The mainViewController is like the SideNavigationViewController's mainViewController, and has a transitionFromMainViewController method that transitions from view controller to view controller in the body portion of the NavigationBarViewController.
+The mainViewController is like the SideNavigationController's mainViewController, and has a transitionFromMainViewController method that transitions from view controller to view controller in the body portion of the ToolbarController.
 
 *FloatingViewController* 
 
-The floatingViewController is a modalViewController and when set, it pops over MainViewController and NavigationBarView. Setting that value is like so:
+The floatingViewController is a modalViewController and when set, it pops over MainViewController and Toolbar. Setting that value is like so:
 
 ```swift
-navigationBarViewController?.floatingViewController = InboxViewController()
+toolbarController?.floatingViewController = InboxViewController()
 ```
 
 To close and hide the floatingViewController set it to nil, like so.
 
 ```swift
-navigationBarViewController?.floatingViewController = nil
+toolbarController?.floatingViewController = nil
 ```
 
-**SearchBarViewController**
+**SearchBarController**
 
-The SearchBarViewController offers a single transitioning mainViewController, as well, has a SearchBarView at the top. Transitioning the mainViewController is like so:
+The SearchBarController offers a single transitioning mainViewController, as well, has a SearchBarView at the top. Transitioning the mainViewController is like so:
 
-![MaterialSearchBarViewController](http://www.cosmicmind.io/MK/wiki/MaterialSearchBarViewController.png)
+![MaterialSearchBarController](http://www.cosmicmind.io/MK/wiki/MaterialSearchBarController.png)
 
 ```swift
-sideNavigationBarViewController?.transitionFromMainViewController(InboxViewController())
+sideNavigationController?.transitionFromMainViewController(InboxViewController())
 ```
 
 **MenuViewController**
