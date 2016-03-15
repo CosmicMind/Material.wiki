@@ -40,7 +40,6 @@ searchBar.tintColor = MaterialColor.blueGrey.darken4
 searchBar.textColor = MaterialColor.blueGrey.darken4
 searchBar.placeholderTextColor = MaterialColor.blueGrey.darken4
 searchBar.textField.font = RobotoFont.regular
-
 searchBar.clearButton = clearButton
 searchBar.leftControls = [backButton]
 searchBar.rightControls = [switchControl, moreButton]
