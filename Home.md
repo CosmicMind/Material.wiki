@@ -107,7 +107,7 @@ Material is a growing project and will encounter changes throughout its developm
 * NavigationController
 * [Toolbar](#toolbar)
 * [ToolbarController](#toolbarcontroller)
-* [SearchBar](#searchbarview)
+* [SearchBar](#searchbar)
 * [SearchBarController](#searchbarcontroller)
 * [SideNavigationController](#sidenavigationcontroller)
 
@@ -323,7 +323,7 @@ A ToolbarController manages UIViewControllers using a NavigationBar component.
 
 ![MaterialToolbarController](http://www.cosmicmind.io/MK/MaterialToolbarController.gif)
 
-<a name="searchbarview"></a>
+<a name="searchbar"></a>
 #### SearchBar
 
 A SearchBar is a fully featured search bar that supports orientation changes, background images, title and detail labels, both left and right UIControl sets, and status bar settings.
