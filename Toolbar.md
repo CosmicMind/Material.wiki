@@ -1,7 +1,7 @@
-A NavigationBarView is a fully featured navigation bar that supports orientation changes, background images, title and detail labels, both left and right UIControl sets, and status bar settings.
+A Toolbar is a fully featured navigation bar that supports orientation changes, background images, title and detail labels, both left and right UIControl sets, and status bar settings.
 
 
-![MaterialNavigationBarView](http://www.cosmicmind.io/MK/MaterialNavigationBarView.gif)
+![MaterialNavigationBarView](http://www.cosmicmind.io/MK/MaterialToolbar.gif)
 
 ```swift
 // Title label.
@@ -38,18 +38,13 @@ searchButton.pulseScale = false
 searchButton.setImage(image, forState: .Normal)
 searchButton.setImage(image, forState: .Highlighted)
 		
-/*
-To lighten the status bar - add the
-"View controller-based status bar appearance = NO"
-to your info.plist file and set the following property.
-*/
-navigationBarView.statusBarStyle = .LightContent
+let toolbar: Toolbar = Toolbar()
+toolbar.statusBarStyle = .LightContent	
+toolbar.backgroundColor = MaterialColor.blue.base
+toolbar.titleLabel = titleLabel
+toolbar.detailLabel = detailLabel
+toolbar.leftControls = [menuButton]
+toolbar.rightControls = [switchControl, searchButton]
 		
-navigationBarView.backgroundColor = MaterialColor.blue.base
-navigationBarView.titleLabel = titleLabel
-navigationBarView.detailLabel = detailLabel
-navigationBarView.leftControls = [menuButton]
-navigationBarView.rightControls = [switchControl, searchButton]
-		
-view.addSubview(navigationBarView)
+view.addSubview(toolbar)
 ```
