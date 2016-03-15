@@ -33,7 +33,6 @@ moreButton.tintColor = MaterialColor.blueGrey.darken4
 moreButton.setImage(image, forState: .Normal)
 moreButton.setImage(image, forState: .Highlighted)
 
-
 let searchBar: SearchBar = SearchBar()		
 searchBar.statusBarStyle = .Default
 searchBar.placeholder = "Search"
