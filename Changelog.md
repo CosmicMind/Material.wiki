@@ -1,6 +1,6 @@
 Material is a growing project and will encounter changes throughout its development. It is recommended that the Changelog be reviewed prior to updating versions.
 
-## 1.36.1
+## 1.37.0
 
 * Added `pulseFocus` Boolean flag that keeps the pulse displayed as the button is highlighted, (issue-217).
 * Switched `pulseColorOpacity` to `pulseOpacity`.
