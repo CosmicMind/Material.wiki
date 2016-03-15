@@ -9,14 +9,12 @@ let titleLabel: UILabel = UILabel()
 titleLabel.text = "Material"
 titleLabel.textAlignment = .Left
 titleLabel.textColor = MaterialColor.white
-titleLabel.font = RobotoFont.regularWithSize(17)
 		
 // Detail label.
 let detailLabel: UILabel = UILabel()
 detailLabel.text = "Build Beautiful Software"
 detailLabel.textAlignment = .Left
 detailLabel.textColor = MaterialColor.white
-detailLabel.font = RobotoFont.regularWithSize(12)
 		
 var image: UIImage? = MaterialIcon.menu
 		
