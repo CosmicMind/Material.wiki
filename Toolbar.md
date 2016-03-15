@@ -18,7 +18,7 @@ detailLabel.textAlignment = .Left
 detailLabel.textColor = MaterialColor.white
 detailLabel.font = RobotoFont.regularWithSize(12)
 		
-var image = UIImage(named: "ic_menu_white")
+var image: UIImage? = MaterialIcon.menu
 		
 // Menu button.
 let menuButton: FlatButton = FlatButton()
@@ -31,7 +31,7 @@ menuButton.setImage(image, forState: .Highlighted)
 let switchControl: MaterialSwitch = MaterialSwitch(state: .Off, style: .LightContent, size: .Small)
 		
 // Search button.
-image = UIImage(named: "ic_search_white")
+image = MaterialIcon.search
 let searchButton: FlatButton = FlatButton()
 searchButton.pulseColor = MaterialColor.white
 searchButton.pulseScale = false
