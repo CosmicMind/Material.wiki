@@ -7,8 +7,8 @@ Material is a growing project and will encounter changes throughout its developm
 * Added @IBInspectable where appropriate, (issue-151).
 * Added @IBDesignable where appropriate, (issue-151).
 * Fixed an issue where the tests were being broken, (issue-224).
-* NavigationBarView is now called Toolbar.
-* SearchBarView is now called SearchBar.
+* `NavigationBarView` is now called `Toolbar`.
+* `SearchBarView` is now called `SearchBar`.
 
 ## 1.36.0
 
