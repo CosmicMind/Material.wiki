@@ -22,6 +22,7 @@ var image: UIImage? = MaterialIcon.menu
 let menuButton: FlatButton = FlatButton()
 menuButton.pulseColor = MaterialColor.white
 menuButton.pulseScale = false
+menuButton.tintColor = MaterialColor.white
 menuButton.setImage(image, forState: .Normal)
 menuButton.setImage(image, forState: .Highlighted)
 		
@@ -33,6 +34,7 @@ image = MaterialIcon.search
 let searchButton: FlatButton = FlatButton()
 searchButton.pulseColor = MaterialColor.white
 searchButton.pulseScale = false
+searchButton.tintColor = MaterialColor.white
 searchButton.setImage(image, forState: .Normal)
 searchButton.setImage(image, forState: .Highlighted)
 		
