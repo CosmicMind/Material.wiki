@@ -3,7 +3,7 @@ A SearchBar is a fully featured search bar that supports orientation changes, ba
 ![MaterialSearchBarView](http://www.cosmicmind.io/MK/MaterialSearchBar.gif)
 
 ```swift
-var image = MaterialIcon.close
+var image: UIImage? = MaterialIcon.close
 		
 let clearButton: FlatButton = FlatButton()
 clearButton.pulseColor = MaterialColor.white
