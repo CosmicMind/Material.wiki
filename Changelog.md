@@ -10,6 +10,7 @@ Material is a growing project and will encounter changes throughout its developm
 * `NavigationBarView` is now called `Toolbar`.
 * `SearchBarView` is now called `SearchBar`.
 * `SideNavigationViewController` is now `SideNavigationController`.
+* Added public `leftThreshold` and `rightThreshold` to `SideNavigationController`, (issue-220).
 
 ## 1.36.0
 
