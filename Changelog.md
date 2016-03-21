@@ -2,7 +2,7 @@ Material is a growing project and will encounter changes throughout its developm
 
 ## 1.37.3
 
-* Fixed issue-244, where Test Coverage Flag was causing an error.
+* Fixed issue-244, where Test Coverage flag was causing an error.
 
 ## 1.37.2
 
