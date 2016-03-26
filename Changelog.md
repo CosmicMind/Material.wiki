@@ -1,5 +1,10 @@
 Material is a growing project and will encounter changes throughout its development. It is recommended that the Changelog be reviewed prior to updating versions.
 
+## 1.37.4 (In Development)
+
+* Added BottomNavigationBar.
+* Removed c-style ```for``` loops.
+
 ## 1.37.3
 
 * Fixed issue-244, where Test Coverage flag was causing an error.
