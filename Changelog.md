@@ -4,6 +4,7 @@ Material is a growing project and will encounter changes throughout its developm
 
 * Added BottomNavigationBar.
 * Removed c-style ```for``` loops.
+* Updated bundle detection for MaterialIcon.
 
 ## 1.37.3
 
