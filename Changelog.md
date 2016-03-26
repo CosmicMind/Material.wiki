@@ -3,6 +3,8 @@ Material is a growing project and will encounter changes throughout its developm
 ## 1.37.4 (In Development)
 
 * Added BottomNavigationBar.
+* Added programmatic BottomNavigationBar example project.
+* Added storyboard BottomNavigationBar example project.
 * Removed c-style ```for``` loops.
 * Updated bundle detection for MaterialIcon.
 
