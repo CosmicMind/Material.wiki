@@ -5,6 +5,8 @@ Material is a growing project and will encounter changes throughout its developm
 * Added BottomNavigationBar.
 * Added programmatic BottomNavigationBar example project.
 * Added storyboard BottomNavigationBar example project.
+* Added BottomNavigationController.
+* Added programmatic BottomNavigationController example.
 * Removed c-style ```for``` loops.
 * Updated bundle detection for MaterialIcon.
 
