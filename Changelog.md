@@ -3,6 +3,7 @@ Material is a growing project and will encounter changes throughout its developm
 ## 1.37.4 (In Development)
 
 * Added BottomNavigationBar.
+* Added default Fade animation to BottomNavigationBar.
 * Added programmatic BottomNavigationBar example project.
 * Added storyboard BottomNavigationBar example project.
 * Added BottomNavigationController.
