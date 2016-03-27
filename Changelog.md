@@ -12,6 +12,7 @@ Material is a growing project and will encounter changes throughout its developm
 * Updated bundle detection for MaterialIcon.
 * References for `mainViewController` are now `rootViewController`.
 * References for `transitionFromMainViewController` are now `transitionFromRootViewController`.
+* The example App project demonstrates how to hide the `statusBar` without the `navigationBar` being animated.
 
 ## 1.37.3
 
