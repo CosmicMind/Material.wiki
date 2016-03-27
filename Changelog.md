@@ -14,6 +14,7 @@ Material is a growing project and will encounter changes throughout its developm
 * References for `transitionFromMainViewController` are now `transitionFromRootViewController`.
 * The example App project demonstrates how to hide the `statusBar` without the `navigationBar` being animated.
 * Fixed warnings for Swift 3. 
+* Added detection for latest iPad and iPhone. 
 
 ## 1.37.3
 
