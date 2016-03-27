@@ -10,6 +10,8 @@ Material is a growing project and will encounter changes throughout its developm
 * Added programmatic BottomNavigationController example.
 * Removed c-style ```for``` loops.
 * Updated bundle detection for MaterialIcon.
+* References for `mainViewController` are now `rootViewController`.
+* References for `transitionFromMainViewController` are now `transitionFromRootViewController`.
 
 ## 1.37.3
 
