@@ -1,6 +1,6 @@
 Material is a growing project and will encounter changes throughout its development. It is recommended that the Changelog be reviewed prior to updating versions.
 
-## 1.37.4 (In Development)
+## 1.38.0 (In Development)
 
 * Added BottomNavigationBar.
 * Added default Fade animation to BottomNavigationBar.
