@@ -1,5 +1,9 @@
 Material is a growing project and will encounter changes throughout its development. It is recommended that the Changelog be reviewed prior to updating versions.
 
+## 1.38.1
+
+* Added missing imports for UIKit in MaterialCollectionView classes.
+
 ## 1.38.0
 
 * Added BottomNavigationBar.
