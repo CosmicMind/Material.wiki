@@ -1,5 +1,9 @@
 Material is a growing project and will encounter changes throughout its development. It is recommended that the Changelog be reviewed prior to updating versions.
 
+## 1.38.2
+
+* Switched BottomNavigationBar to TabBar, as it is more appropriate in the context of iOS. BottomNavigationController will be comprised of a SnackBar and TabBar. 
+
 ## 1.38.1
 
 * Added missing imports for UIKit in MaterialCollectionView classes.
