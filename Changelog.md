@@ -1,6 +1,6 @@
 Material is a growing project and will encounter changes throughout its development. It is recommended that the Changelog be reviewed prior to updating versions.
 
-## 1.38.2
+## 1.38.3
 
 * Added fix for Interface Builder, where MaterialSwitch was causing crashes, (issue-259).
 
