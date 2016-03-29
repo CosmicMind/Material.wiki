@@ -2,7 +2,7 @@ Material is a growing project and will encounter changes throughout its developm
 
 ## 1.38.2 (In Development)
 
-* Switched BottomNavigationBar to TabBar, as it is more appropriate in the context of iOS. BottomNavigationController will be comprised of a SnackBar and TabBar. 
+* Switched BottomNavigationBar to BottomTabBar, as it is more appropriate in the context of iOS. BottomNavigationController will be comprised of a SnackBar and TabBar. 
 * Added fix for Interface Builder, where MaterialSwitch was causing crashes, (issue-259).
 * Fixed issue where MaterialSwitch color was not propagating until engaged, (issue-260).
 
