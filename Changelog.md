@@ -2,6 +2,10 @@ Material is a growing project and will encounter changes throughout its developm
 
 ## 1.38.2
 
+* Added fix for Interface Builder, where MaterialSwitch was causing crashes, (issue-259).
+
+## 1.38.2
+
 * Switched BottomNavigationBar to TabBar, as it is more appropriate in the context of iOS. BottomNavigationController will be comprised of a SnackBar and TabBar. 
 
 ## 1.38.1
