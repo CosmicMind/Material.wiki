@@ -2,9 +2,9 @@ Material is a growing project and will encounter changes throughout its developm
 
 ## 1.38.3 (In Development)
 
+* Updated App example project. 
 * Added MaterialCollectionView example project. 
 * Default colors for MaterialSwitch moved from MaterialColor.lightBlue.* to MaterialColor.blue.*. 
-* Updated App example project. 
 
 ## 1.38.2
 
