@@ -6,6 +6,7 @@ Material is a growing project and will encounter changes throughout its developm
 * Added MaterialCollectionView example project. 
 * Added NavigationController storyboard example project.
 * Default colors for MaterialSwitch moved from MaterialColor.lightBlue.* to MaterialColor.blue.*. 
+* Updated MaterialColor with corrections to the colors from Material Design, (issue-271). 
 
 ## 1.38.2
 
