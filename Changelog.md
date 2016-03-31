@@ -1,5 +1,9 @@
 Material is a growing project and will encounter changes throughout its development. It is recommended that the Changelog be reviewed prior to updating versions.
 
+## 1.38.4
+
+* Added custom icons to MaterialIcon.
+
 ## 1.38.3
 
 * Updated App example project. 
