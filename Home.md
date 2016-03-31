@@ -75,3 +75,17 @@ In this lesson, I’ll be showing you how to get started with using Material in 
 21. Try running this again (Product > Run or ⌘R). Woah! We have a button with animation right out of the box!  Well, that's the power of CosmicMind's Material. If you look at the code we just added, all we did was create a button using Material's FlatButton Class; position it on the screen, set its title, font, color and add it to the view. ![IMG 14](https://github.com/CosmicMind/Education/blob/master/screenshots/14.0-Final_App.png)
 
 22. This is as far as we will go with Lesson 1. Feel free to play around with the framework a bit. We are going to build many more beautiful things in the upcoming lessons, so stay tuned.
+
+## Lesson 2: Playing With Colors
+
+In our previous lesson, we used ```MaterialColor``` to change some background colors. Let's take a closer look at this class and learn how to use it to its full potential.
+
+The one benefit of using ```MaterialColor``` is that we have already curated a library of beautiful colors congruent with the Material Design philosophy. Every color in the library has a base color, along with accents and a range of lighter and darker shades. The only exceptions being ```.white```, ```.black``` and ```.clear```, which do not have any accents. Let's see a practical example of this. Head back to the 'HelloCosmos' app you created in *Lesson 1* and in your ```ViewController``` class file, change the ```view.backgroundColor``` as follows:
+
+```swift
+    view.backgroundColor = MaterialColor.red.lighten2
+```
+
+When you type ```MaterialColor.```, Xcode automatically gives you a list of all available color options. After you select your color and add a ```.```, in this case ```MaterialColor.red.```, it gives you another list of options to select a more specific tone/shade of the color. In this case I have selected the ```lighten2``` shade. Go ahead and build the app (⌘R) to check it out. ![IMG 15](https://github.com/CosmicMind/Education/blob/master/screenshots/15.0-Red_Lighten2.png)
+
+You can change base to an accent, or use a lighter or darker shade. The number after ```.lighten``` or ```.darken``` determines how much lighter or darker you would like the color to be. In other words, ```MaterialColor.red.lighten4``` will be lighter than ```MaterialColor.lighten3``` and so on.
