@@ -1,386 +1,77 @@
-![Material](http://www.cosmicmind.io/MK/Material.png)
+# Guide to CosmicMind's Material
 
-# Welcome to Material
+Material is a UI framework for IOS that is built using the principles of Material Design. As most of you might already know, Material Design is a set of UI/UX design principles introduced by Google. For more information about Material Design’s philosophy, visit the [Material Design](https://www.google.com/design/spec/material-design/introduction.html) website. Here at CosmicMind, we have built a framework that allows iOS developers to use Material Design principles in an easy, user-friendly, and intuitive manner. As we proceed through this guide, you will find that we focus on empowering you with beautiful, organic software. Once you become comfortable with our frameworks, you will be able to build very complex and beautiful apps while writing simple and intuitive code.
 
-Express your creativity with Material, an animation and graphics framework for Google's Material Design and Apple's Flat UI in Swift.
+To get the most out of this course, it would be advisable for you to have a basic understanding of Swift and IOS development on Xcode. If you are completely new to either, I would suggest playing around with the technologies for a few hours before you start the series.
 
-![MaterialApp](http://www.cosmicmind.io/MK/MaterialApp.gif)
+## Lesson 1: Setup
 
-## Features
+In this lesson, I’ll be showing you how to get started with using Material in your Xcode project. I will try my best to articulate all my thoughts and actions in a verbose manner but if you ever feel lost, you can always contact us for help! Let's jump right in...
 
-- [x] Fully Configurable UI Components
-- [x] Grid System For Complex UIs
-- [x] Layout Library To Simplify AutoLayout
-- [x] Base Material Layers & Material Views To Create New UI Components
-- [x] Navigation Controls
-- [x] Material Buttons
-- [x] Material Switch
-- [x] Material Card Views
-- [x] Menu Toolset To Create Animated Menus
-- [x] Camera / Video Extension With Extensive Functionality
-- [x] Animation Extension To Create Intricate Animations
-- [x] Complete Material Color Library
-- [x] Example Projects
-- [x] And More...
+1. Let's create a folder on our desktop called 'Demo'.
 
-## Requirements
+2. Download the latest [Material](https://github.com/CosmicMind/Material/archive/master.zip) framework.
 
-* iOS 8.0+
-* Xcode 7.3+
+3. Extract the 'Material-master' folder in the .zip and move it into the 'Demo' folder we just created.
 
-## Communication
+4. Open up Xcode and create a new workspace (File > New > Workspace) or (⌃⌘N). ![IMG 1](https://github.com/CosmicMind/Education/blob/master/screenshots/1.0-Workspace_Setup.png)
 
-- If you **need help**, use [Stack Overflow](http://stackoverflow.com/questions/tagged/cosmicmind). (Tag 'cosmicmind')
-- If you'd like to **ask a general question**, use [Stack Overflow](http://stackoverflow.com/questions/tagged/cosmicmind).
-- If you **found a bug**, _and can provide steps to reliably reproduce it_, open an issue.
-- If you **have a feature request**, open an issue.
-- If you **want to contribute**, submit a pull request.
+5. Save the workspace in the 'Demo' folder. Let's name it 'CosmicMind'. ![IMG 1.1](https://github.com/CosmicMind/Education/blob/master/screenshots/1.1-Workspace_Naming.png)
 
-## Installation
+6. Inside the 'Material-master' folder that we downloaded and moved to the 'Demo' folder, there will be a file named 'Material.xcodeproj'. Drag and drop this file into the Navigator Area in Xcode. ![IMG 2.1](https://github.com/CosmicMind/Education/blob/master/screenshots/2.1-Dropping_Material_Into_Workspace.png)
 
-> **Embedded frameworks require a minimum deployment target of iOS 8.**
-> - [Download Material](https://github.com/CosmicMind/Material/archive/master.zip)
+7. In the toolbar, change the build device to 'Generic iOS Device'. Building on Generic Device allows us to use the framework in a device agnostic manner in our projects (it allows compatibility with any iOS device). ![IMG 3](https://github.com/CosmicMind/Education/blob/master/screenshots/3.0-Build_Generic.png)
 
-Visit the [Installation](https://github.com/CosmicMind/Material/wiki/Installation) page to learn how to install Material using [CocoaPods](http://cocoapods.org) and [Carthage](https://github.com/Carthage/Carthage).
+8. Clean and Build Material. (Product > Clean followed by Product > Build) or (⇧⌘K followed by ⌘B). ![IMG 4](https://github.com/CosmicMind/Education/blob/master/screenshots/4.0-Build.png)
 
-## Changelog
+9. We are now ready to embed Material into our project. So let's create a new project. (File > New > Project) or (⇧⌘N) ![IMG 5](https://github.com/CosmicMind/Education/blob/master/screenshots/5.0-New_Project.png)
 
-Material is a growing project and will encounter changes throughout its development. It is recommended that the [Changelog](https://github.com/CosmicMind/Material/wiki/Changelog) be reviewed prior to updating versions.
+10. Material can be used with any kind of iOS application but for the purpose of this tutorial, I'll be using a 'Single View Application'. Select the same if you'd like to follow along. ![IMG 6](https://github.com/CosmicMind/Education/blob/master/screenshots/6.0-Single_View_App.png)
 
-## Examples
+10. Set the Project Name to 'HelloCosmos' (or anything you like really). Set the Language to 'Swift' and Devices to 'Universal'. ![IMG 7](https://github.com/CosmicMind/Education/blob/master/screenshots/7.0-Setting_Up_Project.png)
 
-* Visit the Examples directory to see example projects using Material.
-* The [Installation](https://github.com/CosmicMind/Material/wiki/Installation) page has documentation on how to run the example projects.
+11. Save the project to the 'Demo' folder and Add To: 'CosmicMind' workspace. ![IMG 8](https://github.com/CosmicMind/Education/blob/master/screenshots/8.0-Saving_and_Adding_to_Workspace.png)
 
-## Quick Access  
+12. We now have our application and the Material framework in the same workspace. Time to hook it up. Before we do so however, you have to make an important decision as to what version you want to set your project's deployment target to. By default, Xcode will set your deployment target to the most recent version of iOS. Material is compatible with any application that targets iOS 8.0 or higher. For the purpose of this demonstration, click on 'HelloCosmos' in your Navigator Area and then click 'HelloCosmos' under 'Projects' from the left panel in the Editor Area. Set the 'iOS Deployment Target' to 8.0. ![IMG 9](https://github.com/CosmicMind/Education/blob/master/screenshots/9.0-Deployment_Target.png)
 
-#### Colors
+13. Click on 'HelloCosmos' under 'Targets' on the left panel in the editor area and under 'Deployment Info', delete the 'Main' text from the 'Main Interface' field. We will not be using the storyboard feature for this app since we will be generating our views programatically. ![IMG 10](https://github.com/CosmicMind/Education/blob/master/screenshots/10.0-No_Main_Interface.png)
 
-* [MaterialColor](#materialcolor)
+14. In the 'Embedded Binaries' section in the Editor Area, click on the little plus button and add 'Material.framework'. This will embed the framework into our project. It should automatically appear in the 'Linked Frameworks and Libraries' section. (If this does not happen for you, it may be possible that there was a problem with building the framework. Try to build on 'Generic iOS Device' again and repeat the step. ![IMG 11](https://github.com/CosmicMind/Education/blob/master/screenshots/11.0-Embedding_Material.png) ![IMG 11.1](https://github.com/CosmicMind/Education/blob/master/screenshots/11.1-Automatic_Linking.png)
 
-#### Base Layers & Views
+15. As I mentioned earlier, we will not be using Main.storyboard for our views, so go ahead and delete that. In the navigator area, right click on Main.storyboard, hit 'delete' and 'Move to Trash'.
 
-* [MaterialLayer](#materiallayer)
-* [MaterialView](#materialview)
-* [MaterialPulseView](#materialpulseview)
+16. Now that we no longer have Main.storyboard, we need to do some additional setup in the AppDelegate.swift file. Open up the file by clicking on it in the Navigator Area. We are now ready to start writing some code. Just under ```import UIKit```, add: ```import Material```. Simple enough - we are just importing the Material Framework.
 
-#### Text
+17. Under the ```func application(application: UIApplication, didFinishLaunchingWithOptions launchOptions: [NSObject: AnyObject]?)``` function, add the following code before ```return true```:
 
-* [TextField](#textfield)
-* [TextView](#textview)
+    ```swift
+    window = UIWindow(frame: UIScreen.mainScreen().bounds)
+    window!.rootViewController = ViewController()
+    window!.makeKeyAndVisible()
+    ```
 
-#### Buttons
+![IMG 12](https://github.com/CosmicMind/Education/blob/master/screenshots/12.0-App_Delegate.png)
 
-* MaterialButton
-* [FlatButton](#flatbutton)
-* [RaisedButton](#raisedbutton)
-* [FabButton](#fabbutton)
+18. The above code uses the ```window``` variable of type ```UIWindow?``` that AppDelegate.swift file had by default. We assign it an instance of ```UIWindow```, set the ```rootViewController``` to the default ```ViewController``` that we can access through the ViewController.swift file (we can change this to any ViewController in future). Lastly, we set the `window` as our app's view, giving us the ability to generate views programatically.
 
-#### Control
+19. For our final step, we are going to use the Material framework to make changes to the UI. In the ViewController.swift file, add ```import Material``` just under ```import UIKit```. We can now use any of Material's components in our view. Let's start by changing the background color to white using ```MaterialColor```. in the ```viewDidLoad()``` function, under the ```super.viewDidLoad()``` line (and under the following comment), add the following line:
 
-* [MaterialSwitch](#materialswitch)
+    ```swift
+    view.backgroundColor = MaterialColor.white
+    ```
 
-#### Collection Management
+20. If you run the app now (Select 'HelloCosmos' in the toolbar and set deployment device to 'iPhone 6s Plus' followed by Product > Run or ⌘R), you will see that the background color has changed. At this point we know that our app is running with the Material framework and its components. Awesome job! Let's do a little more to amp up the coolness factor. Add the following piece of code right under the line you just added:
 
-* [Menu](#menu)
+    ```swift
+    let button: FlatButton = FlatButton(frame: CGRectMake(107, 107, 200, 65))
+    button.setTitle("Hello Cosmos", forState: .Normal)
+    button.titleLabel!.font = RobotoFont.mediumWithSize(20)
+    button.backgroundColor = MaterialColor.white
+    view.addSubview(button)
+    ```
 
-#### Layout
+![IMG 13](https://github.com/CosmicMind/Education/blob/master/screenshots/13.0-ViewController.png)
 
-* [Grid](#grid)
-* MaterialLayout
+21. Try running this again (Product > Run or ⌘R). Woah! We have a button with animation right out of the box!  Well, that's the power of CosmicMind's Material. If you look at the code we just added, all we did was create a button using Material's FlatButton Class; position it on the screen, set its title, font, color and add it to the view. ![IMG 14](https://github.com/CosmicMind/Education/blob/master/screenshots/14.0-Final_App.png)
 
-#### Collections
-
-* [MaterialTableViewCell](#materialtableviewcell)
-* MaterialCollectionViewCell
-
-#### Cards
-
-* [CardView](#cardview)
-* [ImageCardView](#imagecardview)
-
-#### Navigation Controls
-
-* [MenuView](#menuview)
-* [MenuViewController](#menuviewcontroller)
-* NavigationBar
-* NavigationController
-* [Toolbar](#toolbar)
-* [ToolbarController](#toolbarcontroller)
-* [SearchBar](#searchbar)
-* [SearchBarController](#searchbarcontroller)
-* BottomTabBar
-* BottomNavigationController
-* [SideNavigationController](#sidenavigationcontroller)
-
-#### Photo / Video Camera
-
-* [CaptureView](#captureview)
-
-# Explore
-
-<a name="materialcolor"></a>
-#### MaterialColor
-
-MaterialColor is a complete Material Design color library. It uses base color values that expand to a range of lighter and darker shades, with the addition of accents.
-
-![MaterialMaterialColorPalette](http://www.cosmicmind.io/MK/MaterialMaterialColorPalette.png)
-
-[Learn More About MaterialColor](https://github.com/CosmicMind/Material/wiki/MaterialColor)
-
-<a name="materiallayer"></a>
-#### MaterialLayer
-
-MaterialLayer is a lightweight CAShapeLayer used throughout Material. It is designed to easily take shape, depth, and animations.
-
-![MaterialMaterialLayer](http://www.cosmicmind.io/MK/MaterialMaterialLayer.gif)
-
-[Learn More About MaterialLayer](https://github.com/CosmicMind/Material/wiki/MaterialLayer)
-
-<a name="materialview"></a>
-#### MaterialView
-
-MaterialView is the base UIView class used throughout Material. Like MaterialLayer, it is designed to easily take shape, depth, and animations. The major difference is that MaterialView has all the added features of the UIView class.
-
-![MaterialMaterialView](http://www.cosmicmind.io/MK/MaterialMaterialView.gif)
-
-[Learn More About MaterialView](https://github.com/CosmicMind/Material/wiki/MaterialView)
-
-<a name="materialpulseview"></a>
-#### MaterialPulseView
-
-MaterialPulseView is at the heart of all pulse animations. Any view that subclasses MaterialPulseView instantly inherits the pulse animation with full customizability.
-
-![MaterialMaterialPulseView](http://www.cosmicmind.io/MK/MaterialMaterialPulseView.gif)
-
-[Learn More About MaterialPulseView](https://github.com/CosmicMind/Material/wiki/MaterialPulseView)
-
-<a name="textfield"></a>
-#### TextField
-
-A TextField is an excellent way to improve UX. TextFields offer details
-that describe the usage and input results of text. For example, when a
-user enters an incorrect email, it is possible to display an error message
-under the TextField.
-
-![MaterialTextField](http://www.cosmicmind.io/MK/MaterialTextField.gif)
-
-[Learn More About TextField](https://github.com/CosmicMind/Material/wiki/TextField)
-
-<a name="textview"></a>
-#### TextView
-
-A TextView is an excellent way to improve UX. TextViews offer details that describe the usage of text. In addition, TextViews may easily match any regular expression pattern in a body of text. Below is an example of the default hashtag pattern matching.
-
-![MaterialTextView](http://www.cosmicmind.io/MK/MaterialTextView.gif)
-
-[Learn More About TextView](https://github.com/CosmicMind/Material/wiki/TextView)
-
-<a name="flatbutton"></a>
-#### FlatButton
-
-A FlatButton is simple, clean, and very effective. Below is an example of a FlatButton in action.
-
-![MaterialFlatButton](http://www.cosmicmind.io/MK/MaterialFlatButton.gif)
-
-[Learn More About FlatButton](https://github.com/CosmicMind/Material/wiki/FlatButton)
-
-<a name="raisedbutton"></a>
-#### RaisedButton
-
-A RaisedButton is sure to get attention. Take a look at the following animation example.
-
-![MaterialRaisedButton](http://www.cosmicmind.io/MK/MaterialRaisedButton.gif)
-
-[Learn More About RaisedButton](https://github.com/CosmicMind/Material/wiki/RaisedButton)
-
-<a name="fabbutton"></a>
-#### FabButton
-
-A FabButton is essential to Material Design's overall look. Below showcases its beauty.
-
-![MaterialFabButton](http://www.cosmicmind.io/MK/MaterialFabButton.gif)
-
-[Learn More About FabButton](https://github.com/CosmicMind/Material/wiki/FabButton)
-
-<a name="materialswitch"></a>
-#### MaterialSwitch
-
-MaterialSwitch is a fully customizable UIControl. It has auto centre alignment when using AutoLayout, and makes for a great addition to the UIControl family of components.
-
-![MaterialMaterialSwitch](http://www.cosmicmind.io/MK/MaterialMaterialSwitch.gif)
-
-[Learn More About MaterialSwitch](https://github.com/CosmicMind/Material/wiki/MaterialSwitch)
-
-<a name="menu"></a>
-#### Menu
-
-A Menu manages a group of UIViews that may be animated open in the Up, Down, Left, and Right directions. The animations are fully customizable.
-
-Below is an example using FlatButtons.
-
-![MaterialFlatMenu](http://www.cosmicmind.io/MK/MaterialFlatMenu.gif)
-
-Below is an example using FlatButtons with images.
-
-![MaterialFlashMenu](http://www.cosmicmind.io/MK/MaterialFlashMenu.gif)
-
-[Learn More About Menu](https://github.com/CosmicMind/Material/wiki/Menu)
-
-<a name="grid"></a>
-#### Grid
-
-Grid is an extension of UIView that enables any collection of subviews to be managed in a flexible grid system, independent of other views that would need to be freely moving. Below are examples of using Grid. In the Examples/Programmatic directory, there are examples using this wonderful feature.
-
-Below is an example of a small CardView using Grid.
-
-![MaterialSmallCardView](http://www.cosmicmind.io/MK/MaterialGridSmallCardView.gif)
-
-Below is an example of a medium CardView using Grid.
-
-![MaterialGridMediumCardView](http://www.cosmicmind.io/MK/MaterialGridMediumCardView.gif)
-
-Below is an example of a large CardView using Grid.
-
-![MaterialGridLargeCardView](http://www.cosmicmind.io/MK/MaterialGridLargeCardView.gif)
-
-[Learn More About Grid](https://github.com/CosmicMind/Material/wiki/Grid)
-
-<a name="materialtableviewcell"></a>
-#### MaterialTableViewCell
-
-UITableViewCell is a popular and widely used view in iOS. Now the pulse animation and core Material features have been made available for the UITableViewCell.
-
-![MaterialMaterialTableViewCell](http://www.cosmicmind.io/MK/MaterialMaterialTableViewCell.gif)
-
-[Learn More About MaterialTableViewCell](https://github.com/CosmicMind/Material/wiki/MaterialTableViewCell)
-
-<a name="cardview"></a>
-#### CardView
-
-Right out of the box to a fully customizable configuration, CardView always stands out. Take a look at a few examples in action.
-
-![MaterialCardView](http://www.cosmicmind.io/MK/MaterialCardView.gif)
-
-Easily remove the pulse animation and add a background image for an entirely new feel.
-
-![MaterialCardViewFavorite](http://www.cosmicmind.io/MK/MaterialCardViewFavorite.gif)
-
-Add any UIView as the detail to a CardView. For example, a UITableView.
-
-![MaterialTableCardView](http://www.cosmicmind.io/MK/MaterialTableCardView.gif)
-
-CardViews are so flexible they create entirely new components by removing all but certain elements. For example, bellow is a button bar by only setting the button values of the CardView.
-
-![MaterialCardViewButtonBar](http://www.cosmicmind.io/MK/MaterialCardViewButtonBar.gif)
-
-[Learn More About CardView](https://github.com/CosmicMind/Material/wiki/CardView)
-
-<a name="imagecardview"></a>
-#### ImageCardView
-
-Bold and attractive, ImageCardView is the next step from a CardView. Below are some animations to give you an idea of the possibilities the ImageCardView has to offer.
-
-![MaterialImageCardView](http://www.cosmicmind.io/MK/MaterialImageCardView.gif)
-
-Remove elements, such as details to create a fresh look for your images.
-
-![MaterialImageCardViewBackgroundImage](http://www.cosmicmind.io/MK/MaterialImageCardViewBackgroundImage.gif)
-
-[Learn More About ImageCardView](https://github.com/CosmicMind/Material/wiki/ImageCardView)
-
-#### Navigation Controls
-
-Navigation controls create smooth transitions between UIViewControllers. They may be used individually or stacked. Transitions are customizable and dimensions are flexible with auto management for both Portrait and Landscape modes.
-
-<a name="menu"></a>
-#### MenuView
-
-A MenuView is a UIView wrapper around a Menu control. It allows a stack of UIViews to be coordinated by a single view. This is good for Menus that are within flexible view hierarchies.
-
-Below is an example using FabButtons.
-
-![MaterialFabMenu](http://www.cosmicmind.io/MK/MaterialFabMenu.gif)
-
-<a href="#menuviewcontroller"></a>
-#### MenuViewController
-
-A MenuViewController manages UIViewControllers using a MenuView component.
-
-![MaterialMenuViewController](http://www.cosmicmind.io/MK/MaterialMenuViewController.gif)
-
-<a name="toolbar"></a>
-#### Toolbar
-
-A Toolbar is a fully featured navigation bar that supports orientation changes, background images, title and detail labels, both left and right UIControl sets, and status bar settings.
-
-![MaterialToolbar](http://www.cosmicmind.io/MK/MaterialToolbar.gif)
-
-[Learn More About Toolbar](https://github.com/CosmicMind/Material/wiki/Toolbar)
-
-<a href="#toolbarcontroller"></a>
-#### ToolbarController
-
-A ToolbarController manages UIViewControllers using a NavigationBar component.
-
-![MaterialToolbarController](http://www.cosmicmind.io/MK/MaterialToolbarController.gif)
-
-<a name="searchbar"></a>
-#### SearchBar
-
-A SearchBar is a fully featured search bar that supports orientation changes, background images, title and detail labels, both left and right UIControl sets, and status bar settings.
-
-![MaterialSearchBar](http://www.cosmicmind.io/MK/MaterialSearchBar.gif)
-
-[Learn More About SearchBar](https://github.com/CosmicMind/Material/wiki/SearchBar)
-
-<a href="#searchbarcontroller"></a>
-#### SearchBarController
-
-A SearchBarController manages UIViewControllers using a SearchBar component.
-
-![MaterialSearchBarController](http://www.cosmicmind.io/MK/MaterialSearchBarController.gif)
-
-<a href="#sidenavigationcontroller"></a>
-#### SideNavigationController
-
-A SideNavigationController manages UIViewControllers that are available as hidden drawers on the left and right of the view port.
-
-![MaterialSideNavigationController](http://www.cosmicmind.io/MK/MaterialSideNavigationController.gif)
-
-<a name="captureview"></a>
-#### CaptureView
-
-Add a new dimension of interactivity with CaptureView. CaptureView is a fully functional camera that is completely customizable.
-
-![MaterialCaptureView](http://www.cosmicmind.io/MK/MaterialCaptureView.jpg)
-
-[Learn More About CaptureView](https://github.com/CosmicMind/Material/wiki/CaptureView)
-
-# Upcoming
-
-* TabBar
-* TabBarController
-* Scrolling Techniques
-* Snackbar
-* Advanced Camera / Audio Toolset & Views
-* More Examples
-
-# License
-
-Copyright (C) 2015 - 2016, Daniel Dahan and CosmicMind, Inc. <http://cosmicmind.io>. All rights reserved.
-
-Redistribution and use in source and binary forms, with or without modification, are permitted provided that the following conditions are met:
-
-*   Redistributions of source code must retain the above copyright notice, this     
-    list of conditions and the following disclaimer.
-
-*   Redistributions in binary form must reproduce the above copyright notice,
-    this list of conditions and the following disclaimer in the documentation
-    and/or other materials provided with the distribution.
-
-*   Neither the name of Material nor the names of its
-    contributors may be used to endorse or promote products derived from
-    this software without specific prior written permission.
-
-THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT HOLDER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+22. This is as far as we will go with Lesson 1. Feel free to play around with the framework a bit. We are going to build many more beautiful things in the upcoming lessons, so stay tuned.
