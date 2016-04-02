@@ -1,5 +1,11 @@
 Material is a growing project and will encounter changes throughout its development. It is recommended that the Changelog be reviewed prior to updating versions.
 
+## 1.38.6 (In Development)
+
+* Added TabBar.
+* Updated default `spacing` to `Spacing1` for Toolbar and SearchBar.
+* Updated default `contentInsetPreset` to `Square1` for Toolbar, SearchBar, and NavigationBar.
+
 ## 1.38.5
 
 * Fix for MaterialIcon, [issue-279](https://github.com/CosmicMind/Material/issues/279).
