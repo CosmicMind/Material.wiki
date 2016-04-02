@@ -1,5 +1,10 @@
 Material is a growing project and will encounter changes throughout its development. It is recommended that the Changelog be reviewed prior to updating versions.
 
+## 1.38.5
+
+* Fix for MaterialIcon, [issue-279](https://github.com/CosmicMind/Material/issues/279).
+* Fix for touch consumption, [issue-280](https://github.com/CosmicMind/Material/issues/280).
+
 ## 1.38.4
 
 * Added custom icons to MaterialIcon.
