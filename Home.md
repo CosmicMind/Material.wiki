@@ -48,7 +48,8 @@ In this lesson, I’ll be showing you how to get started with using Material in 
     window = UIWindow(frame: UIScreen.mainScreen().bounds)
     window!.rootViewController = ViewController()
     window!.makeKeyAndVisible()
-    ``` ![IMG 12](http://www.cosmicmind.io/MK/wiki/12.0-App_Delegate.png)
+    ``` 
+![IMG 12](http://www.cosmicmind.io/MK/wiki/12.0-App_Delegate.png)
 
 18. The above code uses the ```window``` variable of type ```UIWindow?``` that AppDelegate.swift file had by default. We assign it an instance of ```UIWindow```, set the ```rootViewController``` to the default ```ViewController``` that we can access through the ViewController.swift file (we can change this to any ViewController in future). Lastly, we set the `window` as our app's view, giving us the ability to generate views programatically.
 
