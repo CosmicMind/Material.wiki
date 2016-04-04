@@ -68,7 +68,6 @@ In this lesson, I’ll be showing you how to get started with using Material in 
     button.backgroundColor = MaterialColor.white
     view.addSubview(button)
     ```
-
 ![IMG 13](http://www.cosmicmind.io/MK/wiki/13.0-ViewController.png)
 
 21. Try running this again (Product > Run or ⌘R). Woah! We have a button with animation right out of the box!  Well, that's the power of CosmicMind's Material. If you look at the code we just added, all we did was create a button using Material's FlatButton Class; position it on the screen, set its title, font, color and add it to the view. ![IMG 14](http://www.cosmicmind.io/MK/wiki/14.0-Final_App.png)
