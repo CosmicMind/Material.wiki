@@ -34,7 +34,7 @@ materialLayer.image = UIImage(named: "CosmicMind")
 
 #### contentsGravityPreset
 
-The ```contentsGravityPreset``` property is an ```enum``` of type [MaterialGravity]().
+The ```contentsGravityPreset``` property is an ```enum``` of type [MaterialGravity](https://github.com/CosmicMind/Material/wiki/MaterialGravity).
 
 ## Borders
 
