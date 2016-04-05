@@ -76,3 +76,10 @@ materialLayer.height = 200
 ## Shape
 
 MaterialLayer supports the ```shape``` property, which is of type [MaterialShape](https://github.com/CosmicMind/Material/wiki/MaterialShape). When the shape property is set, the MaterialLayer's shape is maintained when the ```width``` or ```height``` properties are updated. 
+
+```swift
+materialLayer.shape = .Circle
+materialLayer.width = 400
+```
+
+When you apply the example code above, the ```materialLayer``` shape is still a circle, even though the ```width``` (diameter) has changed. 
