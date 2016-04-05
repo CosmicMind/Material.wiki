@@ -15,13 +15,12 @@ materialLayer.depth = .Depth1
 
 * [MaterialLayer](https://github.com/CosmicMind/Material/tree/master/Examples/Programmatic/MaterialLayer)
 
-## Creating a Layer
+## Creating a MaterialLayer
 
-Create a ```MaterialLayer``` and add it to the view.layer hierarchy: 
+Create a ```MaterialLayer```: 
 
 ```swift
 var materialLayer: MaterialLayer = MaterialLayer(frame: CGRectMake(x, y, width, height))
-view.layer.addSublayer(materialLayer)
 ```
 
 ## Image
