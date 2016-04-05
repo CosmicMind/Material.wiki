@@ -1,26 +1,23 @@
-MaterialLayer is a lightweight CAShapeLayer used throughout Material. It is designed to easily take shape, depth, and animations. Below is an example demonstrating the ease of adding shape and depth to MaterialLayer.
+MaterialLayer is a subclass of [CAShapeLayer](https://developer.apple.com/library/ios/documentation/GraphicsImaging/Reference/CAShapeLayer_class/) with additions that simplify the management of images, shadows, borders, and animations.
 
-![MaterialMaterialLayer](http://www.cosmicmind.io/MK/MaterialMaterialLayer.gif)
+## Creating a Layer
+
+Create a ```MaterialLayer``` and add it to the view.layer hierarchy: 
 
 ```swift
-let diameter: CGFloat = 150
-let point: CGFloat = UIScreen.mainScreen().bounds.width / 2 - diameter / 2
-let materialLayer: MaterialLayer = MaterialLayer(frame: CGRectMake(point, point, diameter, diameter))
-materialLayer.shape = .Circle
-		
-UIImage.contentsOfURL(NSURL(string: "http://www.cosmicmind.io/CM/iTunesArtwork.png")!) { (image: UIImage?, error: NSError?) in
-	if let v: UIImage = image {
-		materialLayer.image = v
-	} else {
-		materialLayer.image = UIImage(named: "iTunesArtWork")
-	}
-}
-		
-// Add materialLayer to UIViewController.
+var materialLayer: MaterialLayer = MaterialLayer(frame: CGRectMake(x, y, width, height))
 view.layer.addSublayer(materialLayer)
+```
 
-// Add a rotate animation.
-MaterialAnimation.delay(3) {
-	materialLayer.animate(MaterialAnimation.rotate(rotation: 3, duration: 3))
-}
+## Borders
+
+MaterialLayer adds a helper method ```borderWidthPreset``` that simplifies the management of border widths throughout your codebase.  
+
+#### .borderWidthPreset
+
+The ```borderWidthPreset ``` property is of type [MaterialBorder](https://github.com/CosmicMind/Material/wiki/MaterialBorder), which is an ```enum``` supported property that sets the value of the ```borderWidth``` property.
+
+```swift
+materialLayer.borderWidthPreset = .None
+materialLayer.borderWidthPreset = .Border3
 ```
