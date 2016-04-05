@@ -37,6 +37,18 @@ materialLayer.borderWidthPreset = .None
 materialLayer.borderWidthPreset = .Border3
 ```
 
+## Position & Dimension
+
+To help manage the position and dimension of a MaterialLayer, the ```x```, ```y```, ```width```, and ```height``` properties were added. They are wrappers around the ```frame.size``` and ```frame.origin``` properties of a layer.
+
+#### x
+
+The ```x``` property wraps the ```frame.origin.x``` property.
+
+```swift
+materialLayer.x = 100
+```
+
 ## Shape
 
 MaterialLayer supports the ```shape``` property, which is of type [MaterialShape](https://github.com/CosmicMind/Material/wiki/MaterialShape). When the shape property is set, the MaterialLayer's shape is maintained when the ```width``` or ```height``` properties are updated. 
