@@ -1,4 +1,4 @@
-An ```enum``` list of values that are used within classes that support the ```borderPreset``` property. 
+An ```enum``` list of values that are used within classes that support the ```borderWidthPreset``` property. 
 
 ```swift
 public enum MaterialBorder {
