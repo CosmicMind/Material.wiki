@@ -36,6 +36,8 @@ materialLayer.image = UIImage(named: "CosmicMind")
 
 The ```contentsGravityPreset``` property is an ```enum``` of type [MaterialGravity](https://github.com/CosmicMind/Material/wiki/MaterialGravity). It determines how content should be aligned within the visualLayer's bounds.
 
+> Default: .ResizeAspectFill
+
 ```swift
 materialLayer.contentsGravityPreset = .TopLeft
 ```
@@ -48,8 +50,9 @@ MaterialLayer adds a helper method ```borderWidthPreset``` that simplifies the m
 
 The ```borderWidthPreset ``` property is of type [MaterialBorder](https://github.com/CosmicMind/Material/wiki/MaterialBorder), which is an ```enum``` supported property that sets the value of the ```borderWidth``` property.
 
+> Default: .None
+
 ```swift
-materialLayer.borderWidthPreset = .None
 materialLayer.borderWidthPreset = .Border3
 ```
 
@@ -93,6 +96,8 @@ materialLayer.height = 200
 
 MaterialLayer supports the ```shape``` property, which is of type [MaterialShape](https://github.com/CosmicMind/Material/wiki/MaterialShape). When the shape property is set, the MaterialLayer's shape is maintained when the ```width``` or ```height``` properties are updated. 
 
+> Default: .None
+
 ```swift
 materialLayer.shape = .Circle
 materialLayer.width = 400
@@ -104,8 +109,9 @@ When you apply the example code above, the ```materialLayer``` shape is still a 
 
 MaterialLayer supports the ```depth``` property, which is of type [MaterialDepth](https://github.com/CosmicMind/Material/wiki/MaterialDepth). When the depth property is set, a shadow is placed along the path that defines the layer. If an image is used, and the the ```alpha``` channel is 0, the shadow takes on the path of the image. By default the shadow path is set using the ```shadowPathAutoSizeEnabled``` property.
 
+> Default: .None
+
 ```swift
-materialLayer.depth = .None
 materialLayer.depth = .Depth3
 ```
 
@@ -113,6 +119,14 @@ materialLayer.depth = .Depth3
 
 The ```shadowPathAutoSizeEnabled``` property tells the MaterialLayer to automatically adjust the shadow path during animations, transitions, or size changes. By default, the property is set to ```true```. Set the property to ```false``` to not automatically set the path, while maintaining the shadow value set by the ```depth``` property.
 
+> Default: true
+
 ## Radius
 
 MaterialLayer supports the ```cornerRadiusPreset``` property, which is of type [MaterialRadius](https://github.com/CosmicMind/Material/wiki/MaterialRadius). The cornerRadiusPreset property is a helper property that sets the ```cornerRadius``` of a layer. Rather than manage ```CGFloat``` values, using the MaterialRadius ```enum``` simplifies the maintenance and readability of code.
+
+> Default: .None
+
+```swift
+materialLayer.cornerRadiusPreset = .Radius5
+```
