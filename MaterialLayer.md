@@ -86,4 +86,13 @@ When you apply the example code above, the ```materialLayer``` shape is still a 
 
 ## Depth
 
-MaterialLayer supports the ```depth``` property, which is of type [MaterialDepth](https://github.com/CosmicMind/Material/wiki/MaterialDepth).
+MaterialLayer supports the ```depth``` property, which is of type [MaterialDepth](https://github.com/CosmicMind/Material/wiki/MaterialDepth). When the depth property is set, a shadow is placed along the path that defines the layer. If an image is used, and the the ```alpha``` channel is 0, the shadow takes on the path of the image. By default the shadow path is set using the ```shadowPathAutoSizeEnabled``` property.
+
+```swift
+materialLayer.depth = .None
+materialLayer.depth = .Depth3
+```
+
+#### shadowPathAutoSizeEnabled
+
+The ```shadowPathAutoSizeEnabled``` property tells the MaterialLayer to automatically adjust the shadow path during animations, transitions, or size changes. By default, the property is set to ```true```. Set the property to ```false``` to not automatically set the path, while maintaining the shadow value set by the ```depth``` property.
