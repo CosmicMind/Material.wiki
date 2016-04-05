@@ -11,6 +11,10 @@ materialLayer.shape = .Circle
 materialLayer.depth = .Depth1
 ```
 
+#### Example Project
+
+* [MaterialLayer](https://github.com/CosmicMind/Material/tree/master/Examples/Programmatic/MaterialLayer)
+
 ## Creating a Layer
 
 Create a ```MaterialLayer``` and add it to the view.layer hierarchy: 
