@@ -24,11 +24,23 @@ var materialLayer: MaterialLayer = MaterialLayer(frame: CGRectMake(x, y, width, 
 view.layer.addSublayer(materialLayer)
 ```
 
+## Image
+
+Material Layer supports the ```image``` property. It is a convenience property that sets the visualLayer's ```contents``` property. This is what allows the image to be clipped while allowing for a shadow to be displayed. 
+
+```swift
+materialLayer.image = UIImage(named: "CosmicMind")
+```
+
+#### contentsGravityPreset
+
+The ```contentsGravityPreset``` property is an ```enum``` of type [MaterialGravity]().
+
 ## Borders
 
 MaterialLayer adds a helper method ```borderWidthPreset``` that simplifies the management of border widths throughout your codebase.  
 
-#### .borderWidthPreset
+#### borderWidthPreset
 
 The ```borderWidthPreset ``` property is of type [MaterialBorder](https://github.com/CosmicMind/Material/wiki/MaterialBorder), which is an ```enum``` supported property that sets the value of the ```borderWidth``` property.
 
