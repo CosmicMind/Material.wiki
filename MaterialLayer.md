@@ -6,7 +6,7 @@ For example, you can clip an image and apply a shadow easily using a MaterialLay
 
 ```swift
 let materialLayer: MaterialLayer = MaterialLayer(frame: CGRectMake(100, 100, 300, 300))
-materialLayer.image = UIImage(named: "CosmicMindLogo")
+materialLayer.image = UIImage(named: "CosmicMind")
 materialLayer.shape = .Circle
 materialLayer.depth = .Depth1
 ```
@@ -32,3 +32,7 @@ The ```borderWidthPreset ``` property is of type [MaterialBorder](https://github
 materialLayer.borderWidthPreset = .None
 materialLayer.borderWidthPreset = .Border3
 ```
+
+## Shape
+
+MaterialLayer supports the ```shape``` property that is of type [MaterialShape](https://github.com/CosmicMind/Material/wiki/MaterialShape)
