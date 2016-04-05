@@ -1,4 +1,4 @@
-MaterialLayer is a subclass of [CAShapeLayer](https://developer.apple.com/library/ios/documentation/GraphicsImaging/Reference/CAShapeLayer_class/) with additions that simplify the management of images, shadows, borders, shape, and animations. It is composed of a base layer, and an additional layer, called the visualLayer. The composition allows for masking the bounds of the layer and shadows to be used without conflict.
+MaterialLayer is a subclass of [CAShapeLayer](https://developer.apple.com/library/ios/documentation/GraphicsImaging/Reference/CAShapeLayer_class/) with additions that simplify the management of images, shadows, borders, shape, and animations. It is composed of a base layer, and an additional layer, called the visualLayer. The composition allows for masking the bounds of the layer while supporting shadows without conflict.
 
 For example, you can clip an image and apply a shadow easily using a MaterialLayer. 
 
