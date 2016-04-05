@@ -17,7 +17,7 @@ materialLayer.depth = .Depth1
 
 ## Creating a MaterialLayer
 
-Create a ```MaterialLayer```: 
+Create a ```MaterialLayer```.
 
 ```swift
 var materialLayer: MaterialLayer = MaterialLayer(frame: CGRectMake(x, y, width, height))
