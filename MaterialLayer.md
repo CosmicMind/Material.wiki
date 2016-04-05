@@ -1,4 +1,4 @@
-MaterialLayer is a subclass of [CAShapeLayer](https://developer.apple.com/library/ios/documentation/GraphicsImaging/Reference/CAShapeLayer_class/) with additions that simplify the management of images, shadows, borders, shape, and animations. It is composed of a base layer, and an additional layer, called the visualLayer. The composition allows for masking the bounds of the layer while supporting shadows without conflict.
+MaterialLayer is a subclass of [CAShapeLayer](https://developer.apple.com/library/ios/documentation/GraphicsImaging/Reference/CAShapeLayer_class/) with additions that simplify the management of images, shadows, borders, shape, radius, and animations. It is composed of a base layer, and an additional layer, called the visualLayer. The composition allows for masking the bounds of the layer while supporting shadows without conflict.
 
 For example, you can clip an image and apply a shadow easily using a MaterialLayer. 
 
@@ -112,3 +112,7 @@ materialLayer.depth = .Depth3
 #### shadowPathAutoSizeEnabled
 
 The ```shadowPathAutoSizeEnabled``` property tells the MaterialLayer to automatically adjust the shadow path during animations, transitions, or size changes. By default, the property is set to ```true```. Set the property to ```false``` to not automatically set the path, while maintaining the shadow value set by the ```depth``` property.
+
+## Radius
+
+MaterialLayer supports the ```cornerRadiusPreset``` property, which is of type [MaterialRadius](https://github.com/CosmicMind/Material/wiki/MaterialRadius). The cornerRadiusPreset property is a helper property that sets the ```cornerRadius``` of a layer. Rather than manage ```CGFloat``` values, using the MaterialRadius ```enum``` simplifies the maintenance and readability of code.
