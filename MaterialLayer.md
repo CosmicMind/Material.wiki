@@ -35,4 +35,4 @@ materialLayer.borderWidthPreset = .Border3
 
 ## Shape
 
-MaterialLayer supports the ```shape``` property that is of type [MaterialShape](https://github.com/CosmicMind/Material/wiki/MaterialShape)
+MaterialLayer supports the ```shape``` property, which is of type [MaterialShape](https://github.com/CosmicMind/Material/wiki/MaterialShape). When the shape property is set, it maintains the shape aspect while the width or height of the MaterialLayer instance may change. 
