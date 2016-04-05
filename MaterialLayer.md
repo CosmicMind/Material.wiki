@@ -46,7 +46,31 @@ To help manage the position and dimension of a MaterialLayer, the ```x```, ```y`
 The ```x``` property wraps the ```frame.origin.x``` property.
 
 ```swift
-materialLayer.x = 100
+materialLayer.x = 50
+```
+
+#### y
+
+The ```y``` property wraps the ```frame.origin.y``` property.
+
+```swift
+materialLayer.y = 50
+```
+
+#### width
+
+The ```width``` property wraps the ```frame.size.width``` property.
+
+```swift
+materialLayer.width = 200
+```
+
+#### height
+
+The ```height``` property wraps the ```frame.size.height``` property.
+
+```swift
+materialLayer.height = 200
 ```
 
 ## Shape
