@@ -83,3 +83,7 @@ materialLayer.width = 400
 ```
 
 When you apply the example code above, the ```materialLayer``` shape is still a circle, even though the ```width``` (diameter) has changed. 
+
+## Depth
+
+MaterialLayer supports the ```depth``` property, which is of type [MaterialDepth](https://github.com/CosmicMind/Material/wiki/MaterialDepth).
