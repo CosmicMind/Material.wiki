@@ -5,6 +5,7 @@ Material is a growing project and will encounter changes throughout its developm
 * Added TabBar.
 * Updated default `spacing` to `Spacing1` for Toolbar and SearchBar.
 * Updated default `contentInsetPreset` to `Square1` for Toolbar, SearchBar, and NavigationBar.
+* Updated ```MaterialGravityToString``` to ```MaterialGravityToValue```.
 
 ## 1.38.5
 
