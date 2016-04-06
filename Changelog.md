@@ -8,10 +8,10 @@ Material is a growing project and will encounter changes throughout its developm
 * Updated ```MaterialGravityToString``` to ```MaterialGravityToValue```.
 * TextField's ```clearButton``` no longer needs to be setup.
 * TextField's ```titleLabel``` no longer needs to be setup.
-* TextField, added ```clearButtonAutoHandleEnabled```, when set to ```false```, the handler fro clearing text is removed, (issue-229). 
+* TextField, added ```clearButtonAutoHandleEnabled```, when set to ```false```, the handler fro clearing text is removed (issue-229). 
 * Added OSX build target.
 * Added MaterialColor to OSX.
-* Added Google icons as default for ```MaterialIcon``` and additional CosmicMind icons with ```cm``` namespace, (issue-285).
+* Added Google icons as default for ```MaterialIcon``` and additional CosmicMind icons with ```cm``` namespace (issue-285).
 
 ## 1.38.5
 
@@ -28,13 +28,13 @@ Material is a growing project and will encounter changes throughout its developm
 * Added MaterialCollectionView example project. 
 * Added NavigationController storyboard example project.
 * Default colors for MaterialSwitch moved from MaterialColor.lightBlue.* to MaterialColor.blue.*. 
-* Updated MaterialColor with corrections to the colors from Material Design, (issue-271). 
+* Updated MaterialColor with corrections to the colors from Material Design (issue-271). 
 
 ## 1.38.2
 
 * Switched BottomNavigationBar to BottomTabBar, as it is more appropriate in the context of iOS. BottomNavigationController will be comprised of a SnackBar (coming soon), and BottomTabBar. 
-* Added fix for Interface Builder, where MaterialSwitch was causing crashes, (issue-259).
-* Fixed issue where MaterialSwitch color was not propagating until engaged, (issue-260).
+* Added fix for Interface Builder, where MaterialSwitch was causing crashes (issue-259).
+* Fixed issue where MaterialSwitch color was not propagating until engaged (issue-260).
 
 ## 1.38.1
 
@@ -70,15 +70,15 @@ Material is a growing project and will encounter changes throughout its developm
 
 ## 1.37.0
 
-* Added `pulseFocus` Boolean flag that keeps the pulse displayed as the button is highlighted, (issue-217).
+* Added `pulseFocus` Boolean flag that keeps the pulse displayed as the button is highlighted (issue-217).
 * Switched `pulseColorOpacity` to `pulseOpacity`.
-* Added @IBInspectable where appropriate, (issue-151).
-* Added @IBDesignable where appropriate, (issue-151).
-* Fixed an issue where the tests were being broken, (issue-224).
+* Added @IBInspectable where appropriate (issue-151).
+* Added @IBDesignable where appropriate (issue-151).
+* Fixed an issue where the tests were being broken (issue-224).
 * `NavigationBarView` is now called `Toolbar`.
 * `SearchBarView` is now called `SearchBar`.
 * `SideNavigationViewController` is now `SideNavigationController`.
-* Added public `leftThreshold` and `rightThreshold` to `SideNavigationController`, (issue-220).
+* Added public `leftThreshold` and `rightThreshold` to `SideNavigationController` (issue-220).
 
 ## 1.36.0
 
