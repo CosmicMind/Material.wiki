@@ -14,6 +14,7 @@ Material is a growing project and will encounter changes throughout its developm
 * TextField's ```bottomBorderLayerDistance``` is now ```lineLayerDistance```.
 * TextField now supports the ```lineLayerActiveColor```, which is set when the TextField is focused.
 * TextField now supports the ```lineLayerDetailActiveColor```, which is set when the TextField detailLabel is displayed.
+* Fixed issue-203, where TextField's ```lineLayer``` property was not the proper thickness when active.
 * Fixed regression, where the TextField's ```bottomLayer``` color was not showing (issue-276).
 * Removed shape code that was not needed in TextField and TextView.
 * Updated example projects using SearchBar, and simplified the configuration for the SearchBar.
