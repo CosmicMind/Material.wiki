@@ -10,6 +10,7 @@ Material is a growing project and will encounter changes throughout its developm
 * TextField's ```titleLabel``` no longer needs to be setup.
 * TextField and SearchBar - added ```clearButtonAutoHandleEnabled``` flag that when set to ```false```, the handler for clearing text is removed (issue-229). 
 * Removed shape code that was not needed in TextField and TextView.
+* Updated example projects using SearchBar, and simplified the configuration for the SearchBar.
 * Added OSX build target.
 * Added MaterialColor to OSX.
 * Added Google icons as default for ```MaterialIcon``` and additional CosmicMind icons with ```cm``` namespace (issue-285).
