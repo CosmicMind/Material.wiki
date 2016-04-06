@@ -7,7 +7,7 @@ Material is a growing project and will encounter changes throughout its developm
 * Updated default `contentInsetPreset` to `Square1` for Toolbar, SearchBar, and NavigationBar.
 * Updated ```MaterialGravityToString``` to ```MaterialGravityToValue```.
 * TextField's ```clearButton``` no longer needs to be setup.
-* TextField's ```titleLabel``` no longer needs to be setup.
+* TextField's ```titleLabel``` no longer needs to be setup (issue-241).
 * TextField and SearchBar - added ```clearButtonAutoHandleEnabled``` flag that when set to ```false```, the handler for clearing text is removed (issue-229). 
 * TextField's ```titleLabelAnimationDistance``` is now 4 by default.
 * TextField's ```titleLabel``` now floats when focused (issue-203).
