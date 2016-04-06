@@ -8,7 +8,7 @@ Material is a growing project and will encounter changes throughout its developm
 * Updated ```MaterialGravityToString``` to ```MaterialGravityToValue```.
 * TextField's ```clearButton``` no longer needs to be setup.
 * TextField's ```titleLabel``` no longer needs to be setup.
-* TextField, added ```clearButtonAutoHandleEnabled```, when set to ```false```, the handler fro clearing text is removed (issue-229). 
+* TextField and SearchBar - added ```clearButtonAutoHandleEnabled``` flag that when set to ```false```, the handler for clearing text is removed (issue-229). 
 * Removed shape code that was not needed in TextField and TextView.
 * Added OSX build target.
 * Added MaterialColor to OSX.
