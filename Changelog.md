@@ -7,6 +7,7 @@ Material is a growing project and will encounter changes throughout its developm
 * Updated default `contentInsetPreset` to `Square1` for Toolbar, SearchBar, and NavigationBar.
 * Updated ```MaterialGravityToString``` to ```MaterialGravityToValue```.
 * TextField's ```clearButton``` no longer needs to be setup.
+* TextField's ```titleLabel``` no longer needs to be setup.
 * Added OSX build target.
 * Added MaterialColor to OSX.
 
