@@ -8,6 +8,7 @@ Material is a growing project and will encounter changes throughout its developm
 * Updated ```MaterialGravityToString``` to ```MaterialGravityToValue```.
 * TextField's ```clearButton``` no longer needs to be setup.
 * TextField's ```titleLabel``` no longer needs to be setup.
+* TextField, added ```clearButtonAutoHandleEnabled```, when set to ```false```, the handler fro clearing text is removed. 
 * Added OSX build target.
 * Added MaterialColor to OSX.
 * Added Google icons as default for ```MaterialIcon``` and additional CosmicMind icons with ```cm``` namespace, (issue-285).
