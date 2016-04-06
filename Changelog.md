@@ -1,5 +1,10 @@
 Material is a growing project and will encounter changes throughout its development. It is recommended that the Changelog be reviewed prior to updating versions.
 
+## 1.39.5 (In Development)
+
+* Added MaterialIcon example project. 
+* Added additional Google and CosmicMind icons.
+
 ## 1.39.4
 
 * Updated the TextField animations.
