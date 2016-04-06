@@ -10,6 +10,7 @@ Material is a growing project and will encounter changes throughout its developm
 * TextField's ```titleLabel``` no longer needs to be setup.
 * Added OSX build target.
 * Added MaterialColor to OSX.
+* Added Google icons as default for ```MaterialIcon``` and additional CosmicMind icons with ```cm``` namespace, (issue-285).
 
 ## 1.38.5
 
