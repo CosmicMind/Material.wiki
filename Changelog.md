@@ -1,5 +1,9 @@
 Material is a growing project and will encounter changes throughout its development. It is recommended that the Changelog be reviewed prior to updating versions.
 
+## 1.39.3
+
+* Fixed bundle identifier issue with CocoaPods and MaterialIcon.
+
 ## 1.39.2
 
 * Updated Material bundle identifier.
