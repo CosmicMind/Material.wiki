@@ -11,12 +11,9 @@ Material is a growing project and will encounter changes throughout its developm
 * TextField and SearchBar - added ```clearButtonAutoHandleEnabled``` flag that when set to ```false```, the handler for clearing text is removed (issue-229). 
 * TextField's ```titleLabelAnimationDistance``` is now 4 by default.
 * TextField's ```titleLabel``` now floats when focused (issue-203).
-* TextField's ```bottomBorderLayerDistance``` is now ```lineDistance```.
-* TextField's ```titleLabelColor``` is now ```titleColor```.
-* TextField's ```titleLabelActiveColor``` is now ```titleActiveColor```.
-* TextField's ```titleLabelAnimationDistance``` is now ```titleAnimationDistance```.
-* TextField's ```detailLabelActiveColor``` is now ```detailActiveColor```.
-* TextField's ```detailLabelAnimationDistance``` is now ```detailAnimationDistance```. 
+* TextField's ```bottomBorderLayerDistance``` is now ```lineLayerDistance```.
+* TextField now supports the ```lineLayerActiveColor```, which is set when the TextField is focused.
+* TextField now supports the ```lineLayerDetailActiveColor```, which is set when the TextField detailLabel is displayed.
 * Fixed regression, where the TextField's ```bottomLayer``` color was not showing (issue-276).
 * Removed shape code that was not needed in TextField and TextView.
 * Updated example projects using SearchBar, and simplified the configuration for the SearchBar.
