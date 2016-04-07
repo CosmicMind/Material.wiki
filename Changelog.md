@@ -4,6 +4,7 @@ Material is a growing project and will encounter changes throughout its developm
 
 * Added MaterialIcon example project. 
 * Added additional Google and CosmicMind icons.
+* Added MaterialFontLoader to aid in loading packaged fonts with Material.
 * Updated App project to properly handle SideNavigationController ```openLeftView``` if used.
 
 ## 1.39.4
