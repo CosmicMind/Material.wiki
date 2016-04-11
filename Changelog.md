@@ -5,6 +5,8 @@ Material is a growing project and will encounter changes throughout its developm
 * Updated TextField's default colors to the correct Material Design colors (pr-290).
 * Added UIImage blur effect (pr-291).
 * Added UIImage blur example project, FilterBlur.
+* Added `SideNavigationController.statusBarUpdateAnimation` property to set the animation type when hiding the statusBar.
+* Added `SideNavigationController.statusBarStyle` property to set the statusBar style.
 
 ## 1.39.5
 
