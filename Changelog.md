@@ -3,6 +3,8 @@ Material is a growing project and will encounter changes throughout its developm
 ## 1.39.6 (In Development)
 
 * Updated TextField's default colors to the correct Material Design colors (pr-290).
+* Added UIImage blur effect (pr-291).
+* Added UIImage blur example project, ImageBlur.
 
 ## 1.39.5
 
