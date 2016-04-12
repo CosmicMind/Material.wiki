@@ -1,5 +1,9 @@
 Material is a growing project and will encounter changes throughout its development. It is recommended that the Changelog be reviewed prior to updating versions.
 
+## 1.39.7
+
+* Fixed issue where TextField delegate method `textFieldShouldClear` was not being respected (issue-296).
+
 ## 1.39.6
 
 * Updated TextField's default colors to the correct Material Design colors (pr-290).
