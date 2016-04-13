@@ -4,6 +4,7 @@ Material is a growing project and will encounter changes throughout its developm
 
 * Fixed issue where TextField animation references `unowned self` and should be `weak self` (issue-301) (pr-302).
 * Added `lineLayerThickness` and `lineLayerActiveThickness` to TextField in order to adjust lineLayer during different states (issue-307).
+* Updated `shadowPathAutoSizeEnabled` to default to false for all views except MaterialCollectionView.
 
 ## 1.39.7
 
