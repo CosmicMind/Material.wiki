@@ -1,5 +1,9 @@
 Material is a growing project and will encounter changes throughout its development. It is recommended that the Changelog be reviewed prior to updating versions.
 
+## 1.39.9
+
+* Added storyboard CardView example with two CardViews (issue-304).
+
 ## 1.39.8
 
 * Fixed issue where TextField animation references `unowned self` and should be `weak self` (issue-301) (pr-302).
