@@ -1,5 +1,9 @@
 Material is a growing project and will encounter changes throughout its development. It is recommended that the Changelog be reviewed prior to updating versions.
 
+## 1.39.10
+
+* README Update.
+
 ## 1.39.9
 
 * Added storyboard CardView example with two CardViews (issue-304).
