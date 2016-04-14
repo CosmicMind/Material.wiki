@@ -3,6 +3,7 @@ Material is a growing project and will encounter changes throughout its developm
 ## 1.39.11
 
 * Added a link to download our sticker sheet.
+* Updated App project with correct naming in AppDelegate file.
 
 ## 1.39.10
 
