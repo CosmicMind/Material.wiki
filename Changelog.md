@@ -1,5 +1,9 @@
 Material is a growing project and will encounter changes throughout its development. It is recommended that the Changelog be reviewed prior to updating versions.
 
+## 1.39.12
+
+* Updated Example/Programmatic/SideNavigationController project to demonstrate how to transition the rootViewController (issue-309).
+
 ## 1.39.11
 
 * Added a link to download our sticker sheet.
