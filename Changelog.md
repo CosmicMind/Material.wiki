@@ -1,5 +1,9 @@
 Material is a growing project and will encounter changes throughout its development. It is recommended that the Changelog be reviewed prior to updating versions.
 
+## 1.39.13 (In Development)
+
+* Fixed issue where TextField `placeholder` could be updated while a text value exists (issue-316).
+
 ## 1.39.12
 
 * Updated Example/Programmatic/SideNavigationController project to demonstrate how to transition the rootViewController (issue-309).
