@@ -3,6 +3,7 @@ Material is a growing project and will encounter changes throughout its developm
 ## 1.40.0 (In Development)
 
 * Added UIImage extension `tintWithColor`, which allows an image to be tinted with a passed in color.
+* Added `pulseCenter` property, which forces the pulse animation to animate from the center of the view (pr-325).
 
 ## 1.39.13
 
