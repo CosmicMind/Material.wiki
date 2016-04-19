@@ -1,6 +1,10 @@
 Material is a growing project and will encounter changes throughout its development. It is recommended that the Changelog be reviewed prior to updating versions.
 
-## 1.39.13 (In Development)
+## 1.40.0 (In Development)
+
+* Added UIImage extension `tintWithColor`, which allows an image to be tinted with a passed in color.
+
+## 1.39.13
 
 * Fixed issue where TextField `placeholder` could be updated while a text value exists (issue-316).
 
