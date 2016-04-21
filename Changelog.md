@@ -4,6 +4,7 @@ Material is a growing project and will encounter changes throughout its developm
 
 * Fixed issue where TextField doesn't hide the titleLabel when programmatically cleared (issue-330) (pr-331).
 * TextField no longer needs to setup `detailLabel` property.
+* TextField `detailLabel` now supports @IBInspectable. 
 
 ## 1.39.14
 
