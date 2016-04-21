@@ -2,6 +2,7 @@ Material is a growing project and will encounter changes throughout its developm
 
 ## 1.39.16
 
+* Fixed issue where TextField `resignFirstResponder` was not hiding the `titleLabel` (issue-332).  
 * TextField no longer needs to setup `detailLabel` property.
 * TextField `detailLabel` now supports @IBInspectable. 
 
