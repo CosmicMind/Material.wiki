@@ -1,4 +1,4 @@
-# Guide to CosmicMind's Material
+# Material
 
 Material is a UI framework for IOS that is built using the principles of Material Design. As most of you might already know, Material Design is a set of UI/UX design principles introduced by Google. For more information about Material Design’s philosophy, visit the [Material Design](https://www.google.com/design/spec/material-design/introduction.html) website. Here at CosmicMind, we have built a framework that allows iOS developers to use Material Design principles in an easy, user-friendly, and intuitive manner. As we proceed through this guide, you will find that we focus on empowering you with beautiful, organic software. Once you become comfortable with our frameworks, you will be able to build very complex and beautiful apps while writing simple and intuitive code.
 
