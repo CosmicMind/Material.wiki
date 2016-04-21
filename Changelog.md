@@ -1,5 +1,9 @@
 Material is a growing project and will encounter changes throughout its development. It is recommended that the Changelog be reviewed prior to updating versions.
 
+## 1.39.15 (In Development)
+
+* Fixed issue where TextField doesn't hide the titleLabel when programmatically cleared (issue-330) (pr-331).
+
 ## 1.39.14
 
 * Added UIImage extension `tintWithColor`, which allows an image to be tinted with a passed in color.
