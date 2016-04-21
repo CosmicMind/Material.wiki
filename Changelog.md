@@ -2,6 +2,7 @@ Material is a growing project and will encounter changes throughout its developm
 
 ## 1.39.15 (In Development)
 
+* Updated SideNavigationController `leftThreshold` and `rightThreshold` default value to 24.
 * Fixed issue where TextField doesn't hide the titleLabel when programmatically cleared (issue-330) (pr-331).
 
 ## 1.39.14
