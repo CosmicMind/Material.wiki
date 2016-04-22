@@ -1,5 +1,10 @@
 Material is a growing project and will encounter changes throughout its development. It is recommended that the Changelog be reviewed prior to updating versions.
 
+## 1.39.17
+
+* Updated MaterialDepth to more accurately express Material Design's shadows (issue-323).
+* Fixed an issue where MaterialButtons could not update `textColor` (issue-333).
+
 ## 1.39.16
 
 * Fixed issue where TextField `resignFirstResponder` was not hiding the `titleLabel` (issue-332).  
