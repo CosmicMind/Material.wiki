@@ -5,6 +5,7 @@ Material is a growing project and will encounter changes throughout its developm
 * Added Google visibility icon to MaterialIcon.
 * Added Google check icon to MaterialIcon.
 * Reworked TextField with [documentation](http://www.cosmicmind.io/material/textfield).
+* Added visibility button and clear button auto enabling without conflicting with iOS clearButton for TextField.
 
 ## 1.39.17
 
