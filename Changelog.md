@@ -1,5 +1,11 @@
 Material is a growing project and will encounter changes throughout its development. It is recommended that the Changelog be reviewed prior to updating versions.
 
+## 1.40.0 (Development)
+
+* Added Google visibility icon to MaterialIcon.
+* Added Google check icon to MaterialIcon.
+* Reworked TextField with [documentation](http://www.cosmicmind.io/material/textfield).
+
 ## 1.39.17
 
 * Updated MaterialDepth to more accurately express Material Design's shadows (issue-323).
