@@ -7,6 +7,7 @@ Material is a growing project and will encounter changes throughout its developm
 * Reworked TextField with [documentation](http://www.cosmicmind.io/material/textfield).
 * Added visibility button and clear button auto enabling without conflicting with iOS clearButton for TextField.
 * Reworked pulse animations.
+* Added `PulseAnimation` enum type to select the type of pulse animation.
 
 ## 1.39.17
 
