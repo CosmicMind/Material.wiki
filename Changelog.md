@@ -8,6 +8,7 @@ Material is a growing project and will encounter changes throughout its developm
 * Added visibility button and clear button auto enabling without conflicting with iOS clearButton for TextField.
 * Reworked pulse animations.
 * Added `PulseAnimation` enum type to select the type of pulse animation.
+* Added `IconButton` to simplify the usage of using icons and buttons.
 
 ## 1.39.17
 
