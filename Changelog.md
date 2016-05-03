@@ -5,10 +5,12 @@ Material is a growing project and will encounter changes throughout its developm
 * Added Google visibility icon to MaterialIcon.
 * Added Google check icon to MaterialIcon.
 * Reworked TextField with [documentation](http://www.cosmicmind.io/material/textfield).
+* Added ErrorTextField.
 * Added visibility button and clear button auto enabling without conflicting with iOS clearButton for TextField.
 * Reworked pulse animations.
 * Added `PulseAnimation` enum type to select the type of pulse animation.
 * Added `IconButton` to simplify the usage of using icons and buttons.
+* Fixed issue where panning gestures were conflicting with the SideNavigationController rootViewController (1ssue-322, issue-320).
 
 ## 1.39.17
 
