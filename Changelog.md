@@ -17,6 +17,8 @@ sideNavigationController.enabledRightTapGesture = true
 sideNavigationController.enabledRightPanGesture = true
 ```
 
+* Updated the SideNavigationController `leftThreshold` and `rightThreshold` to 64 as a default.
+
 ## 1.40.0
 
 * Added Google visibility icon to MaterialIcon.
