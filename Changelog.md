@@ -1,6 +1,11 @@
 Material is a growing project and will encounter changes throughout its development. It is recommended that the Changelog be reviewed prior to updating versions.
 
-## 1.40.0 (Development)
+## 1.40.1
+
+* Fixed issue where initializing a Toolbar in a method was causing an ambiguous initializer error (issue-363).
+* Added Boolean properties to SideNavigationController to enable and disable gestures (issue-365).
+
+## 1.40.0
 
 * Added Google visibility icon to MaterialIcon.
 * Added Google check icon to MaterialIcon.
