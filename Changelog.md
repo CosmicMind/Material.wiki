@@ -5,6 +5,18 @@ Material is a growing project and will encounter changes throughout its developm
 * Fixed issue where initializing a Toolbar in a method was causing an ambiguous initializer error (issue-363).
 * Added Boolean properties to SideNavigationController to enable and disable gestures (issue-365).
 
+```swift
+sideNavigationController.enabled = true
+
+sideNavigationController.enabledLeftView = true
+sideNavigationController.enabledLeftTapGesture = true
+sideNavigationController.enabledLeftPanGesture = true
+		
+sideNavigationController.enabledRightView = true
+sideNavigationController.enabledRightTapGesture = true
+sideNavigationController.enabledRightPanGesture = true
+```
+
 ## 1.40.0
 
 * Added Google visibility icon to MaterialIcon.
