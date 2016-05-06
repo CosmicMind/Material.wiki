@@ -18,6 +18,7 @@ sideNavigationController.enabledRightPanGesture = true
 ```
 
 * Updated the SideNavigationController `leftThreshold` and `rightThreshold` to 64 as a default.
+* Updated MaterialIcon images to work better with CocoaPods (issue-362).
 
 ## 1.40.0
 
