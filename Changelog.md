@@ -1,5 +1,10 @@
 Material is a growing project and will encounter changes throughout its development. It is recommended that the Changelog be reviewed prior to updating versions.
 
+## 1.41.0 (In Development)
+
+* All references to `detailView` are now `contentView`.
+* Updated NavigationBar interface.
+
 ## 1.40.1
 
 * Fixed issue where initializing a Toolbar in a method was causing an ambiguous initializer error (issue-363).
