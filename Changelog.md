@@ -1,11 +1,12 @@
 Material is a growing project and will encounter changes throughout its development. It is recommended that the Changelog be reviewed prior to updating versions.
 
-## 1.41.0 (In Development)
+## 1.41.0
 
 * All references to `detailView` are now `contentView`.
 * Updated NavigationBar interface.
-* When using MaterialLayout, the UIView `translatesAutoresizingMaskIntoConstraints` property is set to false automatically. 
 * Reworked NavigationBar.
+* Reworked Toolbar measurements.
+* Reworked SearchBar measurements.
 
 ## 1.40.1
 
