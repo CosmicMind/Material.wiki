@@ -6,6 +6,8 @@ Material is a growing project and will encounter changes throughout its developm
 * Added EditorViewController and NoteViewController.
 * Fixed issue where Toolbar was not respective the frame size set (issue-382).
 * Fixed issue where Toolbar was not drawing the titleLabel and detailLabel text without left/right controls (issue-381).
+* `StatusBarView` is now `BarView`.
+* `StatusBarViewController` is now `BarViewController`.
 
 ## 1.41.1
 
