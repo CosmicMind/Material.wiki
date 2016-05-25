@@ -1,9 +1,15 @@
 Material is a growing project and will encounter changes throughout its development. It is recommended that the Changelog be reviewed prior to updating versions.
 
+## 1.41.3 (Development)
+
+* Fixed issue where MaterialSwitch was referencing self and creating a bad access (issue-399).
+* Moved `MenuViewController` to `MenuController`.
+* Updated MenuController.itemViewSize to `MenuController.itemSize`.
+* Updated MenuController.baseViewSize to `MenuController.baseSize`.
+* Updated all references to `unowned self` to `weak self`.
+
 ## 1.41.2
 
-* Update TextView to match Material Design spec.
-* Added EditorViewController and NoteViewController.
 * Fixed issue where Toolbar was not respective the frame size set (issue-382).
 * Fixed issue where Toolbar was not drawing the titleLabel and detailLabel text without left/right controls (issue-381).
 * `StatusBarView` is now `BarView`.
