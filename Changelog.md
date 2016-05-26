@@ -1,6 +1,6 @@
 Material is a growing project and will encounter changes throughout its development. It is recommended that the Changelog be reviewed prior to updating versions.
 
-## 1.41.3 (Development)
+## 1.41.3
 
 * Fixed issue where `MaterialSwitch` was referencing self and creating a bad access (issue-399).
 * Fixed issue where `TextField.secureTextEntry` would break the font being displayed (issue-400). 
