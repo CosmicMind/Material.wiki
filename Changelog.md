@@ -9,6 +9,7 @@ Material is a growing project and will encounter changes throughout its developm
 * Updated all references to `unowned self` to `weak self`.
 * Added convenience properties `title` and `detail` to the `Toolbar`, which reload the view when changed.
 * Added convenience properties `title` and `detail` to UINavigationItem to easily handle text changes.
+* added to `TextField` the `placeholderVerticalOffset` and `detailVerticalOffset` to determine the alignment during animations and loading of the `placeholderLabel` and `detailLabel`.
 
 ## 1.41.2
 
