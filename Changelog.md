@@ -7,6 +7,8 @@ Material is a growing project and will encounter changes throughout its developm
 * Updated `MenuController.itemViewSize` to `MenuController.itemSize`.
 * Updated `MenuController.baseViewSize` to `MenuController.baseSize`.
 * Updated all references to `unowned self` to `weak self`.
+* Added convenience properties `title` and `detail` to the `Toolbar`, which reload the view when changed.
+* Added convenience properties `title` and `detail` to UINavigationItem to easily handle text changes.
 
 ## 1.41.2
 
