@@ -3,6 +3,7 @@ Material is a growing project and will encounter changes throughout its developm
 ## 1.41.3 (Development)
 
 * Fixed issue where `MaterialSwitch` was referencing self and creating a bad access (issue-399).
+* Fixed issue where `TextField.secureTextEntry` would break the font being displayed (issue-400). 
 * Moved `MenuViewController` to `MenuController`.
 * Updated `MenuController.itemViewSize` to `MenuController.itemSize`.
 * Updated `MenuController.baseViewSize` to `MenuController.baseSize`.
