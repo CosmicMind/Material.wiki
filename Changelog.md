@@ -4,8 +4,8 @@ Material is a growing project and will encounter changes throughout its developm
 
 * Fixed issue where MaterialSwitch was referencing self and creating a bad access (issue-399).
 * Moved `MenuViewController` to `MenuController`.
-* Updated MenuController.itemViewSize to `MenuController.itemSize`.
-* Updated MenuController.baseViewSize to `MenuController.baseSize`.
+* Updated `MenuController.itemViewSize` to `MenuController.itemSize`.
+* Updated `MenuController.baseViewSize` to `MenuController.baseSize`.
 * Updated all references to `unowned self` to `weak self`.
 
 ## 1.41.2
