@@ -1,9 +1,12 @@
 Material is a growing project and will encounter changes throughout its development. It is recommended that the Changelog be reviewed prior to updating versions.
 
-## 1.41.4 (Development)
+## 1.41.4
 
 * Removed `statusBarStyle` from `BarView` types.
 * Added `statusBarStyle` to BarController types.
+* Added `layoutInset` to `Grid` for an additional layer of flexibility.
+* Fixed an issue where BarControllers were not allowing `contentInset.top` to be used correctly.
+* Updated projects to reflect framework changes.
 
 ## 1.41.3
 
