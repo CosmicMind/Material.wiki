@@ -1,5 +1,12 @@
 Material is a growing project and will encounter changes throughout its development. It is recommended that the Changelog be reviewed prior to updating versions.
 
+## 1.41.7 (Development)
+
+* Set `private(set)` properties to `internal(set)` for ease in subclassing (issue-417).
+* Added `adjustOrientationForImage` to `CaptureSession` in order to fix image alignment issues.
+* Updated `CaptureView` sample project to reflect changes made in `ToolbarController`.
+* Updated `MaterialView` sample project to demonstrate aligning a `MaterialView` in the `center` of a view controller.
+
 ## 1.41.6
 
 * Fixed issue with ellipses in NavigationBar showing when panning back to the backItem (pr-409).
