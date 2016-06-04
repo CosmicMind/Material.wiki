@@ -1,11 +1,11 @@
 Material is a growing project and will encounter changes throughout its development. It is recommended that the Changelog be reviewed prior to updating versions.
 
-## 1.41.7 (Development)
+## 1.41.7
 
-* Set `private(set)` properties to `internal(set)` for ease in subclassing (issue-417).
 * Added `adjustOrientationForImage` to `CaptureSession` in order to fix image alignment issues.
 * Updated `CaptureView` sample project to reflect changes made in `ToolbarController`.
 * Updated `MaterialView` sample project to demonstrate aligning a `MaterialView` in the `center` of a view controller.
+* Fixed issue where UINavigationItem.title was not updating the titleLabel text.
 
 ## 1.41.6
 
