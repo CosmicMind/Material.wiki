@@ -1,5 +1,12 @@
 Material is a growing project and will encounter changes throughout its development. It is recommended that the Changelog be reviewed prior to updating versions.
 
+## 1.42.0 (Development)
+
+* Update `shadowPath` animation to happen when laying out subviews, rather than when laying out sublayers.
+* Renamed `MaterialLayout` to `Layout` for simplicity.
+* Added `Layout` extension to ease the usage of AutoLayout.
+* Updated the `MaterialLayout` project to `Layout`.
+
 ## 1.41.8
 
 * Fixed an issue where the `UINavigationItem.title` KVO would crash when releasing the instance. The fix completely removes KVO and utilizes Swift `nonobjc` tagging.
