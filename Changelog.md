@@ -1,5 +1,9 @@
 Material is a growing project and will encounter changes throughout its development. It is recommended that the Changelog be reviewed prior to updating versions.
 
+## 1.41.8
+
+* Fixed an issue where the `UINavigationItem.title` KVO would crash when releasing the instance. The fix completely removes KVO and utilizes Swift `nonobjc` tagging.
+
 ## 1.41.7
 
 * Added `adjustOrientationForImage` to `CaptureSession` in order to fix image alignment issues.
