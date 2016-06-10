@@ -6,6 +6,7 @@ Material is a growing project and will encounter changes throughout its developm
 * Renamed `MaterialLayout` to `Layout` for simplicity.
 * Added `Layout` extension to ease the usage of AutoLayout.
 * Updated the `MaterialLayout` project to `Layout`.
+* fixed width issue for all `ControlView` types when using dynamic `intrinsicContentSize` (issue-436).
 
 ## 1.41.8
 
