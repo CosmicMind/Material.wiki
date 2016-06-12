@@ -4,7 +4,8 @@ Material is a growing project and will encounter changes throughout its developm
 
 * Update `shadowPath` animation to happen when laying out subviews, rather than when laying out sublayers.
 * Renamed `MaterialLayout` to `Layout` for simplicity.
-* Added `Layout` extension to ease the usage of AutoLayout.
+* Added `Layout` extension to ease the usage of AutoLayout. 
+* Added [Layout Documentation](http://www.cosmicmind.io/material/layout).
 * Updated the `MaterialLayout` project to `Layout`.
 * fixed width issue for all `ControlView` types when using dynamic `intrinsicContentSize` (issue-436).
 
