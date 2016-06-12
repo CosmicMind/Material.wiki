@@ -10,7 +10,7 @@ Material is a growing project and will encounter changes throughout its developm
 * fixed width issue for all `ControlView` types when using dynamic `intrinsicContentSize` (issue-436).
 * Renamed `SideNavigationController` to `NavigationDrawerController`. 
 * Removed `SideNavigationController` example project for both programmatic and storyboards.
-* Added `NavigationDrawerController` example project for both programmatic and storyboards.
+* Added `NavigationDrawerController` example project for both programmatic.
 
 ## 1.41.8
 
