@@ -1,6 +1,6 @@
 Material is a growing project and will encounter changes throughout its development. It is recommended that the Changelog be reviewed prior to updating versions.
 
-## 1.42.0 (Development)
+## 1.42.0
 
 * Update `shadowPath` animation to happen when laying out subviews, rather than when laying out sublayers.
 * Renamed `MaterialLayout` to `Layout` for simplicity.
@@ -11,6 +11,7 @@ Material is a growing project and will encounter changes throughout its developm
 * Renamed `SideNavigationController` to `NavigationDrawerController`. 
 * Removed `SideNavigationController` example project for both programmatic and storyboards.
 * Added `NavigationDrawerController` example project for both programmatic.
+* Added `StatusBarController` to manage a statusBarView.
 
 ## 1.41.8
 
