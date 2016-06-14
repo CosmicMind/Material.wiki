@@ -11,7 +11,6 @@ Material is a growing project and will encounter changes throughout its developm
 * Renamed `SideNavigationController` to `NavigationDrawerController`. 
 * Removed `SideNavigationController` example project for both programmatic and storyboards.
 * Added `NavigationDrawerController` example project for both programmatic.
-* Added `AppStatusBarController` that manages a statusBarView.
 
 ## 1.41.8
 
