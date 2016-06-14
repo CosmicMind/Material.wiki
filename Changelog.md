@@ -1,5 +1,9 @@
 Material is a growing project and will encounter changes throughout its development. It is recommended that the Changelog be reviewed prior to updating versions.
 
+## 1.42.1
+
+* Fixed issue with NavigationDrawerController rightView not aligning correctly when rotating device.
+
 ## 1.42.0
 
 * Update `shadowPath` animation to happen when laying out subviews, rather than when laying out sublayers.
