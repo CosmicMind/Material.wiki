@@ -3,7 +3,9 @@ Material is a growing project and will encounter changes throughout its developm
 ## 1.42.3
 
 * Fixed an issue where `MaterialSwitch` was exposing a memory leak with its `delegate` (issue-449).
+* Fixed a regression where FabButton was losing shape (issue-450).
 * Updated property `enableHideStatusbar` to `enableHideStatusBar` for `NavigationDrawerController`.
+* Updated `CGRectZero` to `CGRect.zero`.
 
 ## 1.42.2
 
