@@ -3,6 +3,7 @@ Material is a growing project and will encounter changes throughout its developm
 ## 1.42.3
 
 * Fixed an issue where `MaterialSwitch` was exposing a memory leak with its `delegate` (issue-449).
+* Updated property `enableHideStatusbar` to `enableHideStatusBar` for `NavigationDrawerController`.
 
 ## 1.42.2
 
