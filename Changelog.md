@@ -1,5 +1,9 @@
 Material is a growing project and will encounter changes throughout its development. It is recommended that the Changelog be reviewed prior to updating versions.
 
+## 1.42.3
+
+* Fixed an issue where `MaterialSwitch` was exposing a memory leak with its `delegate` (issue-449).
+
 ## 1.42.2
 
 * Fixed an issue where `Toolbar` and `NavigationBar` `title` alignment was off with a `detail` value of "" (issue-445).
