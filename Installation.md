@@ -22,7 +22,7 @@
 $ gem install cocoapods
 ```
 
-> CocoaPods 0.39.0+ is required to build Material 1.0.0+.
+> CocoaPods 1.0.0+ is required to build Material 1.0.0+.
 
 To integrate Material into your Xcode project using CocoaPods, specify it in your `Podfile`:
 
