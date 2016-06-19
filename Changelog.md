@@ -1,5 +1,11 @@
 Material is a growing project and will encounter changes throughout its development. It is recommended that the Changelog be reviewed prior to updating versions.
 
+## 1.42.5
+
+* Fixed issue where NavigationBar was not aligning correctly with Storyboards.
+* Updated `CGRectZero` values to `CGRect.zero`. 
+* Minor cleanups. 
+
 ## 1.42.4
 
 * Fixed issue where left and right view controllers are not enabled on `NavigationDrawerController` (issue-452).
