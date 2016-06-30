@@ -1,5 +1,9 @@
 Material is a growing project and will encounter changes throughout its development. It is recommended that the Changelog be reviewed prior to updating versions.
 
+## 1.42.7
+
+* Fixed issue where `TextField` alignment was incorrect with RTL (issue-456).
+
 ## 1.42.6
 
 * Fixed issue where `StatusBarController` was not calling its `super.prepareView` method.
