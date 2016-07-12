@@ -3,6 +3,7 @@ Material is a growing project and will encounter changes throughout its developm
 ## 2.0.0 (Development)
 
 * Renamed `MaterialColor` to `Color`. 
+* Renamed `MaterialIcon` to `Icon`. 
 
 ## 1.42.7
 
