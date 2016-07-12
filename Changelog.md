@@ -6,6 +6,7 @@ Material is a growing project and will encounter changes throughout its developm
 * Renamed `MaterialColor` to `Color`. 
 * Renamed `MaterialIcon` to `Icon`. 
 * Renamed `MaterialSpacing` to `InterimSpace`.
+* Renamed `MaterialButton` to `Button`.
 
 ## 1.42.7
 
