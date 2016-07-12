@@ -1,5 +1,9 @@
 Material is a growing project and will encounter changes throughout its development. It is recommended that the Changelog be reviewed prior to updating versions.
 
+## 2.0.0 (Development)
+
+* Renamed `MaterialColor` to `Color`. 
+
 ## 1.42.7
 
 * Fixed issue where `TextField` alignment was incorrect with RTL (issue-456).
