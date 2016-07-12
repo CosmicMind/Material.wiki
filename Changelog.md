@@ -2,6 +2,7 @@ Material is a growing project and will encounter changes throughout its developm
 
 ## 2.0.0 (Development)
 
+* Updating all example projects to include programmatic and storyboard versions. 
 * Renamed `MaterialColor` to `Color`. 
 * Renamed `MaterialIcon` to `Icon`. 
 * Renamed `MaterialSpacing` to `InterimSpace`.
