@@ -10,6 +10,7 @@ Material is a growing project and will encounter changes throughout its developm
 * Renamed `MaterialPulseView` to `PulseView`.
 * Renamed `MaterialSwitch` to `Switch`.
 * Renamed `MaterialLayer` to `Layer`.
+* Renamed `MaterialFont` to `Font.
 
 * `View` has been updated to Swift 2.3.
 * `PulseView` has been updated to Swift 2.3.
@@ -17,6 +18,7 @@ Material is a growing project and will encounter changes throughout its developm
 * `Capture` has been updated to Swift 2.3.
 * `Switch` has been updated to Swift 2.3.
 * `Layer` has been updated to Swift 2.3.
+* `Font` has been updated to Swift 2.3.
 
 ## 1.42.7
 
