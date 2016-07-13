@@ -2,12 +2,17 @@ Material is a growing project and will encounter changes throughout its developm
 
 ## 2.0.0 (Development)
 
+* View has been updated to Swift 2.3.
+* PulseView has been updated to Swift 2.3.
+* Button has been updated to Swift 2.3.
 * Capture has been updated to Swift 2.3.
-* Updating all example projects to include programmatic and storyboard versions. 
+
 * Renamed `MaterialColor` to `Color`. 
 * Renamed `MaterialIcon` to `Icon`. 
 * Renamed `MaterialSpacing` to `InterimSpace`.
 * Renamed `MaterialButton` to `Button`.
+* Renamed `MaterialView` to `View`.
+* Renamed `MaterialPulseView` to `PulseView`.
 
 ## 1.42.7
 
