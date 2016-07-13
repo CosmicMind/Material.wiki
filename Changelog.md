@@ -7,8 +7,8 @@ Material is a growing project and will encounter changes throughout its developm
 * Button has been updated to Swift 2.3.
 * Capture has been updated to Swift 2.3.
 
-* Renamed `MaterialColor` to `Color`. 
-* Renamed `MaterialIcon` to `Icon`. 
+* Renamed `MaterialColor` to `Color`.
+* Renamed `MaterialIcon` to `Icon`.
 * Renamed `MaterialSpacing` to `InterimSpace`.
 * Renamed `MaterialButton` to `Button`.
 * Renamed `MaterialView` to `View`.
