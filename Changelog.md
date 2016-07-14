@@ -11,6 +11,7 @@ Material is a growing project and will encounter changes throughout its developm
 * Renamed `MaterialSwitch` to `Switch`.
 * Renamed `MaterialLayer` to `Layer`.
 * Renamed `MaterialFont` to `Font.
+* Renamed `MaterialEdgeInset` to `Insets`.
 
 * `View` has been updated to Swift 2.3.
 * `PulseView` has been updated to Swift 2.3.
