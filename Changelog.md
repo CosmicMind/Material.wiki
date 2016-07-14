@@ -14,6 +14,7 @@ Material is a growing project and will encounter changes throughout its developm
 * Renamed `MaterialEdgeInset` to `Inset`.
 * Renamed `MaterialDevice` to `Device`.
 * Renamed `MaterialDepth` to `Depth`.
+* Renamed `CaptureView` to `Capture`.
 
 
 * `View` has been updated to Swift 2.3.
