@@ -13,6 +13,7 @@ Material is a growing project and will encounter changes throughout its developm
 * Renamed `MaterialFont` to `Font.
 * Renamed `MaterialEdgeInset` to `Insets`.
 * Renamed `MaterialDevice` to `Device`.
+* Renamed `MaterialDepth` to `Depth`.
 
 
 * `View` has been updated to Swift 2.3.
@@ -25,6 +26,7 @@ Material is a growing project and will encounter changes throughout its developm
 * `Grid` has been updated to Swift 2.3.
 * `Layout` has been updated to Swift 2.3.
 * `Device` has been updated to Swift 2.3.
+* `Depth` has been updated to Swift 2.3.
 
 ## 1.42.7
 
