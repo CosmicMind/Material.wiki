@@ -15,6 +15,8 @@ Material is a growing project and will encounter changes throughout its developm
 * Renamed `MaterialDevice` to `Device`.
 * Renamed `MaterialDepth` to `Depth`.
 * Renamed `CaptureView` to `Capture`.
+* Renamed `CardView` to `Card`.
+* Renamed `ImageCardView` to `ImageCard`.
 
 
 * `View` has been updated to Swift 2.3.
