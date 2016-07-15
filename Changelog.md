@@ -17,6 +17,7 @@ Material is a growing project and will encounter changes throughout its developm
 * Renamed `CaptureView` to `Capture`.
 * Renamed `CardView` to `Card`.
 * Renamed `ImageCardView` to `ImageCard`.
+* Renamed `MaterialBorder` to `Border`.
 
 
 * `View` has been updated to Swift 2.3.
