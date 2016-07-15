@@ -4,20 +4,21 @@ Material is a growing project and will encounter changes throughout its developm
 
 * Renamed `MaterialColor` to `Color`.
 * Renamed `MaterialIcon` to `Icon`.
-* Renamed `MaterialSpacing` to `InterimSpace`.
+* Renamed `MaterialSpacing` to `InterimSpacePreset`.
 * Renamed `MaterialButton` to `Button`.
 * Renamed `MaterialView` to `View`.
 * Renamed `MaterialPulseView` to `PulseView`.
 * Renamed `MaterialSwitch` to `Switch`.
 * Renamed `MaterialLayer` to `Layer`.
 * Renamed `MaterialFont` to `Font.
-* Renamed `MaterialEdgeInset` to `EdgeInsets`.
+* Renamed `MaterialEdgeInset` to `EdgeInsetsPreset`.
 * Renamed `MaterialDevice` to `Device`.
 * Renamed `MaterialDepth` to `Depth`.
 * Renamed `CaptureView` to `Capture`.
 * Renamed `CardView` to `Card`.
 * Renamed `ImageCardView` to `ImageCard`.
-* Renamed `MaterialBorder` to `Border`.
+* Renamed `MaterialBorder` to `BorderPreset`.
+* Renamed `MaterialRadius` to `RadiusPreset`.
 
 
 * `View` has been updated to Swift 2.3.
