@@ -18,7 +18,7 @@ Material is a growing project and will encounter changes throughout its developm
 * Renamed `CardView` to `Card`.
 * Renamed `ImageCardView` to `ImageCard`.
 * Renamed `MaterialBorder` to `BorderWidthPreset`.
-* Renamed `MaterialRadius` to `RadiusPreset`.
+* Renamed `MaterialRadius` to `CornerRadiusPreset`.
 
 
 * `View` has been updated to Swift 2.3.
