@@ -11,7 +11,7 @@ Material is a growing project and will encounter changes throughout its developm
 * Renamed `MaterialSwitch` to `Switch`.
 * Renamed `MaterialLayer` to `Layer`.
 * Renamed `MaterialFont` to `Font.
-* Renamed `MaterialEdgeInset` to `Inset`.
+* Renamed `MaterialEdgeInset` to `EdgeInsets`.
 * Renamed `MaterialDevice` to `Device`.
 * Renamed `MaterialDepth` to `Depth`.
 * Renamed `CaptureView` to `Capture`.
