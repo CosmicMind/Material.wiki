@@ -17,7 +17,7 @@ Material is a growing project and will encounter changes throughout its developm
 * Renamed `CaptureView` to `Capture`.
 * Renamed `CardView` to `Card`.
 * Renamed `ImageCardView` to `ImageCard`.
-* Renamed `MaterialBorder` to `BorderPreset`.
+* Renamed `MaterialBorder` to `BorderWidthPreset`.
 * Renamed `MaterialRadius` to `RadiusPreset`.
 
 
