@@ -21,17 +21,17 @@ Material is a growing project and will encounter changes throughout its developm
 * Renamed `MaterialRadius` to `CornerRadiusPreset`.
 
 
-* `View` has been updated to Swift 2.3.
-* `PulseView` has been updated to Swift 2.3.
-* `Button` has been updated to Swift 2.3.
-* `Capture` has been updated to Swift 2.3.
-* `Switch` has been updated to Swift 2.3.
-* `Layer` has been updated to Swift 2.3.
-* `Font` has been updated to Swift 2.3.
-* `Grid` has been updated to Swift 2.3.
-* `Layout` has been updated to Swift 2.3.
-* `Device` has been updated to Swift 2.3.
-* `Depth` has been updated to Swift 2.3.
+* `View` has been updated to Swift 3.0.
+* `PulseView` has been updated to Swift 3.0.
+* `Button` has been updated to Swift 3.0.
+* `Capture` has been updated to Swift 3.0.
+* `Switch` has been updated to Swift 3.0.
+* `Layer` has been updated to Swift 3.0.
+* `Font` has been updated to Swift 3.0.
+* `Grid` has been updated to Swift 3.0.
+* `Layout` has been updated to Swift 3.0.
+* `Device` has been updated to Swift 3.0.
+* `Depth` has been updated to Swift 3.0.
 
 ## 1.42.7
 
