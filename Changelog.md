@@ -20,7 +20,7 @@ Material is a growing project and will encounter changes throughout its developm
 * Renamed `MaterialBorder` to `BorderWidthPreset`.
 * Renamed `MaterialRadius` to `CornerRadiusPreset`.
 * Renamed `MaterialDataSourceItem` to `DataSourceItem`.
-
+* Renamed `shadowPathAutoSizeEnabled` to `isShadowPathAutoSizing`.
 
 * `View` has been updated to Swift 3.0.
 * `PulseView` has been updated to Swift 3.0.
