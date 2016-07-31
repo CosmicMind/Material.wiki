@@ -34,6 +34,8 @@ Material is a growing project and will encounter changes throughout its developm
 * `Device` has been updated to Swift 3.0.
 * `Depth` has been updated to Swift 3.0.
 
+* Fixed issue where TextField placeholder was not respecting initial vertical offset (issue-469).
+
 ## 1.42.7
 
 * Fixed issue where `TextField` alignment was incorrect with RTL (issue-456).
