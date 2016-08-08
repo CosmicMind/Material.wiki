@@ -37,6 +37,10 @@ Material is a growing project and will encounter changes throughout its developm
 * Fixed issue where TextField placeholder was not respecting initial vertical offset (issue-469).
 * Added @objc to all enums to allow Obj-C to see the enum types and associated methods (issue-472).
 
+## 1.42.8
+
+* Fixed issue where initially setting the `TextField` did not correctly align the `placeholder` offset (issue-469).
+
 ## 1.42.7
 
 * Fixed issue where `TextField` alignment was incorrect with RTL (issue-456).
