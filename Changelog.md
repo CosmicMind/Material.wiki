@@ -37,6 +37,10 @@ Material is a growing project and will encounter changes throughout its developm
 * Fixed issue where TextField placeholder was not respecting initial vertical offset (issue-469).
 * Added @objc to all enums to allow Obj-C to see the enum types and associated methods (issue-472).
 
+## 1.42.9
+
+* Fixed issue where `textColor` was not being respected in Storyboards for `TextField` (issue-487).
+
 ## 1.42.8
 
 * Fixed issue where initially setting the `TextField` did not correctly align the `placeholder` offset (issue-469).
