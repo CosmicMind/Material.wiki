@@ -26,8 +26,7 @@ Material is a growing project and will encounter changes throughout its developm
 * Fixed issue where TextField placeholder was not respecting initial vertical offset (issue-469).
 * Added @objc to all enums to allow Obj-C to see the enum types and associated methods (issue-472).
 
-* Added `PageController`. 
-* Renamed `TabBar` to `PageBar` to avoid conflicts with iOS.
+* Added `PageTabBarController`. 
 * Added `JSON` to simplify working with JSON objects.
 
 ## 1.42.9
