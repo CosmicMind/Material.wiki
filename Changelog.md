@@ -20,22 +20,14 @@ Material is a growing project and will encounter changes throughout its developm
 * Renamed `MaterialBorder` to `BorderWidthPreset`.
 * Renamed `MaterialRadius` to `CornerRadiusPreset`.
 * Renamed `MaterialDataSourceItem` to `DataSourceItem`.
+* Renamed `MaterialTableViewCell` to `TableViewCell`. 
 * Renamed `shadowPathAutoSizeEnabled` to `isShadowPathAutoSizing`.
-
-* `View` has been updated to Swift 3.0.
-* `PulseView` has been updated to Swift 3.0.
-* `Button` has been updated to Swift 3.0.
-* `Capture` has been updated to Swift 3.0.
-* `Switch` has been updated to Swift 3.0.
-* `Layer` has been updated to Swift 3.0.
-* `Font` has been updated to Swift 3.0.
-* `Grid` has been updated to Swift 3.0.
-* `Layout` has been updated to Swift 3.0.
-* `Device` has been updated to Swift 3.0.
-* `Depth` has been updated to Swift 3.0.
 
 * Fixed issue where TextField placeholder was not respecting initial vertical offset (issue-469).
 * Added @objc to all enums to allow Obj-C to see the enum types and associated methods (issue-472).
+
+* Added `PageController`. 
+* Renamed `TabBar` to `PageBar` to avoid conflicts with iOS.
 
 ## 1.42.9
 
