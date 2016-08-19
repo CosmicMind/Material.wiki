@@ -28,6 +28,7 @@ Material is a growing project and will encounter changes throughout its developm
 
 * Added `PageController`. 
 * Renamed `TabBar` to `PageBar` to avoid conflicts with iOS.
+* Added `JSON` to simplify working with JSON objects.
 
 ## 1.42.9
 
