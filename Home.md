@@ -1,10 +1,10 @@
-# Experimental Page Please Ignore
-
 ![Material](http://www.cosmicmind.io/MK/Material.png)
 
 # Welcome to Material
 
 An animation and graphics framework for Material Design in Swift.
+
+![App](http://www.cosmicmind.io/gifs/App.gif)
 
 ## Features
 
@@ -27,7 +27,7 @@ An animation and graphics framework for Material Design in Swift.
 ## Requirements
 
 * iOS 8.0+ / Mac OS X 10.9+
-* Xcode 8.0+
+* Xcode 7.3+
 
 ## Communication
 
@@ -73,155 +73,67 @@ Try the Material Colors app to see the wonderful colors available in Material, o
 
 Take a look at some components in Material.
 
-## Icons
+#### Material Icons
 
 Material Icons is a library of Google and CosmicMind icons that are available for use within your iOS applications. To help with icon choices, visit [MaterialIcon.io](http://www.materialicon.io).
 
-![Icon](http://www.cosmicmind.io/MK/MaterialMaterialIcon.png)
+![MaterialIcon](http://www.cosmicmind.io/MK/MaterialMaterialIcon.png)
 
-## Bar
+#### TextField
 
-The Lorem Ipsum is simply dummy text of the composition and layout before printing. Lorem Ipsum is standard dummy text ever since the 1500s, when an unknown galley of type and scrambled to make a type specimen book fonts.
+A TextField is an excellent way to improve UX.
 
-![Material Image](http://www.cosmicmind.io/material/white/bar.gif)
+![TextField](http://www.cosmicmind.io/gifs/TextField.gif)
 
-[Example Project](https://github.com/CosmicMind/Material/tree/development/Examples/Programmatic/Bar)
+#### Buttons
 
-## Buttons
+Some example buttons - FlatButton, RaisedButton, FabButton, and IconButton.
 
-The Lorem Ipsum is simply dummy text of the composition and layout before printing. Lorem Ipsum is standard dummy text ever since the 1500s, when an unknown galley of type and scrambled to make a type specimen book fonts.
+![Buttons](http://www.cosmicmind.io/gifs/Buttons.gif)
 
-![Material Image](http://www.cosmicmind.io/material/white/button.gif)
+#### MenuView
 
-[Example Project](https://github.com/CosmicMind/Material/tree/development/Examples/Programmatic/Button)
+A MenuView manages a group of UIViews that may be animated with default and custom configurations.
 
-## Capture Controller
+![MenuView](http://www.cosmicmind.io/gifs/MenuView.gif)
 
-The Lorem Ipsum is simply dummy text of the composition and layout before printing. Lorem Ipsum is standard dummy text ever since the 1500s, when an unknown galley of type and scrambled to make a type specimen book fonts.
+#### Material Switch
 
-![Material Image](http://www.cosmicmind.io/material/shared/capture-controller.gif)
+Enjoy flexible switch controls to add that little extra to your application.
 
-[Example Project](https://github.com/CosmicMind/Material/tree/development/Examples/Programmatic/CaptureController)
+![Switch](http://www.cosmicmind.io/gifs/Switch.gif)
 
-## Card
+#### Grid
 
-The Lorem Ipsum is simply dummy text of the composition and layout before printing. Lorem Ipsum is standard dummy text ever since the 1500s, when an unknown galley of type and scrambled to make a type specimen book fonts.
+Grid is an extension of UIView that enables any collection of subviews to be managed in a flexible grid system.
 
-![Material Image](http://www.cosmicmind.io/material/white/card.gif)
+![Grid](http://www.cosmicmind.io/gifs/Grid.gif)
 
-[Example Project](https://github.com/CosmicMind/Material/tree/development/Examples/Programmatic/Card)
+#### CardViews
 
-## ImageCard
+CardViews are flexible components that may be configured in any way you like.
 
-The Lorem Ipsum is simply dummy text of the composition and layout before printing. Lorem Ipsum is standard dummy text ever since the 1500s, when an unknown galley of type and scrambled to make a type specimen book fonts.
+![CardView](http://www.cosmicmind.io/gifs/CardView.gif)
 
-![Material Image](http://www.cosmicmind.io/material/white/image-card.gif)
+![ImageCardView](http://www.cosmicmind.io/gifs/ImageCardView.gif)
 
-[Example Project](https://github.com/CosmicMind/Material/tree/development/Examples/Programmatic/ImageCard)
+![TableCardView](http://www.cosmicmind.io/gifs/TableCardView.gif)
 
-## Presenter Card
+#### Toolbar
 
-The Lorem Ipsum is simply dummy text of the composition and layout before printing. Lorem Ipsum is standard dummy text ever since the 1500s, when an unknown galley of type and scrambled to make a type specimen book fonts.
+Toolbars are super flexible and add excellent control to your navigation flow.
 
-![Material Image](http://www.cosmicmind.io/material/white/presenter-card.gif)
+![Toolbar](http://www.cosmicmind.io/gifs/Toolbar.gif)
 
-[Example Project](https://github.com/CosmicMind/Material/tree/development/Examples/Programmatic/PresenterCard)
+#### SearchBar
 
-## Layer
+SearchBars are sleek and powerful. Customize a SearchBar in any way you like.
 
-The Lorem Ipsum is simply dummy text of the composition and layout before printing. Lorem Ipsum is standard dummy text ever since the 1500s, when an unknown galley of type and scrambled to make a type specimen book fonts.
+![SearchBar](http://www.cosmicmind.io/gifs/SearchBar.gif)
 
-![Material Image](http://www.cosmicmind.io/material/white/layer.gif)
+#### Much More...
 
-[Example Project](https://github.com/CosmicMind/Material/tree/development/Examples/Programmatic/Layer)
-
-## Layout
-
-The Lorem Ipsum is simply dummy text of the composition and layout before printing. Lorem Ipsum is standard dummy text ever since the 1500s, when an unknown galley of type and scrambled to make a type specimen book fonts.
-
-![Material Image](http://www.cosmicmind.io/material/layout/images/cosmicmind_material_tools_layout.png)
-
-[Example Project](https://github.com/CosmicMind/Material/tree/development/Examples/Programmatic/Layout)
-
-## Menu Controller
-
-The Lorem Ipsum is simply dummy text of the composition and layout before printing. Lorem Ipsum is standard dummy text ever since the 1500s, when an unknown galley of type and scrambled to make a type specimen book fonts.
-
-![Material Image](http://www.cosmicmind.io/material/white/menu-controller.gif)
-
-[Example Project](https://github.com/CosmicMind/Material/tree/development/Examples/Programmatic/MenuController)
-
-## Navigation Controller
-
-The Lorem Ipsum is simply dummy text of the composition and layout before printing. Lorem Ipsum is standard dummy text ever since the 1500s, when an unknown galley of type and scrambled to make a type specimen book fonts.
-
-![Material Image](http://www.cosmicmind.io/material/white/navigation-controller.gif)
-
-[Example Project](https://github.com/CosmicMind/Material/tree/development/Examples/Programmatic/NavigationController)
-
-## Navigation Drawer Controller
-
-The Lorem Ipsum is simply dummy text of the composition and layout before printing. Lorem Ipsum is standard dummy text ever since the 1500s, when an unknown galley of type and scrambled to make a type specimen book fonts.
-
-![Material Image](http://www.cosmicmind.io/material/white/navigation-drawer-controller.gif)
-
-[Example Project](https://github.com/CosmicMind/Material/tree/development/Examples/Programmatic/NavigationDrawerController)
-
-## Page Tab Bar Controller
-
-The Lorem Ipsum is simply dummy text of the composition and layout before printing. Lorem Ipsum is standard dummy text ever since the 1500s, when an unknown galley of type and scrambled to make a type specimen book fonts.
-
-![Material Image](http://www.cosmicmind.io/material/white/page-tab-bar-controller.gif)
-
-[Example Project](https://github.com/CosmicMind/Material/tree/development/Examples/Programmatic/PageTabBarController)
-
-## Photo Library Controller
-
-The Lorem Ipsum is simply dummy text of the composition and layout before printing. Lorem Ipsum is standard dummy text ever since the 1500s, when an unknown galley of type and scrambled to make a type specimen book fonts.
-
-![Material Image](http://www.cosmicmind.io/material/shared/photolibrary-controller.gif)
-
-[Example Project](https://github.com/CosmicMind/Material/tree/development/Examples/Programmatic/PhotoLibraryController)
-
-## Reminders Controller
-
-The Lorem Ipsum is simply dummy text of the composition and layout before printing. Lorem Ipsum is standard dummy text ever since the 1500s, when an unknown galley of type and scrambled to make a type specimen book fonts.
-
-![Material Image](http://www.cosmicmind.io/material/white/reminders-controller.gif)
-
-[Example Project](https://github.com/CosmicMind/Material/tree/development/Examples/Programmatic/RemindersController)
-
-## Snackbar Controller
-
-The Lorem Ipsum is simply dummy text of the composition and layout before printing. Lorem Ipsum is standard dummy text ever since the 1500s, when an unknown galley of type and scrambled to make a type specimen book fonts.
-
-![Material Image](http://www.cosmicmind.io/material/white/snackbar-controller.gif)
-
-[Example Project](https://github.com/CosmicMind/Material/tree/development/Examples/Programmatic/SnackbarController)
-
-## Switch
-
-The Lorem Ipsum is simply dummy text of the composition and layout before printing. Lorem Ipsum is standard dummy text ever since the 1500s, when an unknown galley of type and scrambled to make a type specimen book fonts.
-
-![Material Image](http://www.cosmicmind.io/material/white/switch.gif)
-
-[Example Project](https://github.com/CosmicMind/Material/tree/development/Examples/Programmatic/Switch)
-
-## Toolbar Controller
-
-The Lorem Ipsum is simply dummy text of the composition and layout before printing. Lorem Ipsum is standard dummy text ever since the 1500s, when an unknown galley of type and scrambled to make a type specimen book fonts.
-
-![Material Image](http://www.cosmicmind.io/material/white/toolbar-controller.gif)
-
-[Example Project](https://github.com/CosmicMind/Material/tree/development/Examples/Programmatic/ToolbarController)
-
-## View
-
-The Lorem Ipsum is simply dummy text of the composition and layout before printing. Lorem Ipsum is standard dummy text ever since the 1500s, when an unknown galley of type and scrambled to make a type specimen book fonts.
-
-![Material Image](http://www.cosmicmind.io/material/white/view.gif)
-
-[Example Project](https://github.com/CosmicMind/Material/tree/development/Examples/Programmatic/View)
+So much more inside. Enjoy!
 
 ## License
 
@@ -236,7 +148,7 @@ Redistribution and use in source and binary forms, with or without modification,
     this list of conditions and the following disclaimer in the documentation
     and/or other materials provided with the distribution.
 
-*   Neither the name of CosmicMind nor the names of its
+*   Neither the name of Material nor the names of its
     contributors may be used to endorse or promote products derived from
     this software without specific prior written permission.
 
