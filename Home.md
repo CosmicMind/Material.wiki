@@ -127,7 +127,7 @@ Material Icons is a library of Google and CosmicMind icons that are available fo
 
 #### Photo Library Controller
 
-![card](http://www.cosmicmind.io/material/white/photolibrary-controller.gif)
+![card](http://www.cosmicmind.io/material/shared/photolibrary-controller.gif)
 
 #### Reminders Controller
 
@@ -145,6 +145,9 @@ Material Icons is a library of Google and CosmicMind icons that are available fo
 
 ![card](http://www.cosmicmind.io/material/white/toolbar-controller.gif)
 
+#### View
+
+![card](http://www.cosmicmind.io/material/white/view.gif)
 
 ## License
 
