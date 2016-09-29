@@ -77,9 +77,17 @@ Material Icons is a library of Google and CosmicMind icons that are available fo
 
 ![Icon](http://www.cosmicmind.io/MK/MaterialMaterialIcon.png)
 
+#### Bar
+
+![card](http://www.cosmicmind.io/material/white/bar.gif)
+
 #### Buttons
 
 ![card](http://www.cosmicmind.io/material/white/button.gif)
+
+#### Capture Controller
+
+![card](http://www.cosmicmind.io/material/shared/capture-controller.gif)
 
 #### Card
 
@@ -89,9 +97,54 @@ Material Icons is a library of Google and CosmicMind icons that are available fo
 
 ![card](http://www.cosmicmind.io/material/white/image-card.gif)
 
-#### PresenterCard
+#### Presenter Card
 
 ![card](http://www.cosmicmind.io/material/white/presenter-card.gif)
+
+#### Layer
+
+![card](http://www.cosmicmind.io/material/white/layer.gif)
+
+#### Layout
+
+![card](http://www.cosmicmind.io/material/layout/images/cosmicmind_material_tools_layout.png)
+
+#### Menu Controller
+
+![card](http://www.cosmicmind.io/material/white/menu-controller.gif)
+
+#### Navigation Controller
+
+![card](http://www.cosmicmind.io/material/white/navigation-controller.gif)
+
+#### Navigation Drawer Controller
+
+![card](http://www.cosmicmind.io/material/white/navigation-drawer-controller.gif)
+
+#### Page Tab Bar Controller
+
+![card](http://www.cosmicmind.io/material/white/page-tab-bar-controller.gif)
+
+#### Photo Library Controller
+
+![card](http://www.cosmicmind.io/material/white/photolibrary-controller.gif)
+
+#### Reminders Controller
+
+![card](http://www.cosmicmind.io/material/white/reminders-controller.gif)
+
+#### Snackbar Controller
+
+![card](http://www.cosmicmind.io/material/white/snackbar-controller.gif)
+
+#### Switch
+
+![card](http://www.cosmicmind.io/material/white/switch.gif)
+
+#### Toolbar Controller
+
+![card](http://www.cosmicmind.io/material/white/toolbar-controller.gif)
+
 
 ## License
 
