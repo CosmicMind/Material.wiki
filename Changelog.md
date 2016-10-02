@@ -1,6 +1,12 @@
 Material is a growing project and will encounter changes throughout its development. It is recommended that the Changelog be reviewed prior to updating versions.
 
-## 2.0.0 (Development)
+## 2.1.0
+
+* Added a new feature where `TextField`'s `placeholder` can be fixed at the top and not animated by setting the `isPlaceholderAnimated` property to `false` (issue-534).
+* Added a new feature where a `centerViews` property is added to `Bar` types, to automatically align views in the center outward positions. Updated sample `Card` projects and `Bar` projects to reflect this. 
+* Added a new feature to `Grid`, where `columns` and `rows` are automatically set if their values have not been changed from the default `0` value. 
+
+## 2.0.0
 
 * Renamed `MaterialColor` to `Color`.
 * Renamed `MaterialIcon` to `Icon`.
