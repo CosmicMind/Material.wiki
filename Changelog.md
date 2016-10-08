@@ -1,5 +1,10 @@
 Material is a growing project and will encounter changes throughout its development. It is recommended that the Changelog be reviewed prior to updating versions.
 
+## 2.1.1 (Development)
+
+* Updated default Grid spacing for `Bar` types and NavigationBar to `12`.
+* Moved the Switch `trackLayer` property from a `CAShapeLayer` to a `UIView` that is now named `track`. 
+
 ## 2.1.0
 
 * Added a new feature where `TextField`'s `placeholder` can be fixed at the top and not animated by setting the `isPlaceholderAnimated` property to `false` (issue-534).
