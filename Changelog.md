@@ -2,7 +2,6 @@ Material is a growing project and will encounter changes throughout its developm
 
 ## 2.1.1 (Development)
 
-* Updated default Grid spacing for `Bar` types and NavigationBar to `12`.
 * Moved the Switch `trackLayer` property from a `CAShapeLayer` to a `UIView` that is now named `track`. 
 
 ## 2.1.0
