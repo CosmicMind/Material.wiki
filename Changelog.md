@@ -1,5 +1,9 @@
 Material is a growing project and will encounter changes throughout its development. It is recommended that the Changelog be reviewed prior to updating versions.
 
+## 2.1.2 (Development)
+
+* Updated default `pulseColor` to `Color.white`. 
+
 ## 2.1.1
 
 * Moved the Switch `trackLayer` property from a `CAShapeLayer` to a `UIView` that is now named `track`. 
