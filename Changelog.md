@@ -3,7 +3,9 @@ Material is a growing project and will encounter changes throughout its developm
 ## 2.1.3 (In Development)
 
 * Updated default `pulseColor` to `Color.grey.base`.
-* Added `BarSize` type to dynamically set the size of the `Bar` types. 
+* Added `BarSize` type to dynamically set the size of the `Bar` types.
+* `UIImage.tintWithColor(color: UIColor)` is now `UIImage.tint(with color: UIColor)` and always returns with `.alwaysOriginal` rendering mode.
+* `UIImage.imageWithColor(color: UIColor)` is now `UIImage.image(with color: UIColor)` and always returns with `.alwaysOriginal` rendering mode.
 
 ## 2.1.2
 
