@@ -2,6 +2,8 @@ Material is a growing project and will encounter changes throughout its developm
 
 ## 2.1.3 (In Development)
 
+* Updated default `pulseColor` to `Color.grey.base`.
+
 ## 2.1.2
 
 * Updated default `pulseColor` to `Color.white`. 
