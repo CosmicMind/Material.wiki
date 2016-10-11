@@ -3,6 +3,7 @@ Material is a growing project and will encounter changes throughout its developm
 ## 2.1.3 (In Development)
 
 * Updated default `pulseColor` to `Color.grey.base`.
+* Added `BarSize` type to dynamically set the height of the `Bar` types. 
 
 ## 2.1.2
 
