@@ -1,11 +1,13 @@
 Material is a growing project and will encounter changes throughout its development. It is recommended that the Changelog be reviewed prior to updating versions.
 
-## 2.1.3 (In Development)
+## 2.2.0 (In Development)
 
 * Updated default `pulseColor` to `Color.grey.base`.
 * Added `HeightPreset` type to dynamically set the height of the `CALayer` & `UIView` types.
 * `UIImage.tintWithColor(color: UIColor)` is now `UIImage.tint(with color: UIColor)` and always returns with `.alwaysOriginal` rendering mode.
 * `UIImage.imageWithColor(color: UIColor)` is now `UIImage.image(with color: UIColor)` and always returns with `.alwaysOriginal` rendering mode.
+
+* Merged in [PR 544](https://github.com/CosmicMind/Material/pull/544#pullrequestreview-3892111), which allows for the left view to be used in the `TextField`. 
 
 ## 2.1.2
 
