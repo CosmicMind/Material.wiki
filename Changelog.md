@@ -9,6 +9,7 @@ Material is a growing project and will encounter changes throughout its developm
 * Merged in [PR 544](https://github.com/CosmicMind/Material/pull/544#pullrequestreview-3892111), which allows for the left view to be used in the `TextField`.
 * Updated the `TextField` example project to reflect [PR 544](https://github.com/CosmicMind/Material/pull/544#pullrequestreview-3892111).
 * Added `contentEdgeInsets` to `Divider`. 
+* Fixed issue where `pulse layer` was covering `Button` images when engaged.
 
 ## 2.1.2
 
