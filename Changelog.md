@@ -11,6 +11,7 @@ Material is a growing project and will encounter changes throughout its developm
 * Added `contentEdgeInsets` to `Divider`. 
 * Fixed issue where `pulse layer` was covering `Button` images when engaged.
 * For `Divider`, renamed `dividerHeight` to `dividerThickness` to accommodate alignment logic. 
+* Added SearchBar delegation methods for when text changes and for when the text has been cleared.
 
 ## 2.1.2
 
