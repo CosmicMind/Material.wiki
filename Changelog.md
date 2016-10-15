@@ -10,6 +10,7 @@ Material is a growing project and will encounter changes throughout its developm
 * Updated the `TextField` example project to reflect [PR 544](https://github.com/CosmicMind/Material/pull/544#pullrequestreview-3892111).
 * Added `contentEdgeInsets` to `Divider`. 
 * Fixed issue where `pulse layer` was covering `Button` images when engaged.
+* For `Divider`, renamed `dividerHeight` to `dividerThickness` to accommodate alignment logic. 
 
 ## 2.1.2
 
