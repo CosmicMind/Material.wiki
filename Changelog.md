@@ -1,6 +1,6 @@
 Material is a growing project and will encounter changes throughout its development. It is recommended that the Changelog be reviewed prior to updating versions.
 
-## 2.2.0 (In Development)
+## 2.2.0
 
 * Updated default `pulseColor` to `Color.grey.base`.
 * Added `HeightPreset` type to dynamically set the height of the `CALayer` & `UIView` types.
