@@ -1,5 +1,11 @@
 Material is a growing project and will encounter changes throughout its development. It is recommended that the Changelog be reviewed prior to updating versions.
 
+## 2.2.1
+
+* Fixed recursion issue with `Snackbar` and reloading.
+* issue-552: Removed extraneous @objc declarations.
+* Added `dividerContentEdgeInsets` and `dividerContentEdgeInsetsPreset` to Material+UIView extension.
+
 ## 2.2.0
 
 * Updated default `pulseColor` to `Color.grey.base`.
