@@ -1,5 +1,10 @@
 Material is a growing project and will encounter changes throughout its development. It is recommended that the Changelog be reviewed prior to updating versions.
 
+## 2.2.3 
+
+* Updated Card internals for better performance. 
+* Added sample [CardTableView](https://github.com/CosmicMind/Samples/tree/master/Graph/CardTableView).
+
 ## 2.2.2
 
 We moved all sample projects to a separate repo named [Samples](https://github.com/CosmicMind/Samples) to allow their development to be independent of the Material framework. There has been instances where we needed to update the versions of the framework to accommodate changes that only occurred in the sample projects. 
