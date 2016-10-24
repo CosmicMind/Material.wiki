@@ -1,5 +1,9 @@
 Material is a growing project and will encounter changes throughout its development. It is recommended that the Changelog be reviewed prior to updating versions.
 
+## 2.2.5
+
+* Merged in [PR-563](https://github.com/CosmicMind/Material/pull/563) for [issue-549](https://github.com/CosmicMind/Material/issues/549), where Privacy related features are not in CocoaPod subspecs. 
+
 ## 2.2.4
 
 * Fixed issue where `ImageCard` `top` and `bottom` `EdgeInsets` were not being applied correctly. 
