@@ -24,7 +24,7 @@ $ gem install cocoapods
 
 > CocoaPods 1.0.0+ is required to build Material 2.0.0+.
 
-To integrate Material into your Xcode project using CocoaPods, specify it in your `Podfile`:
+To integrate Material's core features into your Xcode project using CocoaPods, specify it in your `Podfile`:
 
 ```ruby
 source 'https://github.com/CocoaPods/Specs.git'
@@ -38,6 +38,13 @@ Then, run the following command:
 
 ```bash
 $ pod install
+```
+
+To add additional features, such as: Capture and Photos, add the following:
+
+```bash
+pod 'Material/Capture', '~> 2.0'
+pod 'Material/Photos', '~> 2.0'
 ```
 
 ## Carthage
