@@ -1,5 +1,10 @@
 Material is a growing project and will encounter changes throughout its development. It is recommended that the Changelog be reviewed prior to updating versions.
 
+## 2.3.0 (In Development)
+
+* Merged in [PR-566](https://github.com/CosmicMind/Material/pull/566) to move `CAAnimation` String constants to enum types. 
+* Renamed the `Animation` struct to `Motion`, in order to instigate the expansion of the Motion library within Material.
+
 ## 2.2.5
 
 * Merged in [PR-563](https://github.com/CosmicMind/Material/pull/563) for [issue-549](https://github.com/CosmicMind/Material/issues/549), where Privacy related features are now using CocoaPods subspecs.
