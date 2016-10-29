@@ -4,6 +4,7 @@ Material is a growing project and will encounter changes throughout its developm
 
 * Merged in [PR-566](https://github.com/CosmicMind/Material/pull/566) to move `CAAnimation` String constants to enum types. 
 * Renamed the `Animation` struct to `Motion`, in order to initiate the expansion of the Motion library within Material.
+* Fixed [issue-573](https://github.com/CosmicMind/Material/issues/573) where sample had incorrect spelling for `Material`. 
 
 ## 2.2.5
 
