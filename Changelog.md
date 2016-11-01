@@ -1,8 +1,8 @@
 Material is a growing project and will encounter changes throughout its development. It is recommended that the Changelog be reviewed prior to updating versions.
 
-## 2.3.1 (In Development)
+## 2.3.1
 
-* Added `Capture` delegation methods that notify `videoOrientation` changes.
+* Added `Capture` delegation methods that notify when `videoOrientation` changes.
 
 ## 2.3.0
 
