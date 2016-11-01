@@ -1,12 +1,13 @@
 Material is a growing project and will encounter changes throughout its development. It is recommended that the Changelog be reviewed prior to updating versions.
 
-## 2.3.0 (In Development)
+## 2.3.0
 
 * Merged in [PR-566](https://github.com/CosmicMind/Material/pull/566) to move `CAAnimation` String constants to enum types. 
 * Renamed the `Animation` struct to `Motion`, in order to initiate the expansion of the Motion library within Material.
 * Fixed [issue-573](https://github.com/CosmicMind/Material/issues/573) where sample had incorrect spelling for `Material`. 
 * Updated `Bar` type layout mathematics.
 * Updated `FabButton` default `backgroundColor` to `white`. 
+* Updated `Capture` API with [sample project](https://github.com/CosmicMind/Samples/tree/master/Material/Programmatic/CaptureController).
 
 ## 2.2.5
 
