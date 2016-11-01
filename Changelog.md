@@ -1,5 +1,9 @@
 Material is a growing project and will encounter changes throughout its development. It is recommended that the Changelog be reviewed prior to updating versions.
 
+## 2.3.1 (In Development)
+
+* Added `Capture` delegation methods that notify `videoOrientation` changes.
+
 ## 2.3.0
 
 * Merged in [PR-566](https://github.com/CosmicMind/Material/pull/566) to move `CAAnimation` String constants to enum types. 
