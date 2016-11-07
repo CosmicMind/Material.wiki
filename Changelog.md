@@ -1,9 +1,10 @@
 Material is a growing project and will encounter changes throughout its development. It is recommended that the Changelog be reviewed prior to updating versions.
 
-## 2.3.3 (In Development)
+## 2.3.3
 
 * [issue-568](https://github.com/CosmicMind/Material/issues/568): fixed issue where `placeholderActiveColor` was not being set correctly when `TextField` was in an active state.
 * [issue-568](https://github.com/CosmicMind/Material/issues/568): fixed issue where setting `text` to `nil` broke the `TextField` layout.
+* [issue-581](https://github.com/CosmicMind/Material/issues/568): Added `UIImage.blur` extension. 
 
 ## 2.3.2
 
