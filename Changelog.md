@@ -1,5 +1,9 @@
 Material is a growing project and will encounter changes throughout its development. It is recommended that the Changelog be reviewed prior to updating versions.
 
+## 2.3.4
+
+* [issue-588](https://github.com/CosmicMind/Material/issues/588): Fixed GridAxis memory leak issue.
+
 ## 2.3.3
 
 * [issue-568](https://github.com/CosmicMind/Material/issues/568): fixed issue where `placeholderActiveColor` was not being set correctly when `TextField` was in an active state.
