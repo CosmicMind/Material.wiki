@@ -1,5 +1,9 @@
 Material is a growing project and will encounter changes throughout its development. It is recommended that the Changelog be reviewed prior to updating versions.
 
+## 2.3.5 
+
+* [issue-591](https://github.com/CosmicMind/Material/issues/591): Fixed blur calculation complexity for Carthage compilation. 
+
 ## 2.3.4
 
 * [issue-588](https://github.com/CosmicMind/Material/issues/588): Fixed GridAxis memory leak issue.
