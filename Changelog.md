@@ -2,7 +2,7 @@ Material is a growing project and will encounter changes throughout its developm
 
 ## 2.3.5 
 
-* [issue-591](https://github.com/CosmicMind/Material/issues/591): Fixed blur calculation complexity for Carthage compilation. 
+* [issue-591](https://github.com/CosmicMind/Material/issues/591): Fixed `blur` calculation complexity for `Carthage` compilation. 
 
 ## 2.3.4
 
