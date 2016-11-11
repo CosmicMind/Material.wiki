@@ -1,5 +1,9 @@
 Material is a growing project and will encounter changes throughout its development. It is recommended that the Changelog be reviewed prior to updating versions.
 
+## 2.3.8
+
+* [issue-588](https://github.com/CosmicMind/Material/issues/588): removed memory leaks that surround Grid
+
 ## 2.3.7
 
 * [issue-592](https://github.com/CosmicMind/Material/issues/592): fixed `NavigationDrawerController` regression, where transitioning the `rootViewController` would go behind the `contentViewController`.
