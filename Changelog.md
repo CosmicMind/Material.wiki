@@ -3,6 +3,8 @@ Material is a growing project and will encounter changes throughout its developm
 ## 2.3.8 (In Development)
 
 * [issue-588](https://github.com/CosmicMind/Material/issues/588): removed memory leaks that surround Grid
+* `Grid` is now a struct from a class type. 
+* `Divider` is now a struct from a class type.
 
 ## 2.3.7
 
