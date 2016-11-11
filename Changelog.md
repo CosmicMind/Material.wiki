@@ -1,6 +1,6 @@
 Material is a growing project and will encounter changes throughout its development. It is recommended that the Changelog be reviewed prior to updating versions.
 
-## 2.3.8
+## 2.3.8 (In Development)
 
 * [issue-588](https://github.com/CosmicMind/Material/issues/588): removed memory leaks that surround Grid
 
