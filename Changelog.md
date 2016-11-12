@@ -2,7 +2,7 @@ Material is a growing project and will encounter changes throughout its developm
 
 ## 2.3.8
 
-* [issue-588](https://github.com/CosmicMind/Material/issues/588): removed memory leaks that surround Grid
+* [issue-588](https://github.com/CosmicMind/Material/issues/588): removed memory leaks that surround Grid.
 * `Grid` is now a struct from a class type. 
 * `Divider` is now a struct from a class type.
 * `Pulse` is now a struct and views that have pulse now conform to the `Pulseable` protocol. 
