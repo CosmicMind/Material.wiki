@@ -1,5 +1,9 @@
 Material is a growing project and will encounter changes throughout its development. It is recommended that the Changelog be reviewed prior to updating versions.
 
+## 2.3.10
+
+[issue-583](https://github.com/CosmicMind/Material/issues/583): Fixed issue where `TextField.detail` was not being displayed unless it was set upon preparation time. 
+
 ## 2.3.9
 
 * [issue-584](https://github.com/CosmicMind/Material/issues/584): Added enum types for `Device.model` value.
