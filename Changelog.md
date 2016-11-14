@@ -4,6 +4,7 @@ Material is a growing project and will encounter changes throughout its developm
 
 * [issue-584](https://github.com/CosmicMind/Material/issues/584): Added enum types for `Device.model` value.
 * Divided `Device` into `Application`, `Device`, and `Screen`. This is for expansion of their APIs. 
+* Fixed issue where `NavigationDrawer` and `RootController` types would conflict when showing the statusBar.
 
 ## 2.3.8
 
