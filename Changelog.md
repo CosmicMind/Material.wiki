@@ -1,6 +1,6 @@
 Material is a growing project and will encounter changes throughout its development. It is recommended that the Changelog be reviewed prior to updating versions.
 
-## 2.3.9 (In Development)
+## 2.3.9
 
 * [issue-584](https://github.com/CosmicMind/Material/issues/584): Added enum types for `Device.model` value.
 * Divided `Device` into `Application`, `Device`, and `Screen`. This is for expansion of their APIs. 
