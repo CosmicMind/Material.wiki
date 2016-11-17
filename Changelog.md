@@ -2,7 +2,7 @@ Material is a growing project and will encounter changes throughout its developm
 
 ## 2.3.12 (In Development)
 
-* Updates `MotionBasic.translation*` to `MotionBasic.translate*`. 
+* Updates `Motion.translation*` to `Motion.translate*`. 
 
 ## 2.3.11
 
