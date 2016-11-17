@@ -1,5 +1,9 @@
 Material is a growing project and will encounter changes throughout its development. It is recommended that the Changelog be reviewed prior to updating versions.
 
+## 2.3.12 (In Development)
+
+* Updates `MotionBasic.translation*` to `MotionBasic.translate*`. 
+
 ## 2.3.11
 
 * [issue-600](https://github.com/CosmicMind/Material/issues/600): Fixed issue where `Carthage` was not able to build due to failing to recognize the `NavigationDrawerController` gesture recognizer.
