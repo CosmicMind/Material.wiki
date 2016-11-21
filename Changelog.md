@@ -1,5 +1,9 @@
 Material is a growing project and will encounter changes throughout its development. It is recommended that the Changelog be reviewed prior to updating versions.
 
+## 2.3.14
+
+* Fixed an issue where iOS animations with `Motion` were not correctly writing their end value using `CAAnimationDelegate`.
+
 ## 2.3.13
 
 * Fixed an issue where the `NavigationBar.backButton` was not placed at the most left position when present.
