@@ -1,5 +1,9 @@
 Material is a growing project and will encounter changes throughout its development. It is recommended that the Changelog be reviewed prior to updating versions.
 
+## 2.3.16
+
+* Minor updates to `Card` types for code clarity. 
+
 ## 2.3.15
 
 * Fixed issue where `ImageCard` was not ordering the `UIImageView` behind the `Toolbar` correctly.
