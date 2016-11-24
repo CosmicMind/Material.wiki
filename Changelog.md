@@ -2,7 +2,7 @@ Material is a growing project and will encounter changes throughout its developm
 
 ## 2.3.18
 
-- [issue-610](https://github.com/CosmicMind/Material/issues/610): Fixed issue where the `RootController.rootViewController` was not transitioning correctly when using certain UIViewController types. 
+* [issue-610](https://github.com/CosmicMind/Material/issues/610): Fixed issue where the `RootController.rootViewController` was not transitioning correctly when using certain UIViewController types. 
 
 ## 2.3.17
 
