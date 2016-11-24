@@ -1,5 +1,10 @@
 Material is a growing project and will encounter changes throughout its development. It is recommended that the Changelog be reviewed prior to updating versions.
 
+## 2.3.17
+
+* Added the ability to modify the `contentViewAlignment` of a `NavigationItem` dynamically. 
+* Renamed the `ContentViewAlignment.any` value to `ContentViewAlignment.full`. 
+
 ## 2.3.16
 
 * Minor updates to `Card` types for code clarity. 
