@@ -1,5 +1,9 @@
 Material is a growing project and will encounter changes throughout its development. It is recommended that the Changelog be reviewed prior to updating versions.
 
+## 2.3.18
+
+- [issue-610](https://github.com/CosmicMind/Material/issues/610): Fixed issue where the `RootController.rootViewController` was not transitioning correctly when using certain UIViewController types. 
+
 ## 2.3.17
 
 * Added the ability to modify the `contentViewAlignment` of a `NavigationItem` dynamically. 
