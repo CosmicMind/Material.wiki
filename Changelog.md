@@ -3,6 +3,7 @@ Material is a growing project and will encounter changes throughout its developm
 ## 2.3.21
 
 * [issue-612](https://github.com/CosmicMind/Material/issues/612): Fixed issue where SnackbarController was not resizing correctly.
+* [issue-615](https://github.com/CosmicMind/Material/issues/615): Added `snackbarEdgeInsets` and `snackbarEdgeInsetsPreset` to position the `Snackbar` from the `SnackbarController's` edges.
 
 ## 2.3.20
 
