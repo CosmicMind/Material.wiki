@@ -2,7 +2,7 @@ Material is a growing project and will encounter changes throughout its developm
 
 ## 2.4.1 (In Development)
 
-* [issue-624](https://github.com/CosmicMind/Material/issues/624): Updated `Switch` control to only call the delegation method when the control is updated through a user interaction
+* [issue-624](https://github.com/CosmicMind/Material/issues/624): Updated `Switch` control to only call the delegation method when the control is updated through a user interaction.
 
 ## 2.4.0
 
