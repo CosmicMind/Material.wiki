@@ -4,6 +4,7 @@ Material is a growing project and will encounter changes throughout its developm
 
 * [issue-624](https://github.com/CosmicMind/Material/issues/624): Updated `Switch` control to only call the delegation method when the control is updated through a user interaction.
 * [issue-630](https://github.com/CosmicMind/Material/issues/630): Added `Reminders` and `RemindersController`.
+* Added `isDividerHidden` boolean property to hide and show the `Divider` line for the `Material+UIView` extension.
 
 ## 2.4.0
 
