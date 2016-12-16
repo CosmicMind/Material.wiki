@@ -2,6 +2,7 @@ Material is a growing project and will encounter changes throughout its developm
 
 ## 2.4.1 (In Development)
 
+* [issue-194](https://github.com/CosmicMind/Material/issues/194): Fixed an issue where hitTest was failing after translation animation.
 * [issue-624](https://github.com/CosmicMind/Material/issues/624): Updated `Switch` control to only call the delegation method when the control is updated through a user interaction.
 * Renamed `Switch.on` to `Switch.isOn`. 
 * Removed `Switch.setOn` function.
