@@ -1,9 +1,9 @@
 Material is a growing project and will encounter changes throughout its development. It is recommended that the Changelog be reviewed prior to updating versions.
 
-## 2.4.1 (In Development)
+## 2.4.1
 
 * [issue-194](https://github.com/CosmicMind/Material/issues/194): Fixed an issue where hitTest was failing after translation animation.
-* [issue-624](https://github.com/CosmicMind/Material/issues/624): Updated `Switch` control to only call the delegation method when the control is updated through a user interaction.
+* [issue-624](https://github.com/CosmicMind/Material/issues/624): Updated `Switch` & `TabBar` control to only call the delegation methods when the control is updated through a user interaction.
 * Renamed `Switch.on` to `Switch.isOn`. 
 * Removed `Switch.setOn` function.
 * [issue-630](https://github.com/CosmicMind/Material/issues/630): Added `Reminders` and `RemindersController`.
