@@ -1,5 +1,9 @@
 Material is a growing project and will encounter changes throughout its development. It is recommended that the Changelog be reviewed prior to updating versions.
 
+## 2.4.2 (In Development)
+
+* Fixed double `Menu.hitTest` call that was causing the delegation method to be fired more than once.
+
 ## 2.4.1
 
 * [issue-194](https://github.com/CosmicMind/Material/issues/194): Fixed an issue where hitTest was failing after translation animation.
