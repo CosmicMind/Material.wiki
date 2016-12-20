@@ -3,6 +3,7 @@ Material is a growing project and will encounter changes throughout its developm
 ## 2.4.2 (In Development)
 
 * Fixed double `Menu.hitTest` call that was causing the delegation method to be fired more than once.
+* Updated `Toolbar.title` and `Toolbar.detail` to be `@IBInspectable`.
 
 ## 2.4.1
 
