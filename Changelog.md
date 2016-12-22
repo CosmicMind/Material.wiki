@@ -4,7 +4,8 @@ Material is a growing project and will encounter changes throughout its developm
 
 * Renamed `FabButton` to `FABButton`. 
 * Moved `Menu` to a subclass `FABMenu`. 
-
+* Moved `MenuController` to subclass `FABMenuController`. 
+* Added `FABToToolbarController`
 
 ## 2.4.3
 
