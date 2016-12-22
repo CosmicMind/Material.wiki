@@ -1,5 +1,9 @@
 Material is a growing project and will encounter changes throughout its development. It is recommended that the Changelog be reviewed prior to updating versions.
 
+## 2.4.3
+
+* [issue-643](https://github.com/CosmicMind/Material/issues/643): Fixed an issue where `Layout` was not anchoring correctly for `View` subclasses.
+
 ## 2.4.2
 
 * Fixed double `Menu.hitTest` call that was causing the delegation method to be fired more than once.
