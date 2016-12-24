@@ -9,7 +9,7 @@ Material is a growing project and will encounter changes throughout its developm
 
 ## 2.4.4
 
-* [issue-644](https://github.com/CosmicMind/Material/issues/644): Fixed issue where where `Switch.isOn` and `Switch.switchState` were not updating correctly.
+* [issue-644](https://github.com/CosmicMind/Material/issues/644): Fixed issue where `Switch.isOn` and `Switch.switchState` were not updating correctly.
 
 ## 2.4.3
 
