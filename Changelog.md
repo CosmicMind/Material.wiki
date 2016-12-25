@@ -7,6 +7,8 @@ Material is a growing project and will encounter changes throughout its developm
 * Moved `MenuController` to subclass `FABMenuController`. 
 * Added `FABToToolbarController`.
 * Renamed `MenuItem` to `FABMenuItem`. 
+* Renamed `Pulse` to `PulseMotion`. 
+* Added `SpringMotion`. 
 
 ## 2.4.4
 
