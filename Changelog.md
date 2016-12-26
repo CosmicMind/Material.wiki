@@ -6,6 +6,7 @@ Material is a growing project and will encounter changes throughout its developm
 * Moved `Menu` to a subclass `FABMenu`. 
 * Moved `MenuController` to subclass `FABMenuController`. 
 * Added `FABToToolbarController`.
+* Added `FABMenuBacking` enum type to set a `blur` or `fade` for the opened `FABMenu` state using a `FABMenuController`.
 * Renamed `MenuItem` to `FABMenuItem`. 
 * Renamed `Pulse` to `PulseMotion` and `Pulseable` to `PulseableMotion`. 
 * Added `SpringMotion` and `SpringableMotion`. 
