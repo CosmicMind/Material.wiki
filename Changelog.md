@@ -11,6 +11,10 @@ Material is a growing project and will encounter changes throughout its developm
 * Renamed `Pulse` to `PulseMotion` and `Pulseable` to `PulseableMotion`. 
 * Added `SpringMotion` and `SpringableMotion`. 
 
+## 2.4.6
+
+* [issue-640](https://github.com/CosmicMind/Material/issues/640): Fixed an issue where `TextField` was not laying out correctly when setting the text programmatically. 
+
 ## 2.4.5
 
 * [issue-646](https://github.com/CosmicMind/Material/issues/646): Fixed an issue where calling `TextField.becomeFirstResponder` in `viewDidLoad` would cause a layout issue.
