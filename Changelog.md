@@ -3,13 +3,14 @@ Material is a growing project and will encounter changes throughout its developm
 ## 2.5.0 (In Development)
 
 * Renamed `FabButton` to `FABButton`. 
-* Moved `Menu` to a subclass `FABMenu`. 
-* Moved `MenuController` to subclass `FABMenuController`. 
+* Moved `Menu` to `FABMenu`. 
+* Moved `MenuController` to `FABMenuController`. 
 * Added `FABToToolbarController`.
 * Added `FABMenuBacking` enum type to set a `blur` or `fade` for the opened `FABMenu` state using a `FABMenuController`.
 * Renamed `MenuItem` to `FABMenuItem`. 
-* Renamed `Pulse` to `PulseMotion` and `Pulseable` to `PulseableMotion`. 
-* Added `SpringMotion` and `SpringableMotion`. 
+* Renamed `Pulse` to `PulseMotion`. 
+* Added `SpringMotion` animation API.
+* Added new `Menu` component. 
 * [issue-641](https://github.com/CosmicMind/Material/issues/641): Added a new `PulseAnimation.tap` type, which has an instant feedback response when tapping.
 
 ## 2.4.6
