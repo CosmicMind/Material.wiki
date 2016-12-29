@@ -10,6 +10,7 @@ Material is a growing project and will encounter changes throughout its developm
 * Renamed `MenuItem` to `FABMenuItem`. 
 * Renamed `Pulse` to `PulseMotion` and `Pulseable` to `PulseableMotion`. 
 * Added `SpringMotion` and `SpringableMotion`. 
+* [issue-641](https://github.com/CosmicMind/Material/issues/641): Added a new `PulseAnimation.tap` type, which has an instant feedback response when tapping.
 
 ## 2.4.6
 
