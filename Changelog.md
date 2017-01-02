@@ -13,6 +13,7 @@ Material is a growing project and will encounter changes throughout its developm
 * Added new `Menu` component. 
 * [issue-641](https://github.com/CosmicMind/Material/issues/641): Added a new `PulseAnimation.tap` type, which has an instant feedback response when tapping.
 * Added `BottomSheetController`. 
+* Added `CollectionViewCard`.
 
 ## 2.4.6
 
