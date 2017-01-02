@@ -4,8 +4,7 @@ Material is a growing project and will encounter changes throughout its developm
 
 * Renamed `FabButton` to `FABButton`. 
 * Moved `Menu` to `FABMenu`. 
-* Moved `MenuController` to `FABMenuController`. 
-* Added `FABToToolbarController`.
+* Moved `MenuController` to `FABMenuController`.
 * Added `FABMenuBacking` enum type to set a `blur` or `fade` for the opened `FABMenu` state using a `FABMenuController`.
 * Renamed `MenuItem` to `FABMenuItem`. 
 * Renamed `Pulse` to `PulseMotion`. 
