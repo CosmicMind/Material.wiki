@@ -13,6 +13,9 @@ Material is a growing project and will encounter changes throughout its developm
 * [issue-641](https://github.com/CosmicMind/Material/issues/641): Added a new `PulseAnimation.tap` type, which has an instant feedback response when tapping.
 * Added `BottomSheetController`. 
 * Added `CollectionViewCard`.
+* Updated `Toolbar.display` to `Toolbar.toolbarDisplay`.
+* Updated `SearchBar.display` to `SearchBar.searchBarDisplay`.
+* Added `StatusBar.statusBarDisplay`.
 
 ## 2.4.6
 
