@@ -23,7 +23,7 @@ Material is a growing project and will encounter changes throughout its developm
 
 ## 2.4.7
 
-* Updated README. 
+* Updated README release dates. 
 
 ## 2.4.6
 
