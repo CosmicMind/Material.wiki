@@ -16,6 +16,7 @@ Material is a growing project and will encounter changes throughout its developm
 * Updated `Toolbar.display` to `Toolbar.toolbarDisplay`.
 * Updated `SearchBar.display` to `SearchBar.searchBarDisplay`.
 * Added `StatusBar.statusBarDisplay`.
+* Added `MotionAnimation` enum type and helper methods to `CALayer` and `UIView` as extensions.
 
 ## 2.4.8 
 
