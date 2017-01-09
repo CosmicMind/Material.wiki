@@ -17,6 +17,10 @@ Material is a growing project and will encounter changes throughout its developm
 * Updated `SearchBar.display` to `SearchBar.searchBarDisplay`.
 * Added `StatusBar.statusBarDisplay`.
 
+## 2.4.7
+
+* Updated README. 
+
 ## 2.4.6
 
 * [issue-640](https://github.com/CosmicMind/Material/issues/640): Fixed an issue where `TextField` was not laying out correctly when setting the text programmatically. 
