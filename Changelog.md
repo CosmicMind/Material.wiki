@@ -18,6 +18,10 @@ Material is a growing project and will encounter changes throughout its developm
 * Added `StatusBar.statusBarDisplay`.
 * Added `MotionAnimation` enum type and helper methods to `CALayer` and `UIView` as extensions.
 
+## 2.4.9
+
+* [issue-655](https://github.com/CosmicMind/Material/issues/655): Updated date for release in README to 2017.
+
 ## 2.4.8 
 
 * [issue-653](https://github.com/CosmicMind/Material/issues/653): Fixed a `TextField` issue where the animation was not correctly responding to a programmatic text update.
