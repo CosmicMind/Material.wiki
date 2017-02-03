@@ -18,6 +18,10 @@ Material is a growing project and will encounter changes throughout its developm
 * Added `StatusBar.statusBarDisplay`.
 * Added `MotionAnimation` enum type and helper methods to `CALayer` and `UIView` as extensions.
 
+## 2.4.12
+
+* [issue-676](https://github.com/CosmicMind/Material/issues/676): Fixed an issue where `Card` types were not adjusting size correctly when using `UILabels`.
+
 ## 2.4.11
 
 * [issue-658](https://github.com/CosmicMind/Material/issues/658): Added `TextFieldPlaceholderAnimation` enum type to enable `TextField` to have different animations.
