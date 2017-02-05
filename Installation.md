@@ -1,19 +1,3 @@
-## Example Projects
-
-1. Open the Material workspace in the Examples directory.
-
-2. Compile the Material.framework project by choosing the scheme in the Xcode navigation bar. The device needs to be on Generic Device, or an actual iOS device, not simulator.
-
-3. Click on the project you want to run in the examples directory.
-
-4. Open the 'General' page in the project inspector.
-
-5. Go to Embedded Binaries, and add the Material.framework binary.
-
-6. Choose the project scheme in the top navigation bar that you want to run.
-
-7. Press run.
-
 ## CocoaPods
 
 [CocoaPods](http://cocoapods.org) is a dependency manager for Cocoa projects. You can install it with the following command:
