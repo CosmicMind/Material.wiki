@@ -18,6 +18,10 @@ Material is a growing project and will encounter changes throughout its developm
 * Added `StatusBar.statusBarDisplay`.
 * Added `MotionAnimation` enum type and helper methods to `CALayer` and `UIView` as extensions.
 
+## 2.4.15
+
+* Fixed an issue where the `Card` was not displaying the `contentView` and `presenterView` correctly on initial load.
+
 ## 2.4.14 
 
 * Added missing `UIView` properties to `Material+UIView` extension that are used in the [Motion](https://github.com/CosmicMind/Motion) [PhotoCollection](https://github.com/CosmicMind/Samples/tree/master/Motion/PhotoCollection) sample. 
