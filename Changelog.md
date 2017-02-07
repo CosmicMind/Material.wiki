@@ -20,7 +20,7 @@ Material is a growing project and will encounter changes throughout its developm
 
 ## 2.4.14 
 
-* Added missing `UIView` properties to `Material+UIView` extension that are using in the [Motion](https://github.com/CosmicMind/Motion) [PhotoCollection](https://github.com/CosmicMind/Samples/tree/master/Motion/PhotoCollection) sample. 
+* Added missing `UIView` properties to `Material+UIView` extension that are used in the [Motion](https://github.com/CosmicMind/Motion) [PhotoCollection](https://github.com/CosmicMind/Samples/tree/master/Motion/PhotoCollection) sample. 
 
 ## 2.4.13
 
