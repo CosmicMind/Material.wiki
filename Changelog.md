@@ -18,6 +18,14 @@ Material is a growing project and will encounter changes throughout its developm
 * Added `StatusBar.statusBarDisplay`.
 * Added `MotionAnimation` enum type and helper methods to `CALayer` and `UIView` as extensions.
 
+## 2.4.18
+
+* Removed macOS support. 
+
+## 2.4.17
+
+* Updated Material.podspec to fix potential macOS issue.
+
 ## 2.4.16
 
 * [issue-678](https://github.com/CosmicMind/Material/issues/678): Fixed issue where `Card` was incorrectly displaying its `contentView`.
