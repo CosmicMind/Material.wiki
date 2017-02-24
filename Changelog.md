@@ -18,6 +18,10 @@ Material is a growing project and will encounter changes throughout its developm
 * Added `StatusBar.statusBarDisplay`.
 * Added `MotionAnimation` enum type and helper methods to `CALayer` and `UIView` as extensions.
 
+## 2.4.19
+
+* [issue-692](https://github.com/CosmicMind/Material/issues/692): Fixed issue where Carthage was failing to build the macOS target for Material.
+
 ## 2.4.18
 
 * Removed macOS support. 
