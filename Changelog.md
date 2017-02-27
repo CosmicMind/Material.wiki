@@ -1,22 +1,19 @@
 Material is a growing project and will encounter changes throughout its development. It is recommended that the Changelog be reviewed prior to updating versions.
 
-## 2.5.0 (In Development)
+## 2.5.0
 
 * Renamed `FabButton` to `FABButton`. 
 * Moved `Menu` to `FABMenu`. 
 * Moved `MenuController` to `FABMenuController`.
 * Added `FABMenuBacking` enum type to set a `blur` or `fade` for the opened `FABMenu` state using a `FABMenuController`.
 * Renamed `MenuItem` to `FABMenuItem`. 
-* Renamed `Pulse` to `PulseMotion`. 
-* Added `SpringMotion` animation API.
-* Added new `Menu` component. 
+* Added `SpringAnimation` animation API.
 * [issue-641](https://github.com/CosmicMind/Material/issues/641): Added a new `PulseAnimation.tap` type, which has an instant feedback response when tapping.
-* Added `BottomSheetController`. 
-* Added `CollectionViewCard`.
 * Updated `Toolbar.display` to `Toolbar.toolbarDisplay`.
 * Updated `SearchBar.display` to `SearchBar.searchBarDisplay`.
 * Added `StatusBar.statusBarDisplay`.
 * Added `MotionAnimation` enum type and helper methods to `CALayer` and `UIView` as extensions.
+* Added [Motion](https://github.com/CosmicMind/Motion) to Material.
 
 ## 2.4.19
 
