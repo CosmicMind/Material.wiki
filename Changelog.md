@@ -1,5 +1,10 @@
 Material is a growing project and will encounter changes throughout its development. It is recommended that the Changelog be reviewed prior to updating versions.
 
+## 2.5.1
+
+* [issue-681](https://github.com/CosmicMind/Material/issues/681): Fixed regression where `NavigationBar` was not properly setting the background color. 
+* Fixed issue where transitions using `UINavigationController` would sometimes flicker.
+
 ## 2.5.0
 
 * Renamed `FabButton` to `FABButton`. 
