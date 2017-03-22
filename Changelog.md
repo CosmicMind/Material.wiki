@@ -5,6 +5,7 @@ Material is a growing project and will encounter changes throughout its developm
 * [issue-704](https://github.com/CosmicMind/Material/issues/704): Fixed an issue where `TextView.clipsToBounds` was revealing the scrollable text. 
 * [issue-663](https://github.com/CosmicMind/Material/issues/663): Added the ability to add insets for the `TextView`.
 * [issue-598](https://github.com/CosmicMind/Material/issues/598): Added a placeholder to the `TextView`. 
+* Removed `Editor` and added all the necessary functionality in `TextView`. 
 
 ## 2.5.2
 
