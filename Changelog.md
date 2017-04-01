@@ -1,5 +1,9 @@
 Material is a growing project and will encounter changes throughout its development. It is recommended that the Changelog be reviewed prior to updating versions.
 
+## 2.6.3 
+
+* Fixed an issue where using child view controllers would break `presenting` and `dismissing` transition animations. 
+
 ## 2.6.2
 
 * [issue-608](https://github.com/CosmicMind/Material/issues/608): Updated `PageTabBarController` to allow programmatic selection of the current index using the `selectedIndex` property. 
