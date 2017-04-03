@@ -1,5 +1,9 @@
 Material is a growing project and will encounter changes throughout its development. It is recommended that the Changelog be reviewed prior to updating versions.
 
+## 2.6.4 (Development)
+
+* [pr-707](https://github.com/CosmicMind/Material/pull/707): Moved the `statusBarStyle` extension to `NavigationController` from `UINavigationController`. 
+
 ## 2.6.3 
 
 * Fixed an issue where using child view controllers would break `presenting` and `dismissing` transition animations. 
