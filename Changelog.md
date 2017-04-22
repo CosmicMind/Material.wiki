@@ -4,7 +4,7 @@ Material is a growing project and will encounter changes throughout its developm
 
 * [pr-662](https://github.com/CosmicMind/Material/pull/662): Added the ability to set a text inset for a `TextField`. 
 * [pr-707](https://github.com/CosmicMind/Material/pull/707): Moved the `statusBarStyle` extension to `NavigationController` from `UINavigationController`. 
-* Updated `Display` to `DisplayStyle` and renamed corresponding properties, in `RootController` types. 
+* Updated `Display` to `DisplayStyle` and renamed corresponding properties, in `ToolbarController`, `StatusBarController`, `SearchBarController`, and `CaptureController`. 
 
 ## 2.6.3 
 
