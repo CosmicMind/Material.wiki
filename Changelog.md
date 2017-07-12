@@ -1,5 +1,3 @@
-Material is a growing project and will encounter changes throughout its development. It is recommended that the Changelog be reviewed prior to updating versions.
-
 ## 2.7.0 (Development)
 
 * [pr-662](https://github.com/CosmicMind/Material/pull/662): Added the ability to set a text inset for a `TextField`. 
