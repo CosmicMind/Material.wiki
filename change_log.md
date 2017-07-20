@@ -1,15 +1,15 @@
 ## 2.7.0
 
+* Added [Motion](https://github.com/CosmicMind/Motion) framework to Material as new animation and transitions library.
+* Removed `Capture`.
+* Removed `PhotoLibrary`. 
+* Removed `Reminders`.
 * [issue-809](https://github.com/CosmicMind/Material/issues/809): Fixed detailTextLabel visibility issue.
 * [issue-797](https://github.com/CosmicMind/Material/issues/797): Added `back button` hiding features to `NavigationController`.
 * [issue-552](https://github.com/CosmicMind/Material/issues/552): Fixed `@objc` declaration issues.
 * [pr-662](https://github.com/CosmicMind/Material/pull/662): Added the ability to set a text inset for a `TextField`. 
 * [pr-707](https://github.com/CosmicMind/Material/pull/707): Moved the `statusBarStyle` extension to `NavigationController` from `UINavigationController`. 
 * Updated `Display` to `DisplayStyle` and renamed corresponding properties, in `ToolbarController`, `StatusBarController`, `SearchBarController`, `CaptureController`, and `ImageCard`. 
-* Added [Motion](https://github.com/CosmicMind/Motion) framework to Material as new animation and transitions library.
-* Removed `Capture`.
-* Removed `PhotoLibrary`. 
-* Removed `Reminders`.
 
 ## 2.6.3 
 
