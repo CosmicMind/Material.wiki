@@ -24,13 +24,6 @@ Then, run the following command:
 $ pod install
 ```
 
-To add additional features, such as: Capture and Photos, add the following:
-
-```bash
-pod 'Material/Capture', '~> 2.0'
-pod 'Material/Photos', '~> 2.0'
-```
-
 ## Carthage
 
 Carthage is a decentralized dependency manager that builds your dependencies and provides you with binary frameworks.
