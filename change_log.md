@@ -1,3 +1,7 @@
+## 2.7.1
+
+* [issue-811](https://github.com/CosmicMind/Material/issues/811): Removed scrollable TabBar style, until feature is ready.
+
 ## 2.7.0
 
 * Added [Motion](https://github.com/CosmicMind/Motion) framework to Material as new animation and transitions library.
