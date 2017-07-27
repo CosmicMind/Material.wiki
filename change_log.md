@@ -1,6 +1,6 @@
 ## 2.8.0
 
-Removed PageTabBar and added the TabsController. Now removing the following issues and feature requests:
+Removed PageTabBarController and added the TabsController. Now removing the following issues and feature requests:
 
 * [issue-642](https://github.com/CosmicMind/Material/issues/642)
 * [issue-742](https://github.com/CosmicMind/Material/issues/742)
