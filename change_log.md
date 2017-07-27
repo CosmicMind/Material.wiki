@@ -1,3 +1,14 @@
+## 2.8.0
+
+Removed PageTabBar and added the TabsController. Now removing the following issues and feature requests:
+
+* [issue-642](https://github.com/CosmicMind/Material/issues/642)
+* [issue-742](https://github.com/CosmicMind/Material/issues/742)
+* [issue-768](https://github.com/CosmicMind/Material/issues/768)
+* [issue-605](https://github.com/CosmicMind/Material/issues/605)
+* [issue-743](https://github.com/CosmicMind/Material/issues/743)
+* [issue-619](https://github.com/CosmicMind/Material/issues/619)
+
 ## 2.7.1
 
 * [issue-811](https://github.com/CosmicMind/Material/issues/811): Removed scrollable TabBar style, until feature is ready.
