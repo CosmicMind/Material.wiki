@@ -1,3 +1,7 @@
+## 2.8.1
+
+* [issue-815](https://github.com/CosmicMind/Material/issues/815): Fixed the TabBar line alignment issue when rotating the device orientation. 
+
 ## 2.8.0
 
 Removed PageTabBarController and added the TabsController. Now removing the following issues and feature requests:
