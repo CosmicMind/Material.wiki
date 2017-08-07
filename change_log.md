@@ -2,6 +2,7 @@
 
 * Replaced `RootController` with `TransitionController`.
 * Updated CharacterAttribute API. 
+* Added Chips - alpha phase.
 
 ## 2.8.1
 
