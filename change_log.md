@@ -1,3 +1,8 @@
+## 2.9.0 (In Development)
+
+* Replaced `RootController` with `TransitionController`.
+* Updated CharacterAttribute API. 
+
 ## 2.8.1
 
 * [issue-815](https://github.com/CosmicMind/Material/issues/815): Fixed the TabBar line alignment issue when rotating the device orientation. 
