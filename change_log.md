@@ -3,6 +3,7 @@
 * Replaced `RootController` with `TransitionController`.
 * Updated CharacterAttribute API. 
 * Added Chips - alpha phase.
+* [issue-824](https://github.com/CosmicMind/Material/issues/824): Fixed issue where `TabBar` line alignment was not correctly animating when initial engaged.
 
 ## 2.8.1
 
