@@ -1,3 +1,8 @@
+## 2.9.1 (In Development)
+
+* Renamed `TabsController` to `TabBarController`.
+* Renamed `ChipsController` to `ChipBarController`.
+
 ## 2.9.0
 
 * Replaced `RootController` with `TransitionController`.
