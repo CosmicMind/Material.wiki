@@ -1,4 +1,4 @@
-## 2.9.0 (In Development)
+## 2.9.0
 
 * Replaced `RootController` with `TransitionController`.
 * Updated CharacterAttribute API. 
