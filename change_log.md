@@ -1,7 +1,8 @@
-## 2.9.1 (In Development)
+## 2.9.1
 
 * Renamed `TabsController` to `TabBarController`.
 * Renamed `ChipsController` to `ChipBarController`.
+* [issue-832](https://github.com/CosmicMind/Material/issues/832): Fixed issue where `TabBar` line was incorrectly laying out.
 
 ## 2.9.0
 
