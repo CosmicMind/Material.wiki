@@ -4,6 +4,13 @@
 
 Welcome to **Material,** a Material Design library used to create beautiful applications. Material's animation system has been completely reworked to take advantage of [Motion](https://github.com/CosmicMind/Motion), a library dedicated to animations and transitions.
 
+## Help Material Provide More
+
+Hi, I'd like to personally thank everyone who has helped Material grow to an awesome and fun technology for all. To further grow and take our products to the next stage, it would be appreciated if we can all help and share the costs. A small donation would go a very long way for everyone. Thank you, Daniel Dahan
+
+[![paypal](https://www.paypalobjects.com/en_US/i/btn/btn_donate_SM.gif)](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=9D6MURMLLUNQ2)
+![PayPal Pixel](https://www.paypalobjects.com/en_US/i/scr/pixel.gif)
+
 ## Photos Sample
 
 Take a look at a sample [Photos](https://github.com/CosmicMind/Samples/tree/master/Projects/Programmatic/Photos) project to get started.
@@ -28,7 +35,6 @@ Take a look at [Sample Projects](https://github.com/CosmicMind/Samples) to get y
 - [x] TextField
 - [X] Snackbar
 - [x] TabBar
-- [x] Tabs
 - [X] SearchBar
 - [x] NavigationController
 - [x] NavigationDrawer
