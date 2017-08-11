@@ -1,3 +1,8 @@
+## 2.9.3
+
+* Renamed `TabBarController` to `TabsController` to avoid name confusion with iOS `UITabBarController` helper properties.
+* Updated layout with `TabsController` to properly adjust during orientation changes.
+
 ## 2.9.2
 
 * `TabBarController` now subclasses `TransitionController` to minimize code.
