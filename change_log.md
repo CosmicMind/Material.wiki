@@ -1,7 +1,7 @@
 ## 2.9.2
 
-* [issue-833](https://github.com/CosmicMind/Material/issues/833): Fixed issue where `TabBar` line alignment was not correctly animating when initial engaged.
 * `TabBarController` now subclasses `TransitionController` to minimize code.
+* Fixed regression in `TabBarController` where line was incorrectly animation upon initial interaction. 
 
 ## 2.9.1
 
