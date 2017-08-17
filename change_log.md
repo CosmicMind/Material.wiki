@@ -1,4 +1,4 @@
-## 2.9.4 (In Development)
+## 2.9.4
 
 * Added `ToolbarAlignment` to allow placement of the `Toolbar` at the top or bottom of the view controller.
 * Added `SearchBarAlignment` to allow placement of the `SearchBar` at the top or bottom of the view controller.
