@@ -1,3 +1,7 @@
+## 2.9.5 (In Development)
+
+* `Card` types default to a depth preset of `.none`.
+
 ## 2.9.4
 
 * Added `ToolbarAlignment` to allow placement of the `Toolbar` at the top or bottom of the view controller.
