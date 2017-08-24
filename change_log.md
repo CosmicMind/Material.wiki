@@ -1,6 +1,7 @@
 ## 2.9.5 (In Development)
 
 * `Card` types default to a depth preset of `.none`.
+* Added `shouldSelect` delegation method to `TabBar` and modified `TabsController` to use `TabBar` delegation.
 
 ## 2.9.4
 
