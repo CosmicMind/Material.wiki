@@ -4,6 +4,8 @@
 * Added `shouldSelect` method to `TabBarDelegate`.
 * Updated `TabsController` to use `TabBarDelegate` rather than button handlers.
 * Updated `EdgeInsetsPreset` values to:
+
+```swift
 .square1: EdgeInsets(top: 4, left: 4, bottom: 4, right: 4)
 .square2: EdgeInsets(top: 8, left: 8, bottom: 8, right: 8)
 .square3: EdgeInsets(top: 16, left: 16, bottom: 16, right: 16)
@@ -19,6 +21,7 @@
 .square13: EdgeInsets(top: 56, left: 56, bottom: 56, right: 56)
 .square14: EdgeInsets(top: 60, left: 60, bottom: 60, right: 60)
 .square15: EdgeInsets(top: 64, left: 64, bottom: 64, right: 64)
+```
 
 ## 2.9.4
 
