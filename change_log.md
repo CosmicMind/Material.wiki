@@ -1,6 +1,7 @@
 ## 2.10.0 (In Development)
 
-* [pr-848](https://github.com/CosmicMind/Material/pull/848): Natural motion transition added to `TabsController` when view controller `motionModalTransitionType` is set to `.auto`. 
+* [pr-847](https://github.com/CosmicMind/Material/pull/847): Added `placeholderActiveScale` property to `TextField`. 
+* [pr-848](https://github.com/CosmicMind/Material/pull/848): Natural motion transition added to `TabsController` when view controller `motionModalTransitionType` is set to `.auto`.
 * `Card` types default to a `depthPreset` of `.none`.
 * Added `shouldSelect` method to `TabBarDelegate`.
 * Updated `TabsController` to use `TabBarDelegate` rather than button handlers.
