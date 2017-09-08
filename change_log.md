@@ -1,4 +1,4 @@
-## 2.9.5 (In Development)
+## 2.10.0 (In Development)
 
 * [pr-848](https://github.com/CosmicMind/Material/pull/848): Natural motion transition added to `TabsController` when view controller `motionModalTransitionType` is set to `.auto`. 
 * `Card` types default to a `depthPreset` of `.none`.
