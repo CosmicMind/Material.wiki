@@ -1,6 +1,6 @@
 ## 2.10.2
 
-* All instances of `Color.grey.lighten3` have been switched to `Color.grey.lighten2`.
+* All default instances of `Color.grey.lighten3` have been switched to `Color.grey.lighten2`.
 
 ## 2.10.1
 
