@@ -1,3 +1,7 @@
+## 2.10.2
+
+* All instances of `Color.grey.lighten3` have been switched to `Color.grey.lighten2`.
+
 ## 2.10.1
 
 * [issue-833](https://github.com/CosmicMind/Material/issues/833): `TabsController` now be selected programmatically.
