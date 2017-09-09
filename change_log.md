@@ -1,3 +1,9 @@
+## 2.10.1
+
+* [issue-833](https://github.com/CosmicMind/Material/issues/833): `TabsController` now be selected programmatically.
+* [issue-859](https://github.com/CosmicMind/Material/issues/859): `TabsController` now has a delegation protocol `TabsControllerDelegate`.
+* [issue-830](https://github.com/CosmicMind/Material/issues/830): Bug fix where `TabsController` did not animate to the correct tab when programmatically set. 
+
 ## 2.10.0
 
 * [issue-857](https://github.com/CosmicMind/Material/issues/857): Fixed an issue where setting the `statusBar` property for the `ToolbarController` was not updating the background color correctly. 
