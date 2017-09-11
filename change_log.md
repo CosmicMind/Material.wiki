@@ -1,5 +1,7 @@
 ## 2.10.2
 
+* [issue-849](https://github.com/CosmicMind/Material/issues/849): Fixed issue where `TextView.placeholderNormalColor` was not correctly displaying. Renamed `TextView.placeholderNormalColor` to `TextView.placeholderColor`.
+* [issue-856](https://github.com/CosmicMind/Material/issues/856): Fixed issue where `TextField.placeholderAnimation = .hidden` was not correctly being displayed when text was set to nil.
 * All default instances of `Color.grey.lighten3` have been switched to `Color.grey.lighten2`.
 
 ## 2.10.1
