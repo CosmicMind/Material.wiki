@@ -1,4 +1,4 @@
-## 2.10.3
+## 2.10.3 (In Development)
 
 * [pr-873](https://github.com/CosmicMind/Material/pull/873): Fixes PlaceholderLabel position when right-aligned - iOS 11.0
 
