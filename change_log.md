@@ -1,7 +1,10 @@
-## 2.10.3 (In Development)
+## 2.10.3
 
+* [issue-773](https://github.com/CosmicMind/Material/pull/773): Added `Swift 4` support.
 * [pr-873](https://github.com/CosmicMind/Material/pull/873): Fixes PlaceholderLabel position when right-aligned - iOS 11.0
 * [issue-886](https://github.com/CosmicMind/Material/issues/886): Fixed a memory leak within Motion's references to previous `UINavigationControllerDelegate` and `UITabBarControllerDelegate`. 
+* [issue-861](https://github.com/CosmicMind/Material/pull/861): Fixed `NavigationBar` being `nil` in some cases.
+* [issue-845](https://github.com/CosmicMind/Material/pull/845): Fixed ambiguity issues with all properties.
 
 ## 2.10.2
 
