@@ -1,3 +1,7 @@
+## 2.10.4
+
+* [issue-891](https://github.com/CosmicMind/Material/pull/891): Fixed conflict with addAttributes method in the NSMutableAttributedString extension.
+
 ## 2.10.3
 
 * [issue-773](https://github.com/CosmicMind/Material/pull/773): Added `Swift 4` support.
